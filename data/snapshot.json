@@ -1,8 +1,432 @@
 {
   "schemaVersion": "1",
-  "collectedAt": "2026-12-19T20:12:40.002Z",
-  "lastSuccessfulCollectionAt": "2026-12-19T20:12:40.002Z",
+  "collectedAt": "2026-12-19T23:27:52.539Z",
+  "lastSuccessfulCollectionAt": "2026-12-19T23:27:52.539Z",
   "items": [
+    {
+      "id": "8fddf8d8ec02576a1356671d",
+      "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+      "originalUrl": "https://www.ithome.com/1/044/643.htm",
+      "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。 尼尔 · 南达（Neel Nanda）此前是 DeepMind 可解释性研究团队的成员，该团队主要研究 AI 模型的“思维”机制，目标之一是在 AI 的异常行为酿成严重后果之前及时发现问题。如今，南达已辞去职务，希望借此唤起外界…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:24:06.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "50cd3d8fb2a979c29c33dab1",
+      "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+      "originalUrl": "https://www.ithome.com/1/044/642.htm",
+      "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。 ▲ Shelly 的摄像头产品 综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud 云服务。公司在发现攻击后，于当天及时阻断了未经授权的访问。不过，在此之前，攻击者已经获…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:22:21.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "home"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "5a59c114f5a87121667b4eb2",
+      "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+      "originalUrl": "https://www.ithome.com/1/044/641.htm",
+      "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网，相关页面显示其支持 5G。前星纪魅族中国区 CMO 万志强回应称，新机为魅族小方块，5G Powered by FlymeAIOS，快量产了。 参考IT之家此前报道，在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融合智能交互与 WorkBuddy 云端 AI 工作台核心能力，带来全新 AI …",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:21:46.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "abb5f3fc6a74dede42b9653a",
+      "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+      "originalUrl": "https://www.ithome.com/1/044/640.htm",
+      "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。 此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoint 2016 的在线视频插入功能。 如果放在几年前，这一做法恐怕会引发不小的争议…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:15:44.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "e7719f8f278778e9175be6a9",
+      "title": "12月20日新闻早报",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-19T23:13:38.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1cf24afb15e31d3f10d44ed6",
+      "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+      "originalUrl": "https://www.ithome.com/1/044/639.htm",
+      "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。 Rejent 的律师在披露文件中表示，Rejent 并不否认 SMART 系统…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:11:04.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "mobility"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "92b57b91c559f70c33c02adc",
+      "title": "正牌官网也会藏“毒”？国家安全部提示",
+      "originalUrl": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
+      "summary": "正牌官网也会藏“毒”？",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:10:15.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "acdbd3e27a31c76c744560cc",
+      "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+      "originalUrl": "https://www.ithome.com/1/044/638.htm",
+      "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-20B-Chat，隶属于该公司全新推出的 Relic 系列。General R…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:07:05.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "4b888c1213bc7908682b0b1d",
+      "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+      "originalUrl": "https://www.ithome.com/1/044/637.htm",
+      "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分发…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T23:00:44.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "8084161ef62b50ccaf2b9efc",
+      "title": "直播：2026广州马拉松赛",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-20/10751830.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-19T22:59:33.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "sports"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "54e60c5af6cb7033853ed820",
+      "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+      "originalUrl": "https://www.ithome.com/1/044/636.htm",
+      "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当地时间 12 月 19 日发帖称，在安装《GTA 6》首日补丁后，便断开了 PS…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:54:01.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "20668610783f5692ff93b2a9",
+      "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+      "originalUrl": "https://www.ithome.com/1/044/635.htm",
+      "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:49:10.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "9a896f0a4a8f447ada3b04a4",
+      "title": "2026，中国人能飞",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml",
+      "summary": "2026",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:47:42.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "5c90ce1ea5b982c66d83d226",
+      "title": "土耳其发生5.5级地震 震源深度10千米",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
+      "summary": "中新网12月20日电 据中国地震台网微博消息，中国地震台网正式测定：12月20日5时36分在土耳其(北纬38.95度，东经43.75度)发生5.5级地震，震源深度10千米。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:38:45.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1936b37da9b454e04a50363b",
+      "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
+      "summary": "当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件，造成一名警察受伤，另有一名嫌疑人死亡。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:32:13.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "73018c693fdfd26b31a93d66",
+      "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
+      "summary": "总台记者获悉，美军当地时间18日晚在东太平洋打击一艘所谓“贩毒船”，船上三名幸存者被附近一艘商船救起。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:28:25.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "119aa76519798120a30c690e",
+      "title": "中国男子冰球职业联赛（沈阳站）开幕",
+      "originalUrl": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
+      "summary": "中新社沈阳12月20日电 (记者 李晛)19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T22:24:37.000Z",
+      "timeIssue": null,
+      "channels": [
+        "sports",
+        "career",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-sports",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T23:27:52.539Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
+      "updatedAt": "2026-12-19T23:27:52.539Z",
+      "version": 1,
+      "history": []
+    },
     {
       "id": "a40f2f50ad933399e760aef8",
       "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
@@ -24,7 +448,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -51,7 +475,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -76,7 +500,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -101,7 +525,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -128,7 +552,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -155,7 +579,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -181,7 +605,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -207,7 +631,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -232,7 +656,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -257,7 +681,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -284,7 +708,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -309,7 +733,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -335,7 +759,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -360,7 +784,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -386,7 +810,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -412,7 +836,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -437,7 +861,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -462,7 +886,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -488,7 +912,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -514,7 +938,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -541,7 +965,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -567,7 +991,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -594,7 +1018,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -619,7 +1043,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -644,7 +1068,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -669,7 +1093,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -696,7 +1120,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -721,7 +1145,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -747,7 +1171,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -775,7 +1199,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -800,7 +1224,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -825,7 +1249,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -851,7 +1275,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -877,7 +1301,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -904,7 +1328,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -929,7 +1353,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -954,7 +1378,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -979,7 +1403,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1005,7 +1429,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1031,7 +1455,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1051,7 +1475,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1077,7 +1501,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1102,7 +1526,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1142,8 +1566,8 @@
       "summary": "中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里。前瞻布局旅居康养，推动东城优质养老资源向环京延伸。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-19T13:27:09.000Z",
@@ -1157,7 +1581,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1169,8 +1593,8 @@
       "summary": "中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-19T13:24:26.000Z",
@@ -1184,7 +1608,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1231,7 +1655,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1360,7 +1784,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1411,7 +1835,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1438,7 +1862,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1463,7 +1887,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1488,7 +1912,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1513,7 +1937,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1564,7 +1988,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1590,7 +2014,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1617,7 +2041,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1642,7 +2066,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1667,7 +2091,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1692,7 +2116,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1734,7 +2158,7 @@
         "sourceVersion": "1f34f316-fbad-44bd-afe6-8f72bb302df5"
       },
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1760,7 +2184,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1786,7 +2210,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1811,7 +2235,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1838,7 +2262,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1913,7 +2337,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1938,7 +2362,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -1980,7 +2404,7 @@
         "sourceVersion": "3ba05f3f-767c-4e9d-a3b6-7ebd112d6486"
       },
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2056,7 +2480,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2081,7 +2505,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2131,7 +2555,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2206,7 +2630,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2233,7 +2657,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2258,7 +2682,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2283,7 +2707,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2310,7 +2734,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-19T16:56:34.384Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T16:56:34.384Z",
       "version": 1,
       "history": []
@@ -2335,7 +2759,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2388,7 +2812,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2440,7 +2864,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2568,7 +2992,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2594,7 +3018,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2700,7 +3124,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2727,7 +3151,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2752,7 +3176,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2778,7 +3202,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2857,7 +3281,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2883,7 +3307,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -2986,7 +3410,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3012,7 +3436,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3089,7 +3513,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3114,7 +3538,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3323,7 +3747,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3348,7 +3772,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3575,7 +3999,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3600,7 +4024,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3702,7 +4126,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3805,7 +4229,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -3957,7 +4381,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4035,7 +4459,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4137,7 +4561,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4162,7 +4586,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4214,7 +4638,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4265,7 +4689,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4316,7 +4740,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4341,7 +4765,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4367,7 +4791,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4393,7 +4817,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4443,7 +4867,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4469,7 +4893,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -4901,7 +5325,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -5003,7 +5427,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -5255,7 +5679,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -5838,7 +6262,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T11:54:13.203Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T11:54:13.203Z",
       "version": 1,
       "history": []
@@ -5968,7 +6392,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T05:41:34.569Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T05:41:34.569Z",
       "version": 1,
       "history": []
@@ -6148,7 +6572,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-19T05:41:34.569Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T05:41:34.569Z",
       "version": 1,
       "history": []
@@ -6768,7 +7192,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T05:41:34.569Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T05:41:34.569Z",
       "version": 1,
       "history": []
@@ -6820,7 +7244,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-19T05:41:34.569Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T05:41:34.569Z",
       "version": 1,
       "history": []
@@ -8453,7 +8877,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-19T05:41:34.569Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T05:41:34.569Z",
       "version": 1,
       "history": []
@@ -9487,7 +9911,7 @@
         "sourceVersion": "1e138469-2a5f-4bcd-a2db-18be7d097a79"
       },
       "firstSeenAt": "2026-12-19T00:24:44.732Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-19T00:24:44.732Z",
       "version": 1,
       "history": []
@@ -9589,7 +10013,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -9631,7 +10055,7 @@
         "sourceVersion": "72ae0c4e-3aea-4389-b25e-e1def40a5283"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -9777,7 +10201,7 @@
         "sourceVersion": "c964c5dd-4845-4854-a980-c0af9d781b06"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -9996,7 +10420,7 @@
         "sourceVersion": "8ba6ccf8-bff3-424e-b89d-abcb982accde"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -10528,7 +10952,7 @@
         "sourceVersion": "6e819741-b3e9-4035-9be5-2844afbedb3c"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -10599,7 +11023,7 @@
         "sourceVersion": "d2ba532d-bdc4-4276-832f-0f709a725d55"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -10729,7 +11153,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -11012,7 +11436,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12054,7 +12478,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12130,7 +12554,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12273,7 +12697,7 @@
         "sourceVersion": "dc0ebd3d-5895-4213-8ed4-e12ab45eb1c3"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12399,7 +12823,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12705,7 +13129,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -12850,7 +13274,7 @@
         "sourceVersion": "0c71dc0c-9f18-4a56-a6ff-a9ba2e8395e0"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -14023,7 +14447,7 @@
         "sourceVersion": "9117f584-bdcd-4a71-ac1e-091ac58bee09"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 2,
       "history": [
@@ -14210,7 +14634,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -14766,7 +15190,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -15058,7 +15482,7 @@
         "sourceVersion": "a5d19059-b1e4-4b2e-ac5b-55554a090585"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -15100,7 +15524,7 @@
         "sourceVersion": "7036dcd3-cae0-450b-baf4-343f137b2a6f"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -16186,7 +16610,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -16643,7 +17067,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -16998,7 +17422,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -17023,7 +17447,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -17049,7 +17473,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -17256,7 +17680,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -17960,7 +18384,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -18691,7 +19115,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -19097,7 +19521,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -19197,7 +19621,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -20159,7 +20583,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -20943,7 +21367,7 @@
         "sourceVersion": "1bbb8d89-c181-4dc4-bf16-da65ba3096c1"
       },
       "firstSeenAt": "2026-12-17T23:50:58.851Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T23:50:58.851Z",
       "version": 1,
       "history": []
@@ -20986,7 +21410,7 @@
         "sourceVersion": "d0aec18f-8207-4214-a8af-f9795a67815f"
       },
       "firstSeenAt": "2026-12-17T23:50:58.851Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T23:50:58.851Z",
       "version": 1,
       "history": []
@@ -21180,7 +21604,7 @@
         "sourceVersion": "5b199ece-e271-4140-a68d-ce1b67809a69"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -21222,7 +21646,7 @@
         "sourceVersion": "76ae394f-4b69-4b99-a9e1-5345aa806de9"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -21375,7 +21799,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-19T16:56:34.384Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -21417,7 +21841,7 @@
         "sourceVersion": "bb098da3-88b8-4864-8f96-476fe7e9959a"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -22105,7 +22529,7 @@
         "sourceVersion": "8dd67f06-0141-46f0-9944-d6a6dbc61cb2"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -23249,7 +23673,7 @@
         "sourceVersion": "35bbf5f3-aa63-42fd-bfb9-acd4d69cd161"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -25744,7 +26168,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -28839,7 +29263,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T08:49:04.830Z",
-      "lastSeenAt": "2026-12-19T20:12:40.002Z",
+      "lastSeenAt": "2026-12-19T23:27:52.539Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 1,
       "history": []
@@ -260861,456 +261285,6 @@
       "updatedAt": "2026-11-18T19:22:14.037Z",
       "version": 1,
       "history": []
-    },
-    {
-      "id": "88119d1cb71e457856861cce",
-      "title": "关于APEC，这九个问题你必须知道",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10734402.shtml",
-      "summary": "深圳已进入“APEC时刻”。11月18日至19日，亚太经合组织(APEC)第三十三次领导人非正式会议在深圳举行。这是中国第三次，也是时隔12年再次担任APEC东道主。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T14:03:29.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-18T19:22:14.037Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "152d2cb95615d7c1f90feeb1",
-      "title": "中外企业奏响产业创新协奏曲",
-      "originalUrl": "https://www.chinanews.com.cn/cj/2026/11-18/10734399.shtml",
-      "summary": "多普勒激光测振系统、3D蓝光扫描系统、可控与随机跌落装置……这些苹果公司研发体系的尖端设备，不在美国加州库比蒂诺，而在深圳河套。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-finance",
-        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T14:02:59.000Z",
-      "timeIssue": null,
-      "channels": [
-        "finance",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-finance",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "c1126aa50045a9920966fc12",
-      "title": "（近观中国）南海之滨，习近平向亚太工商界说起一句中国古语",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10734390.shtml",
-      "summary": "中新社北京11月18日电 (记者 谢雁冰)“凡益之道，与时偕行。”11月18日上午，中国国家主席习近平在亚太经合组织(APEC)工商领导人峰会上的主旨演讲中提到这句古语，强调中方愿同各方一道，坚定信心、勇毅前行，携手建设亚太共同体，促进亚太共同繁荣。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T14:01:23.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-18T19:22:14.037Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "311a446d65d457d4994a83ab",
-      "title": "“香港缤纷冬日巡礼”启动 打造三大“冬日小镇”吸引旅客",
-      "originalUrl": "https://www.chinanews.com.cn/dwq/2026/11-18/10734398.shtml",
-      "summary": "中新网香港11月18日电 (记者 赵静怡)香港旅游发展局(简称“香港旅发局”)年度旗舰节庆盛事“香港缤纷冬日巡礼”18日在香港中环、尖沙咀举办启动礼，“香港冬日小镇”今年将从中环扩展至尖沙咀及铜锣湾，为旅客及市民打造丰富的冬日节庆体验。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:59:51.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-18T19:22:14.037Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ed0378b0688221bcda9144bd",
-      "title": "“中国发展论坛·2026”聚焦现代化产业体系",
-      "originalUrl": "https://www.chinanews.com.cn/cj/2026/11-18/10734397.shtml",
-      "summary": "中新社辽宁葫芦岛11月18日电 (姜月恒 罗鲁峤)“中国发展论坛·2026”18日在辽宁葫芦岛举行，围绕“构建以先进制造业为骨干的现代化产业体系”主题开展研讨。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-finance",
-        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:58:24.000Z",
-      "timeIssue": null,
-      "channels": [
-        "finance",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-finance",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "d7e7e913cbbad0128212d6a7",
-      "title": "英国一学校出招对抗“GTA 流感”，用抽奖鼓励学生按时上课",
-      "originalUrl": "https://www.ithome.com/1/029/091.htm",
-      "summary": "IT之家 11 月 18 日消息，今天（18 日）晚间开始，全球各地纷纷进入《GTA 6》时间，全球预计会有不少上班族打算请假，争取第一时间玩上游戏。 有学校也担心学生会为了玩《GTA 6》而逃课，甚至想出了一些不同寻常的办法来保证出勤率。 据英国 BBC 报道，北爱尔兰贝尔法斯特男子模范学校决定用抽奖鼓励学生 11 月 19 日按时上课。只要周四和周五连续两天到校，就有机会赢得 XBOX 或 PlayStation 礼品卡。 学校准备了两张礼品卡，每张价值 70 英镑（IT…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:58:12.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "education"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "927217f8d9b97a4dbfa3052b",
-      "title": "福建9个“天下第一团”剧种在福州集中展演",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-18/10734395.shtml",
-      "summary": "中新社福州11月18日电 (叶秋云)“经典传承——福建戏曲‘天下第一团’暨稀有剧种折子戏展演”18日在福建福州启幕。展演为期2天，共安排4场演出，推出22个折子戏(小戏)，涵盖12个剧种、13个演出团体。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:56:44.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-culture",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-20T01:13:07.240Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "1c1358fc6909d647c2c5cf51",
-      "title": "低过 10 元 / 月：迅雷超级会员 11.11 直降，12T 网盘 + 每天 1000 次云添加",
-      "originalUrl": "https://www.ithome.com/1/029/090.htm",
-      "summary": "迅雷超级会员年卡日常售价 360 元，连续包年为 264 元（22 元 / 月）。 今日 30 个月券后直降至 298 元，单月约合 9.93 元官方好价： 京东迅雷超级会员 30 个月补贴后 9.93 元 / 月券后 298 元领 20 元券京东迅雷超级会员 15 个月补贴后 10.6 元 / 月券后 159 元领 10 元券 迅雷超级会员在白金会员的基础上，支持下载超级加速、12T 云盘空间、1080p + 原画云播、在线解压 32G 内压缩包等升级权益。 * 离线下载及…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:56:12.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "b75d88b62f4d4e946b710b9f",
-      "title": "玩家为何能听见警察的无线电通话？《GTA 6》终于给出解释",
-      "originalUrl": "https://www.ithome.com/1/029/089.htm",
-      "summary": "IT之家 11 月 18 日消息，如果你玩过《GTA》系列的任何一款正统作品，想必都曾在犯罪后听到警察通过无线电通报你的违法行为，这一设定从系列第一部作品开始就一直存在。不过，《GTA 6》却是系列中第一款真正解释主角为什么能够听到警察无线电通话的游戏。 在《GTA 6》的早期剧情中，杰森（Jason）的黑客朋友兼大麻爱好者卡尔（Cal）帮了他一个忙。卡尔拿出手机，为杰森安装了一款自制的警用无线电扫描应用。 从那以后，杰森就能通过手机收听警方的无线电通话，了解警察如何报告他的…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:56:08.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "85929c838b8914a065e511cb",
-      "title": "商汤 2026 年前三季度营收 37.92 亿元，同比增长 30.4%",
-      "originalUrl": "https://www.ithome.com/1/029/088.htm",
-      "summary": "IT之家 11 月 18 日消息，商汤今日发布 2026 财年（2026 年 1 月～2026 年 12 月）前三季度（2026 年 1 月～2026 年 9 月）报告： 营业总收入：37.92 亿元，同比增长 30.4% 毛利润：16.47 亿元，同比增长 45% 毛利率：43.4% AI 解读 本次商汤集团披露的 2026 年前三季度业绩呈现收入增速较上半年进一步加快、毛利率持续改善的双优信号，整体市场表现基本符合机构对其生成式 AI 商业化提速的一致预期，收入端验证了模…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:52:07.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "finance"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "91373a2a7b9de219032ee601",
-      "title": "哈尔滨两大冰雪旅游景区启动人工造雪",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-18/10734391.shtml",
-      "summary": "中新网哈尔滨11月18日电 (记者 王琳)截至18日，哈尔滨太阳岛雪博会、冰雪大世界两大冰雪旅游景区先后启动新雪季的人工造雪工作，为赶制雪雕景观提前“囤雪”。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:51:06.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "travel"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ecf3ca5a4f67c938fa27f37f",
-      "title": "消息称三星电子计划在 CES 2027 发布 2 款人形机器人",
-      "originalUrl": "https://www.ithome.com/1/029/087.htm",
-      "summary": "IT之家 11 月 18 日消息，韩媒《韩民族日报》当地时间昨日报道称，三星电子计划在明年 1 月举行的 CES 2027 消费电子展上发布 2 款人形机器人。 这两款产品的名称分别为 HR (Human Reference) 和 HE (Humanoid Extreme)，分别为入门和高端型号，其中 HE 具备更多的关节自由度。 据悉，HR 和 HE 都将以象牙白配色亮相，配备类似人体的五指手部，采用模拟人体肌腱的缆线驱动机制。三星计划以高阶 HE 展现自身具身智能技术实力…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:51:03.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-19T01:27:04.575Z",
-      "version": 2,
-      "history": [
-        {
-          "title": "消息称三星电子计划在 CES 2027 发布 2 款人形机器人",
-          "summary": "IT之家 11 月 18 日消息，韩媒《韩民族日报》当地时间昨日报道称，三星电子计划在明年 1 月举行的 CES 2027 消费电子展上发布 2 款人形机器人。 这两款产品的名称分别为 HR (Human Reference) 和 HE (Humanoid Extreme)，分别为入门和高端型号，其中 HE 具备更多的关节自由度。 据悉，HR 和 HR 都将以象牙白配色亮相，配备类似人体的五指手部，采用模拟人体肌腱的缆线驱动机制。三星计划以高阶 HE 展现自身具身智能技术实力…",
-          "summaryProvenance": {
-            "type": "publisher_feed_excerpt",
-            "sourceId": "ithome",
-            "feedUrl": "https://www.ithome.com/rss/",
-            "maxCharacters": 240
-          },
-          "sourcePublishedAt": "2026-11-18T13:51:03.000Z",
-          "version": 1,
-          "updatedAt": "2026-11-18T19:22:14.037Z"
-        }
-      ]
-    },
-    {
-      "id": "80bf049f06bf2cd9f9b1ff94",
-      "title": "张朝阳再度回应搜狐“躺平”：大模型投入太大，没资源来做这个事情",
-      "originalUrl": "https://www.ithome.com/1/029/086.htm",
-      "summary": "IT之家 11 月 18 日消息，据光明日报消息，搜狐张朝阳再次回应搜狐“躺平”相关话题。 对于如今外界认为搜狐“躺平”的看法，张朝阳称一个公司肯定要根据自己的资源来决定做什么。大模型投入太大，搜狐没资源来做这个事情。 推荐算法和 AI 很新鲜，但你会发现人们大多数时间还是主流应用，人和人的连接、交流变得非常重要。 微信为什么成为主要的应用，就是这个原因。 目前搜狐着重做社交板块，因为这是他“几十年来对于互联网基本特征的一种信仰”。 聊起张一鸣、梁文锋等新一代互联网创业者，张…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:46:27.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "819ed8b1c1ae66f643e18f80",
-      "title": "中蒙气象人携手护晴空",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-18/10734342.shtml",
-      "summary": "中新网呼和浩特11月18日电 题：中蒙气象人携手护晴空",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:43:00.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "d22d8da92eb7b014e967479c",
-      "title": "“奇石妙想：罗杰·卡约瓦的诗与石”展览亮相申城 展开跨文化对话",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-18/10734345.shtml",
-      "summary": "中新网上海11月18日电 (李佳佳 尹家骏)继去年于巴黎成功首展之后，眼下，“奇石妙想：罗杰·卡约瓦的诗与石”展览正在上海的L’éCOLE珠宝艺术中心举办。本次展览由L’éCOLE珠宝艺术中心与法国国家自然历史博物馆联袂呈现，聚焦二十世纪法国伟大作家罗杰·卡约瓦(Roger Caillois)的珍贵收藏。展览将持续至2027年3月14日。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:41:44.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-20T01:13:07.240Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "f89e13e15ae2e122815b17b1",
-      "title": "昔日撂荒山地变身打卡地 湖南祁阳团栗村产业富民",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-18/10734309.shtml",
-      "summary": "中新网祁阳11月18日电(何艳飞 于卫容)时下，湖南祁阳市下马渡镇团栗村慕云山景致怡人。连片花木错落有致，山顶露营基地帐篷错落排布，不少游客前来观景赏日落。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:40:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "finance"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "2d602bbbb3d466cb6adca189",
-      "title": "浙江金华：铁路物流如何护航“纸通天下”？",
-      "originalUrl": "https://www.chinanews.com.cn/cj/2026/11-18/10734310.shtml",
-      "summary": "中新网金华11月18日电(董易鑫)11月18日，四趟满载卷纸的集装箱班列抵达位于浙江的金华南站，货物来自江苏、山东、湖北、湖南等地。值得一提的是，这是中国国家铁路集团有限公司物流中心在全国范围内首次组织纸品集结班列。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-finance",
-        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-18T13:39:35.000Z",
-      "timeIssue": null,
-      "channels": [
-        "finance",
-        "mobility"
-      ],
-      "sourceIds": [
-        "chinanews-finance"
-      ],
-      "firstSeenAt": "2026-11-18T19:22:14.037Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-18T19:22:14.037Z",
-      "version": 1,
-      "history": []
     }
   ],
   "sourceStatus": {
@@ -261318,8 +261292,8 @@
       "id": "ithome",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": null,
       "lastModified": null,
       "discovered": 60,
@@ -261330,8 +261304,8 @@
       "id": "sspai",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": null,
       "lastModified": null,
       "discovered": 10,
@@ -261342,11 +261316,11 @@
       "id": "chinanews-society",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
-      "etag": "\"6b269bcc-38da\"",
-      "lastModified": "Sat, 19 Dec 2026 14:59:24 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
+      "etag": "\"6b2709fb-3836\"",
+      "lastModified": "Sat, 19 Dec 2026 22:49:31 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -261354,8 +261328,8 @@
       "id": "chinanews-finance",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": "\"6b2695d5-3b90\"",
       "lastModified": "Sat, 19 Dec 2026 14:33:57 GMT",
       "discovered": 0,
@@ -261366,8 +261340,8 @@
       "id": "chinanews-life",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": "\"6b26a74c-2a3f\"",
       "lastModified": "Sat, 19 Dec 2026 15:48:28 GMT",
       "discovered": 0,
@@ -261378,8 +261352,8 @@
       "id": "chinanews-jk",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": "\"69aa3e2a-2832\"",
       "lastModified": "Fri, 06 Mar 2026 02:38:34 GMT",
       "discovered": 0,
@@ -261390,8 +261364,8 @@
       "id": "chinanews-culture",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": "\"6b26a270-406f\"",
       "lastModified": "Sat, 19 Dec 2026 15:27:44 GMT",
       "discovered": 0,
@@ -261402,8 +261376,8 @@
       "id": "chinanews-edu",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "etag": "\"6b263b99-1a71\"",
       "lastModified": "Sat, 19 Dec 2026 08:08:57 GMT",
       "discovered": 0,
@@ -261414,11 +261388,11 @@
       "id": "chinanews-sports",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
-      "etag": "\"6b268577-3d78\"",
-      "lastModified": "Sat, 19 Dec 2026 13:24:07 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
+      "etag": "\"6b270437-3d0a\"",
+      "lastModified": "Sat, 19 Dec 2026 22:24:55 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -261426,19 +261400,19 @@
       "id": "chinanews-scroll-news",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
-      "etag": "\"6b26a748-38ad\"",
-      "lastModified": "Sat, 19 Dec 2026 15:48:24 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
+      "etag": "\"6b270fab-3135\"",
+      "lastModified": "Sat, 19 Dec 2026 23:13:47 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
     "govuk-fulltext": {
       "id": "govuk-fulltext",
       "status": "ok",
-      "checkedAt": "2026-12-19T20:12:40.002Z",
-      "lastSuccessAt": "2026-12-19T20:12:40.002Z",
+      "checkedAt": "2026-12-19T23:27:52.539Z",
+      "lastSuccessAt": "2026-12-19T23:27:52.539Z",
       "discovered": 20,
       "rejected": 0,
       "contentSchema": 3,
