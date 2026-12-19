@@ -1,8 +1,787 @@
 {
   "schemaVersion": "1",
-  "collectedAt": "2026-12-18T21:05:14.371Z",
-  "lastSuccessfulCollectionAt": "2026-12-18T21:05:14.371Z",
+  "collectedAt": "2026-12-19T00:24:44.732Z",
+  "lastSuccessfulCollectionAt": "2026-12-19T00:24:44.732Z",
   "items": [
+    {
+      "id": "3314d4f7dcfecff3eaa9fe61",
+      "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
+      "originalUrl": "https://www.ithome.com/1/044/368.htm",
+      "summary": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据，发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。 IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS 的桌面基础，应用生态同样来自安卓，大体上能叫“安卓笔记本”。 贸易记录显示，16 英寸版本的电池额定容量为 60.6Wh，与 Galaxy Book 4 Edge（16 英寸）相同…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T00:12:21.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "b52bed32a31a20fd6edc8f94",
+      "title": "会计发票管理平台 FreshBooks 遭黑客入侵，公司临时关闭云端系统及移动平台 App",
+      "originalUrl": "https://www.ithome.com/1/044/367.htm",
+      "summary": "IT之家 12 月 19 日消息，会计发票管理平台 FreshBooks 发布公告，通报公司在当地时间 12 月 17 日找到黑客入侵，目前已关闭旗下系统，客户账户服务受阻。 公开信息显示，FreshBooks 主要面向企业和会计从业人员提供云端财务管理服务，涵盖会计核算、发票管理、支付处理、费用管理及薪资发放等功能。 综合 BleepingComputer 报道，FreshBooks 最初于美国东部时间 12 月 17 日上午 9:21 在官方服务状态页面发布公告，将此次服…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T00:05:14.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "f55f4c4381c4d311a7bd4627",
+      "title": "多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备",
+      "originalUrl": "https://www.ithome.com/1/044/366.htm",
+      "summary": "IT之家 12 月 19 日消息，据彭博社今天（19 日）凌晨报道，全球对 AI 助长黑客攻击的担忧日益加剧，加拿大多伦多大学通知教职员工提前打印重要文件，并做好未来两个月随时离线工作的准备，以防网络安全事件影响正常工作。 当地时间 17 日，多伦多大学分管教学项目的副教务长和分管科研的副校长向教师发出通知。作为加拿大规模最大的高校，多伦多大学要求教师至少在明年 2 月之前，做好没有数字工具也能授课、沟通和批阅试卷的准备。微软判断，这段时间网络攻击会有所增加。 邮件附有微软总…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T00:01:07.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "education"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "9eb93530814a35853cbb00ee",
+      "title": "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
+      "originalUrl": "https://www.ithome.com/1/044/365.htm",
+      "summary": "IT之家 12 月 19 日消息，科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT、鬼畜循环”等严重问题。 在 26.12.1 驱动更新中，AMD 新增支持微软 DirectX Compute Graph Compiler（DXCGC），以及扩展支持《雷曼：传奇再叙》（Rayman Legends Retold）、《战锤 4…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-19T00:00:50.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "c1b1118fc32c5e8e1dec0eec",
+      "title": "Valve 优化 Steam 客户端，无需连接互联网也可以切换至 Steam 离线模式",
+      "originalUrl": "https://www.ithome.com/1/044/364.htm",
+      "summary": "IT之家 12 月 19 日消息，Valve 本周为 Steam 客户端推送更新，主要重点改进了离线模式功能。允许用户快速切换至 Steam 离线模式。 作为参考，用户需要在联网状态下主动选择“进入离线模式”（Go Offline）按钮。而更新后，用户可以直接在启动游戏前快速切换至离线模式，便于游戏掌机快捷在非联网环境下游玩单人游戏。 不过，Valve 建议用户在断网前，至少在对应设备上启动一次所有准备游玩的游戏，因为部分作品需要联网完成首次验证。Steam 表示，大多数情况…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:59:36.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "11e1ff4bf2f92796ac836f39",
+      "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
+      "originalUrl": "https://www.ithome.com/1/044/363.htm",
+      "summary": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内，三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X 内存和 UFS 4.0 闪存。 IT之家附上 LPDDR5X 内存和 LPDDR6 内存主要差别如下： 维度LPDDR5XL…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:48:11.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "b6fe7070d526726443cb9844",
+      "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+      "originalUrl": "https://www.ithome.com/1/044/362.htm",
+      "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时，往往连 AI 做了哪些决定都说不清，其中甚至包括他们自己认为最重要的决定。 调查结果揭示了 AI 行业一个可能日益突出的问题。随着自主智能体承担越来越多的 AI 研发工作，AI 技术研发中的更多关键决策最终可能由机器做出。 OpenAI 在一项内部调查中邀请 94 名研究人员回答了共计 540 道选择题，考察他们是否清楚旗下 AI 编程工具 Cod…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:40:22.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "a801643ea2110365e28c4573",
+      "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+      "originalUrl": "https://www.ithome.com/1/044/361.htm",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有： 1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点 123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云盘背离了初心。>> 查看详情 2. 中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:39:50.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "career"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "7f52397d90924a441a4e8896",
+      "title": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏",
+      "originalUrl": "https://www.ithome.com/1/044/360.htm",
+      "summary": "IT之家 12 月 19 日消息，消息源 @Mohammed_K_2010 于 12 月 17 日在 X 平台发布推文，分享了一组渲染图，展示了适用于三星 Galaxy A38 的手机壳，从正面、背面和侧面展示了机身。 图片显示，A38 的屏幕边框、前置打孔摄像头以及背部椭圆形摄像头凸起，均与前代 Galaxy A37 几乎相同。背部仍为三个镜头圈加一枚 LED 闪光灯，按键位置也没有变化。相关手机壳来自配件厂商 DuxDucis，共有黑、灰、蓝、紫、粉五种颜色。IT之家附上…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:38:45.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1ed1c0af52be1488b2ffbe1d",
+      "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
+      "originalUrl": "https://www.ithome.com/1/044/359.htm",
+      "summary": "IT之家 12 月 19 日消息，消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称，三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。 IT之家查询公开资料，M16 是三星显示（Samsung Display）为 Galaxy S 系列旗舰手机准备的新一代 OLED 发光材料，1% 窗口局部峰值亮度可达 10,000 nits，全…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:29:13.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "ae71cc140c4e07fe16deef1b",
+      "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+      "summary": "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:28:22.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "dd3469e0d642448837bc1499",
+      "title": "美参议院通过约1.4万亿美元农业法案",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+      "summary": "中新社华盛顿12月18日电 (记者 沙晗汀)美国国会参议院当地时间18日通过一项总计约1.4万亿美元农业法案。该法案此前已在众议院获得通过。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:27:56.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "afc0620f71f065bf1044af08",
+      "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+      "summary": "中新社布鲁塞尔12月18日电 (记者 德永健)欧盟18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:27:12.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "f61c44d36b925ac9f0eda460",
+      "title": "原岚图汽车董事长卢放履新，出任东风本田董事长",
+      "originalUrl": "https://www.ithome.com/1/044/358.htm",
+      "summary": "IT之家 12 月 19 日消息，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。 当天，东风本田汽车有限公司六届八次董事会、东风本田汽车有限公司一届六次股东会、东风本田汽车销售有限公司二届六次董事会在武汉召开，其中提到，公司董事长卢放主持会议，副董事长五十岚雅行（视频），董事伊藤裕直（视频）、岛原俊幸（视频）、宋汉明、土屋宣明、曹东杰、赵磊，监事潘建新、柯钢、高桥良明（视频）和股东代表鸟屋原登（视频）参加会议。 依据公司章程，会议审议了第七届董事…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:26:10.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "mobility"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "dce783962d9df1ec2b213572",
+      "title": "12月19日新闻早报",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-19/10751449.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-18T23:22:16.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "ec6c393047e83026607bfd76",
+      "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+      "originalUrl": "https://www.ithome.com/1/044/357.htm",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 15 年历史的 AMD GCN 1.0 架构显卡带来驱动更新，进一步改善了部分 Radeon HD 7000 系列和 Radeon RX 200 系列显卡的 Vulkan 支持能力。 据介绍，此次更新主要针对开源 Mesa 图形驱动中的 RADV 驱动进行改进，默认启用了受支持显卡的 Sparse Resources（稀疏资源）功能，同…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:21:34.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "5659e22b24d2ded7ab2b4169",
+      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+      "originalUrl": "https://www.ithome.com/1/044/356.htm",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。 据《商业内幕》今天（19 日）凌晨报道，曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼“不是个好人”。 这条消息以及与管理层的其他交流让他清…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:20:46.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "89f007be4a5c9a0d832d0891",
+      "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
+      "originalUrl": "https://www.ithome.com/1/044/355.htm",
+      "summary": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖，分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。 IT之家附上相关截图如下： 根据页面信息显示，Pixel 11a 将搭载谷歌 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏。展示页还提到“36 小时以上”的续航，以及升级后的前置摄像头。 外观方面，这款手机延续了…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:17:39.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1c6f771172274b9d7e654258",
+      "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
+      "summary": "“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:13:47.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "f406d923bbdbf571050fd160",
+      "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
+      "originalUrl": "https://www.ithome.com/1/044/354.htm",
+      "summary": "IT之家 12 月 19 日消息，微软 Windows Insider 项目执行赞助人 Marcus Ash 在 X 平台发文，透露微软仍在持续推进 Windows 11 内存占用优化工作，新一轮系统性能改进的首批更新预计将于 2027 年 1 月面向 Windows Insider 预览体验成员推出，重点降低 Windows Shell 的内存占用。 值得注意的是，微软并未专门发布一篇独立公告，而是将这项消息放在一篇介绍 Windows 11 新版运行对话框（Win + R…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:13:04.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "fad8c123a96a9371a832a0d5",
+      "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
+      "originalUrl": "https://www.ithome.com/1/044/353.htm",
+      "summary": "IT之家 12 月 19 日消息，科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录，发现了三星 Galaxy S27 FE 手机的踪迹，暗示三星正在推动该手机研发工作。 根据海关记录信息，三星 Galaxy S27 FE 手机最早可以追溯到今年 10 月，手机型号为 SM-S751U，从后缀“U”来看，对应美版 Galaxy S27 FE 手机。FE 后缀代表“Fan Edition”（粉丝版），国内也常称其为“青春版”。 外媒称在 Gala…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:09:07.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "bfe3f9aebf00afe8bae4ce4a",
+      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+      "summary": "中新社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:04:51.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "969937ea5ff48caca5b6d2b1",
+      "title": "《007：初露锋芒》销量突破 500 万份，IO Interactive 官宣游戏续作正式进入开发阶段",
+      "originalUrl": "https://www.ithome.com/1/044/351.htm",
+      "summary": "IT之家 12 月 19 日消息，IO Interactive 与亚马逊米高梅影业（Amazon MGM Studios）联合宣布，《007：初露锋芒（007 First Light）》续作目前已经进入开发阶段，新作将在前作基础上进一步拓展游戏内容，延续全球冒险的电影化叙事风格，并带来更多令人印象深刻的角色、动作场面、间谍装备，以及富有创意的玩法设计。 此次续作立项与《007：初露锋芒》的市场表现有关。该作于 5 月 27 日登陆 PlayStation 5、XBOX Ser…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:03:33.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "0f9693354f6fce623a1698d9",
+      "title": "今日考研！这份提示出门前必看",
+      "originalUrl": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "summary": "今天起",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T23:00:46.000Z",
+      "timeIssue": null,
+      "channels": [
+        "education",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-edu",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "25e96e73b6781b5daa5ef348",
+      "title": "首艘、首次、首台！本周多领域硬核成果上新",
+      "originalUrl": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+      "summary": "本周",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T22:55:40.000Z",
+      "timeIssue": null,
+      "channels": [
+        "finance",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-finance",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "8341440e9f6e780291707f65",
+      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "originalUrl": "https://www.ithome.com/1/044/347.htm",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。 部…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T22:54:36.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "b1050e48e003bad54a78f829",
+      "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
+      "originalUrl": "https://www.ithome.com/1/044/350.htm",
+      "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。 然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择另辟蹊径，自行向 Steam 平台申报举行第三方活动。 对此，Valve 今天（12 月 19 日）更新平台政策，称第三方组织者提交的“试玩主题”活动申请同样不会获得批准。 Val…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T22:54:11.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "010ecbb1192c2572c99cb144",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "originalUrl": "https://www.ithome.com/1/044/349.htm",
+      "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元（IT之家注：现汇率约合 13.43 万亿元人民币）大关。这也是其股价连续六天上涨后的结果。 在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后，Anthropic 股价报收 155.07 美元（现汇率约合 1,041 元人民币）创新高，涨幅 12.78%。这是该公司上市以来第二大单日涨幅，上市以来最大…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T22:43:42.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "d05c01d5a8975c2fe7d77c9e",
+      "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
+      "originalUrl": "https://www.ithome.com/1/044/348.htm",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。 具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条“卖家受众背景信息”记录，以及超过 520 万条 2022 年 10 月的“A…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T22:42:41.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "90ed9b309212ccd5fd7bba46",
+      "title": "New crackdown on antisocial behaviour: 18 December 2026",
+      "originalUrl": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
+      "sourcePublishedAt": "2026-12-18T22:30:00+00:00",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "govuk-fulltext"
+      ],
+      "summary": "Local leaders and police chiefs given strongest ever powers to stamp out antisocial behaviour Surge response will be triggered when crimes reach unacceptable levels, bringing in extra police and specialist units Live facial recognition tech",
+      "summaryProvenance": {
+        "type": "licensed_body_excerpt",
+        "sourceId": "govuk-fulltext"
+      },
+      "contentMode": "fulltext",
+      "bodyHtml": "<div><div>\n  <ul>\n    <li>\n      <p>Local leaders and police chiefs given strongest ever powers to stamp out antisocial behaviour</p>\n    </li>\n    <li>\n      <p>Surge response will be triggered when crimes reach unacceptable levels, bringing in extra police and specialist units</p>\n    </li>\n    <li>\n      <p>Live facial recognition technology could be rolled out across some public transport, as abusive, disruptive passengers face being banned</p>\n    </li>\n  </ul>\n</div>\n\n<p>People whose high streets and neighbourhoods are plagued by antisocial behaviour will see extra police sent in to clean it up, with new powers for mayors, councils and police chiefs.</p>\n\n<p>A surge response will be triggered once crimes reach unacceptable levels in any community in England and Wales, empowering local leaders and police chiefs to use every tool at their disposal to clamp down on these crimes and make the long-term changes needed.</p>\n\n<p>Extra police units – supported with new technology – will be deployed to stamp out the crimes that are blighting neighbourhoods, arresting offenders and breaking up criminal gangs.</p>\n\n<p>Live facial recognition technology could be rolled out across some public transport, with passengers who threaten others facing bans from future journeys, keeping this vital service safe for others. This will build on the success several forces have already had using this vital tool, helping to take thousands of dangerous criminals off our streets.</p>\n\n<p>Once police have cleared communities of antisocial behaviour, neighbourhoods will be cleaned up as perpetrators are forced to clean graffiti off the streets and fill potholes. To stop these crimes coming back, police patrols will be ramped up and local leaders will work with police chiefs to develop extensive plans to deal with repeat offenders.</p>\n\n<h3>Prime Minister Andy Burnham said:</h3>\n\n<blockquote>\n  <p> High streets are at the heart of our local communities, and we will not allow them to be taken over by appalling antisocial behaviour and the people who are determined to terrorise their neighbours.</p>\n\n  <p>So we’re giving local areas the power to take those streets back, and the people who wrecked them will be the ones cleaning them up. That’s how we start rebuilding pride and hope in the places people call home.</p>\n</blockquote>\n\n<p>This strategy – ‘clear, hold, build’ – has already been rolled out in Rochdale, where the police, the council and businesses have worked together to drive antisocial behaviour and neighbourhood crime down by more than 30% in the town centre. In Ipswich, it has led to 111 arrests, more than 40 vehicles seized, and around £500,000 worth of cocaine seized over six months.</p>\n\n<p>Additionally, as part of wider efforts to improve high streets for everyone, the government is continuing its crackdown on the illegal working that blights communities. Under a new pilot scheme, immigration enforcement will have a greater presence on high streets in Edinburgh, Northampton and Newport, with a focus on education and deterrence.</p>\n\n<p>Under the programme, which will be expanded across the UK in due course, officers will help businesses complete right to work checks while continuing their enforcement action. It is backed by £1.5 million of funding to tackle illegal working, support legitimate businesses and disrupt crimes linked to the abuse of commercial premises, and comes as illegal working enforcement activity is at the highest level in British history.</p>\n\n<p>Today’s announcement is part of the Prime Minister’s plan to put the country on a new course, breaking with years of centralised power, privatisation and industrial decline to rebuild communities from the bottom up, put people and places back in control, and restore hope in every postcode.</p>\n</div>",
+      "bodyText": "\n  \n    \n      Local leaders and police chiefs given strongest ever powers to stamp out antisocial behaviour\n    \n    \n      Surge response will be triggered when crimes reach unacceptable levels, bringing in extra police and specialist units\n    \n    \n      Live facial recognition technology could be rolled out across some public transport, as abusive, disruptive passengers face being banned\n    \n  \n\n\nPeople whose high streets and neighbourhoods are plagued by antisocial behaviour will see extra police sent in to clean it up, with new powers for mayors, councils and police chiefs.\n\nA surge response will be triggered once crimes reach unacceptable levels in any community in England and Wales, empowering local leaders and police chiefs to use every tool at their disposal to clamp down on these crimes and make the long-term changes needed.\n\nExtra police units – supported with new technology – will be deployed to stamp out the crimes that are blighting neighbourhoods, arresting offenders and breaking up criminal gangs.\n\nLive facial recognition technology could be rolled out across some public transport, with passengers who threaten others facing bans from future journeys, keeping this vital service safe for others. This will build on the success several forces have already had using this vital tool, helping to take thousands of dangerous criminals off our streets.\n\nOnce police have cleared communities of antisocial behaviour, neighbourhoods will be cleaned up as perpetrators are forced to clean graffiti off the streets and fill potholes. To stop these crimes coming back, police patrols will be ramped up and local leaders will work with police chiefs to develop extensive plans to deal with repeat offenders.\n\nPrime Minister Andy Burnham said:\n\n\n   High streets are at the heart of our local communities, and we will not allow them to be taken over by appalling antisocial behaviour and the people who are determined to terrorise their neighbours.\n\n  So we’re giving local areas the power to take those streets back, and the people who wrecked them will be the ones cleaning them up. That’s how we start rebuilding pride and hope in the places people call home.\n\n\nThis strategy – ‘clear, hold, build’ – has already been rolled out in Rochdale, where the police, the council and businesses have worked together to drive antisocial behaviour and neighbourhood crime down by more than 30% in the town centre. In Ipswich, it has led to 111 arrests, more than 40 vehicles seized, and around £500,000 worth of cocaine seized over six months.\n\nAdditionally, as part of wider efforts to improve high streets for everyone, the government is continuing its crackdown on the illegal working that blights communities. Under a new pilot scheme, immigration enforcement will have a greater presence on high streets in Edinburgh, Northampton and Newport, with a focus on education and deterrence.\n\nUnder the programme, which will be expanded across the UK in due course, officers will help businesses complete right to work checks while continuing their enforcement action. It is backed by £1.5 million of funding to tackle illegal working, support legitimate businesses and disrupt crimes linked to the abuse of commercial premises, and comes as illegal working enforcement activity is at the highest level in British history.\n\nToday’s announcement is part of the Prime Minister’s plan to put the country on a new course, breaking with years of centralised power, privatisation and industrial decline to rebuild communities from the bottom up, put people and places back in control, and restore hope in every postcode.\n",
+      "bodyHash": "c39977012a4f8f56900c7ddfae85257621a1d5d55c774f6dd453d2ba94858720",
+      "language": "en",
+      "republication": {
+        "sourceId": "govuk-fulltext",
+        "sourceUrl": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
+        "license": "Open Government Licence v3.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
+        "authors": [
+          "Prime Minister's Office, No 10"
+        ],
+        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
+        "sourceUpdatedAt": "2026-12-18T22:30:00+00:00",
+        "sourceVersion": "1e138469-2a5f-4bcd-a2db-18be7d097a79"
+      },
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
+      "version": 1,
+      "history": []
+    },
     {
       "id": "3cc32871efbb1ab36329f547",
       "title": "我国成功发射遥感五十号05星",
@@ -23,8 +802,33 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T21:05:14.371Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T21:05:14.371Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "53f316b4b703ef8fbfd626c4",
+      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+      "originalUrl": "https://www.ithome.com/1/044/346.htm",
+      "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。 借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-18T17:00:45.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-19T00:24:44.732Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
+      "updatedAt": "2026-12-19T00:24:44.732Z",
       "version": 1,
       "history": []
     },
@@ -48,7 +852,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T21:05:14.371Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T21:05:14.371Z",
       "version": 1,
       "history": []
@@ -75,7 +879,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -117,7 +921,7 @@
         "sourceVersion": "72ae0c4e-3aea-4389-b25e-e1def40a5283"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -143,7 +947,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -168,7 +972,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -194,7 +998,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -221,7 +1025,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -263,7 +1067,7 @@
         "sourceVersion": "c964c5dd-4845-4854-a980-c0af9d781b06"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -288,7 +1092,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -313,7 +1117,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -338,7 +1142,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -364,7 +1168,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -389,7 +1193,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -415,7 +1219,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -440,7 +1244,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -482,7 +1286,7 @@
         "sourceVersion": "8ba6ccf8-bff3-424e-b89d-abcb982accde"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -507,7 +1311,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -533,7 +1337,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -558,7 +1362,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -584,7 +1388,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -609,7 +1413,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -634,7 +1438,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -660,7 +1464,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -686,7 +1490,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -711,7 +1515,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -737,7 +1541,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -763,7 +1567,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -788,7 +1592,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -815,7 +1619,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -840,7 +1644,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -866,7 +1670,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -892,7 +1696,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -919,7 +1723,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -945,7 +1749,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -972,7 +1776,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1014,7 +1818,7 @@
         "sourceVersion": "6e819741-b3e9-4035-9be5-2844afbedb3c"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1041,7 +1845,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1085,7 +1889,7 @@
         "sourceVersion": "d2ba532d-bdc4-4276-832f-0f709a725d55"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1110,7 +1914,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1122,8 +1926,8 @@
       "summary": "中新网太原12月18日电 (记者 李庭耀)记者18日从中共山西省委宣传部、山西省人民政府新闻办公室举办的开局起步“十五五”系列主题新闻发布会获悉，作为全国首批老工业城市和资源型城市产业转型升级示范区，长治市将坚持智能化、绿色化、融合化发展方向，依托现有产业基础，因地制宜发展新质生产力，着力构建具有长治特色“46221”的现代化产业体系。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-finance",
+        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-18T13:59:28.000Z",
@@ -1137,7 +1941,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1188,7 +1992,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1227,8 +2031,8 @@
       "summary": "中新网乐山12月18日电 (记者 刘忠俊)四川省磷产业高质量发展供需对接活动18日在乐山市犍为县举行。四川省、市相关部门，化工园区、企业、高校科研院所和金融机构代表参加了活动。活动依次进行了产业推介、政策解读、技术成果发布、供需清单对接和集中签约。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-finance",
+        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-18T13:56:06.000Z",
@@ -1242,7 +2046,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1254,8 +2058,8 @@
       "summary": "中新网杭州12月18日电 (钱晨菲)18日，杭州市公安局召开新闻发布会，该局临安区分局成功打掉一个涉案6人的非法持枪团伙，在现场及后续搜查中，共起获气枪5支、铅弹200余发。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-18T13:56:04.000Z",
@@ -1268,7 +2072,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1397,7 +2201,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1422,7 +2226,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1448,7 +2252,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1473,7 +2277,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1524,7 +2328,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1550,7 +2354,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1575,7 +2379,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1600,7 +2404,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1651,7 +2455,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1702,7 +2506,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1728,7 +2532,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1753,7 +2557,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1779,7 +2583,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1804,7 +2608,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1829,7 +2633,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1855,7 +2659,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1880,7 +2684,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1905,7 +2709,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1931,7 +2735,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -1956,7 +2760,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2006,7 +2810,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2031,7 +2835,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2057,7 +2861,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2083,7 +2887,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2108,7 +2912,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2134,7 +2938,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2159,7 +2963,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2185,7 +2989,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2211,7 +3015,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2236,7 +3040,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2261,7 +3065,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2286,7 +3090,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2336,7 +3140,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2361,7 +3165,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2387,7 +3191,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2414,7 +3218,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2440,7 +3244,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2465,7 +3269,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2490,7 +3294,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2515,7 +3319,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2566,7 +3370,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2591,7 +3395,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2642,7 +3446,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2667,7 +3471,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2692,7 +3496,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2717,7 +3521,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2759,7 +3563,7 @@
         "sourceVersion": "dc0ebd3d-5895-4213-8ed4-e12ab45eb1c3"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2785,7 +3589,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2810,7 +3614,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2835,7 +3639,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2860,7 +3664,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2911,7 +3715,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2936,7 +3740,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -2987,7 +3791,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3012,7 +3816,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3037,7 +3841,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3063,7 +3867,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3114,7 +3918,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3140,7 +3944,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3165,7 +3969,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3191,7 +3995,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3218,7 +4022,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3244,7 +4048,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3269,7 +4073,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3294,7 +4098,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3336,7 +4140,7 @@
         "sourceVersion": "0c71dc0c-9f18-4a56-a6ff-a9ba2e8395e0"
       },
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3361,7 +4165,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3387,7 +4191,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3413,7 +4217,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3438,7 +4242,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3596,7 +4400,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T16:55:04.274Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 1,
       "history": []
@@ -3729,7 +4533,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 2,
       "history": [
@@ -3927,7 +4731,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -4062,7 +4866,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -4116,7 +4920,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -4509,7 +5313,7 @@
         "sourceVersion": "9117f584-bdcd-4a71-ac1e-091ac58bee09"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 2,
       "history": [
@@ -4746,7 +5550,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T16:55:04.274Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -5252,7 +6056,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -5544,7 +6348,7 @@
         "sourceVersion": "a5d19059-b1e4-4b2e-ac5b-55554a090585"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -5586,7 +6390,7 @@
         "sourceVersion": "7036dcd3-cae0-450b-baf4-343f137b2a6f"
       },
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -7129,7 +7933,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -7509,7 +8313,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T11:35:16.637Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T11:35:16.637Z",
       "version": 1,
       "history": []
@@ -9177,7 +9981,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -10518,7 +11322,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -10645,7 +11449,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-18T05:07:32.774Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T05:07:32.774Z",
       "version": 1,
       "history": []
@@ -11429,7 +12233,7 @@
         "sourceVersion": "1bbb8d89-c181-4dc4-bf16-da65ba3096c1"
       },
       "firstSeenAt": "2026-12-17T23:50:58.851Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T23:50:58.851Z",
       "version": 1,
       "history": []
@@ -11472,7 +12276,7 @@
         "sourceVersion": "d0aec18f-8207-4214-a8af-f9795a67815f"
       },
       "firstSeenAt": "2026-12-17T23:50:58.851Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T23:50:58.851Z",
       "version": 1,
       "history": []
@@ -11666,7 +12470,7 @@
         "sourceVersion": "5b199ece-e271-4140-a68d-ce1b67809a69"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -11708,7 +12512,7 @@
         "sourceVersion": "76ae394f-4b69-4b99-a9e1-5345aa806de9"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -11903,7 +12707,7 @@
         "sourceVersion": "bb098da3-88b8-4864-8f96-476fe7e9959a"
       },
       "firstSeenAt": "2026-12-17T20:31:04.923Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T20:31:04.923Z",
       "version": 1,
       "history": []
@@ -12591,7 +13395,7 @@
         "sourceVersion": "8dd67f06-0141-46f0-9944-d6a6dbc61cb2"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -13735,7 +14539,7 @@
         "sourceVersion": "35bbf5f3-aa63-42fd-bfb9-acd4d69cd161"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -13930,7 +14734,7 @@
         "sourceVersion": "63296d98-eadb-4738-b943-53d4a86b7d9c"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-18T16:55:04.274Z",
       "version": 2,
       "history": [
@@ -15171,7 +15975,7 @@
         "sourceVersion": "22f495c3-c40c-47f2-9ebc-d577d0477d06"
       },
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -16230,7 +17034,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T15:45:21.917Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T15:45:21.917Z",
       "version": 1,
       "history": []
@@ -19325,7 +20129,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T08:49:04.830Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 1,
       "history": []
@@ -19601,7 +20405,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-17T08:49:04.830Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 1,
       "history": []
@@ -19899,7 +20703,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T08:49:04.830Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 1,
       "history": []
@@ -20025,7 +20829,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T08:49:04.830Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 1,
       "history": []
@@ -21103,7 +21907,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-17T02:17:24.809Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T08:49:04.830Z",
       "version": 2,
       "history": [
@@ -21584,7 +22388,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-17T02:17:24.809Z",
-      "lastSeenAt": "2026-12-18T21:05:14.371Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-17T02:17:24.809Z",
       "version": 1,
       "history": []
@@ -34244,7 +35048,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-16T01:33:01.617Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-16T01:33:01.617Z",
       "version": 1,
       "history": []
@@ -34362,7 +35166,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-16T01:33:01.617Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-16T01:33:01.617Z",
       "version": 1,
       "history": []
@@ -34387,7 +35191,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-16T01:33:01.617Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-16T01:33:01.617Z",
       "version": 1,
       "history": []
@@ -34413,7 +35217,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-16T01:33:01.617Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-16T01:33:01.617Z",
       "version": 1,
       "history": []
@@ -34488,7 +35292,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-16T01:33:01.617Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-16T01:33:01.617Z",
       "version": 1,
       "history": []
@@ -35954,7 +36758,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-15T05:37:04.441Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-15T05:37:04.441Z",
       "version": 1,
       "history": []
@@ -36082,7 +36886,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-15T05:37:04.441Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-15T05:37:04.441Z",
       "version": 1,
       "history": []
@@ -36619,7 +37423,7 @@
         "chinanews-edu"
       ],
       "firstSeenAt": "2026-12-15T05:37:04.441Z",
-      "lastSeenAt": "2026-12-18T11:35:16.637Z",
+      "lastSeenAt": "2026-12-19T00:24:44.732Z",
       "updatedAt": "2026-12-15T05:37:04.441Z",
       "version": 1,
       "history": []
@@ -260585,830 +261389,6 @@
       "updatedAt": "2026-11-18T02:22:01.035Z",
       "version": 1,
       "history": []
-    },
-    {
-      "id": "70da78d18c07a362622e8651",
-      "title": "聚焦APEC｜俄罗斯总统普京抵达深圳 蔡奇前往机场迎接",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733815.shtml",
-      "summary": "新华社深圳11月18日电(记者赵瀚泽、周颖)俄罗斯总统普京11月18日凌晨乘专机抵达深圳，出席亚太经合组织第三十三次领导人非正式会议。中共中央政治局常委、中央书记处书记蔡奇前往机场迎接。(完）",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T18:13:56.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "d7570bd6b59a1635c266b423",
-      "title": "大国外交进行时丨俄罗斯总统普京抵达深圳",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733813.shtml",
-      "summary": "11月18日凌晨，俄罗斯总统普京乘专机抵达深圳，将出席11月18日至19日举行的亚太经合组织第三十三次领导人非正式会议。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T18:04:30.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a05b0c81817949a6cfd3954a",
-      "title": "iPhone Duo 开售三周后，苹果 Apple Store 完成适配",
-      "originalUrl": "https://www.ithome.com/1/028/573.htm",
-      "summary": "IT之家 11 月 18 日消息，苹果 Apple Store 在线商店昨晚发布了 6.10 版本升级，更新日志显示为“多种改进和性能增强”。 据用户反馈，该版本的 Apple Store 终于完成了对 iPhone Duo 的适配。值得一提的是，如今距离 iPhone Duo 开售已过去约三周时间。 据IT之家昨日报道，苹果全球营销高级副总裁格雷格 · 乔斯维亚克（Greg Joswiak）宣布，目前已有超过 20 万款应用针对 iPhone Duo 完成优化，较本月早些时…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T18:00:30.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "4e5cba625559803424585cab",
-      "title": "华为智选车产品总监详解尚界 Z7T 星野套装：“不动骨相”，只在风格层面做外放",
-      "originalUrl": "https://www.ithome.com/1/028/572.htm",
-      "summary": "IT之家 11 月 18 日消息，鸿蒙智行尚界汽车官方在 11 月 11 日宣布，尚界 Z7T 星野套装即将上市，将在 11 月 20 日 14:30 鸿蒙智行享界 V8 及星芒品牌发布会上亮相。 从画面可以看到，尚界 Z7T 星野套装新增了银色行李架、银色后视镜外壳、全车跨界套件以及黑色尾翼。IT之家注意到，华为智选车产品总监（尚界系列）@尚界Jeff 昨日发文介绍了尚界 Z7T 星野套装。 他表示，尚界 Z7T 本身原生猎装的比例与姿态是绝不可动摇的底子。星野套装在这之上…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T17:38:52.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "3708feb3c212c8161b942729",
-      "title": "华为 Mate 90 系列手机 AI 快捷栏全新交互体验曝光，与星芒 OSTA O1 Pro 风格完全不同",
-      "originalUrl": "https://www.ithome.com/1/028/571.htm",
-      "summary": "IT之家 11 月 18 日消息，华为 Mate 90 系列手机昨晚率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能。 据IT之家用户 @秋叶寒 反馈，Mate 90 系列手机的 AI 快捷栏拥有全新交互体验 —— 它会维持 5 个应用图标的宽度，不会缩小。另外，长按 AI 圆环可进入 AI 屏，获取更多服务，例如行业趋势解读、AI 分析、智能记忆助手等。 值得一提的是，这一页面与华为全新子品牌…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T17:22:08.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "0d2d36d98a5cf76396b181f8",
-      "title": "绿联 NAS 私有云系统官宣对外名称统一调整为“UGOS”：版本、功能与服务保持不变",
-      "originalUrl": "https://www.ithome.com/1/028/569.htm",
-      "summary": "IT之家 11 月 18 日消息，深圳市绿联科技股份有限公司绿联云官方微博昨日发布公告，宣布为构建更统一、清晰的品牌认知体系，推动全球化品牌战略布局及长期发展，自 2026 年 11 月 17 日起，“UGOS Pro”系统与“UGOS”系统的对外名称将统一调整为“UGOS”。 绿联 NAS 私有云表示，原“UGOS”系统在绿联官网等渠道将以“UGOS 经典版”作区分。本次调整仅涉及系统名称变更，系统版本、功能与服务均保持不变，您的设备、数据与账号不受影响，无需进行任何操作，…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T17:03:53.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ddd06dd874b46a652a4e860d",
-      "title": "寒武纪 Day 0 完成商汤 SenseNova Loop-9B 适配，打通新型循环计算架构推理链路",
-      "originalUrl": "https://www.ithome.com/1/028/568.htm",
-      "summary": "IT之家 11 月 18 日消息，商汤科技昨日晚间正式发布 SenseNova Loop-9B 模型。 寒武纪官方宣布，已完成对商汤新发布模型日日新 SenseNova Loop-9B 的 Day 0 适配。 据介绍，该模型通过 Loop 结构复用模型层的参数，并结合流形约束超连接（mHC），在有限的参数规模下扩展计算深度，面向复杂推理、代码、工具调用和多模态任务，进一步优化模型在 Agent、代码与数据分析任务中的表现，持续探索循环计算的能力边界。 寒武纪表示，针对 Sen…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:58:02.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "704b5d64b827c6e85d706d2a",
-      "title": "聚焦APEC｜韩国总统李在明抵达深圳",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733805.shtml",
-      "summary": "新华社深圳11月18日电(记者周颖、杨深深)韩国总统李在明18日抵达深圳，将出席亚太经合组织第三十三次领导人非正式会议。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:51:40.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "894e60815f1a96c33bfde85d",
-      "title": "大疆多款产品“如期”涨价：涉 Osmo Pocket 4/4P/Nano，最高涨 560 元",
-      "originalUrl": "https://www.ithome.com/1/028/567.htm",
-      "summary": "IT之家 11 月 18 日消息，不久前，大疆通过官网发布《关于 DJI 大疆部分产品建议零售价调整的说明》，受全球半导体、存储等多项关键零部件成本持续大幅上涨影响，经审慎评估，大疆决定自 2026 年 11 月 18 日 00:00 起，对部分产品的建议零售价进行调整。 时间来到今天（18 日）零时过后，大疆 Osmo Pocket 4P 标准套装、Osmo Pocket 4 标准套装及多个套装版本等产品的价格“如期”上涨，部分产品涨幅达到 560 元。 IT之家汇总目前已…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:46:49.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a6269983aa9793997e8ec88c",
-      "title": "黄仁勋打破沉默：若董事会允许，愿重返英伟达担任 CEO",
-      "originalUrl": "https://www.ithome.com/1/028/566.htm",
-      "summary": "IT之家 11 月 18 日消息，英伟达联合创始人及前首席执行官黄仁勋在风波后首次打破沉默，他在最新发表的声明中表示，若董事会允许，他愿意在卸任后重返公司担任 CEO。这也是他自 11 月 12 日辞职以来，首次公开谈论重返岗位这一话题。 黄仁勋提到，过去一周，自己深受朋友、行业同仁以及素未谋面之人的爱与支持的感动。感谢所有对自己的家人和自己伸出援手的人，这份情谊意义非凡。他称，如果董事会认为自己的回归最符合股东、员工、公司及美国的利益，将荣幸地回应这些呼声，重返 CEO 的…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:40:58.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "53d1ac78cbac96a6082dcf03",
-      "title": "聚焦APEC｜马来西亚总理安瓦尔抵达深圳",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733804.shtml",
-      "summary": "新华社深圳11月18日电(记者杨深深、周颖)马来西亚总理安瓦尔18日抵达深圳，将出席亚太经合组织第三十三次领导人非正式会议。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:33:13.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "5d331d260216f2ceac703773",
-      "title": "聚焦APEC｜文莱苏丹哈桑纳尔抵达深圳",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733803.shtml",
-      "summary": "新华社深圳11月18日电(记者周颖、杨深深)文莱苏丹哈桑纳尔18日抵达深圳，将出席亚太经合组织第三十三次领导人非正式会议。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:31:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "da9e3c7fb2170114e1a7e72d",
-      "title": "小米 18 Pro 系列手机国际版正式发布：把背屏带向海外，1399 欧元起",
-      "originalUrl": "https://www.ithome.com/1/028/564.htm",
-      "summary": "IT之家 11 月 18 日消息，在昨晚的巴黎发布会上，小米 18 Pro 系列手机国际版正式发布，把背屏设计带向海外，售价 1,399 欧元（IT之家注：现汇率约合 10,278 元人民币）起。 小米 18 Pro（电池 6000mAh | 骁龙 8E6） 12GB+256GB 规格：1,399 欧元（现汇率约合 10,278 元人民币）； 12GB+512GB 规格：1,599 欧元（现汇率约合 11,748 元人民币）。 小米 18 Pro Max（电池 7050mAh…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:20:23.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "8d60c0c446f2c0c12b360ecb",
-      "title": "文莱苏丹哈桑纳尔抵达深圳 将出席APEC领导人非正式会议",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-18/10733801.shtml",
-      "summary": "11月18日凌晨，文莱苏丹哈桑纳尔乘机抵达深圳，将出席亚太经合组织第三十三次领导人非正式会议。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:15:04.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "482c0c1f1440149f5a6a2019",
-      "title": "韩国高考防作弊“升级” 李在明称作弊行为是严重犯罪",
-      "originalUrl": "https://www.chinanews.com.cn/gj/2026/11-18/10733799.shtml",
-      "summary": "中新社首尔11月17日电 (记者 金旭)针对韩国社会近期对利用人工智能(AI)技术实施考试作弊的担忧，韩国总统李在明当地时间17日表示，作弊行为严重破坏公平竞争的根基，损害社会长期积累的信任，是一种严重犯罪。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T16:02:07.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "education"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a2eb7a13cc5402d608999679",
-      "title": "日本“隼鸟2”号小行星探测器因发动机故障变更探测目标",
-      "originalUrl": "https://www.chinanews.com.cn/gj/2026/11-17/10733796.shtml",
-      "summary": "中新社东京11月17日电 (记者 朱晨曦)日本宇宙航空研究开发机构17日说，超期服役的“隼鸟2”号小行星探测器因4台发动机全部出现故障，不得不放弃此前的探测目标，改为飞掠探测另一天体。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:56:36.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "381a018995d1d2ebb2a3572f",
-      "title": "（深圳APEC）1500把椅子的“亚太时刻”",
-      "originalUrl": "https://www.chinanews.com.cn/cj/2026/11-17/10733795.shtml",
-      "summary": "中新社深圳11月17日电 (记者 刘文文 尹倩芸)17日，在深圳前海国际会议中心的大会堂，约1500把椅子整齐排列，从台前一直延伸至后区，会场内座无虚席。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-finance",
-        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:56:32.000Z",
-      "timeIssue": null,
-      "channels": [
-        "finance",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-finance",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "125e758f04de0d534c388c3b",
-      "title": "王毅会见加拿大外长阿南德",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-17/10733794.shtml",
-      "summary": "2026年11月17日，中共中央政治局委员、外交部长王毅在深圳会见加拿大外长阿南德。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:47:26.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ad46bb99e2d9a3069fd6d415",
-      "title": "快手可灵全新一代图像创作模型 Kling Image 4.0 上线：首次支持原生 8K，单图内可生成 2000 字",
-      "originalUrl": "https://www.ithome.com/1/028/563.htm",
-      "summary": "IT之家 11 月 17 日消息，快手可灵 AI 今天（17 日）深夜宣布，全新一代图像创作模型 Kling Image 4.0 正式上线，同时面向企业客户与开发者开放 API 接入。 新模型采用「理解生成统一」架构，探索将视觉理解与图像生成融入统一的模型体系，进一步打通从理解创作意图到生成视觉内容的链路。快手表示，在实现模型能力进一步提升的同时，图像创作在真实感、文字表现和内容组织上，也拥有了更多可能。围绕这些方向，Kling Image 4.0 带来了三大核心升级： 真实…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:26:32.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "98f5822c60e23d25d21056fc",
-      "title": "松下发布首款 Lumix 品牌电影摄影机 SHX1：6K 全画幅，售价 4699.99 美元",
-      "originalUrl": "https://www.ithome.com/1/028/562.htm",
-      "summary": "IT之家 11 月 17 日消息，松下发布了 Lumix SHX1，这是首款冠以 Lumix 品牌的紧凑型电影摄影机。此前，松下将电影摄影机业务与消费级影像业务分别归属于 Varicam 和 Lumix 两个品牌，如今 SHX1 的推出意味着两大业务正式走向整合。 松下表示：“数十年来，松下一直为广播电视和电影行业提供支持，其 Varicam 电影摄影机已被全球众多电影、电视剧和纪录片制作团队采用。这些专业技术也逐渐融入 Lumix 产品线，并催生了 2019 年推出的 Lu…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:13:29.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "entertainment"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "dfda05b28c79b1efe2420171",
-      "title": "靠机器人缓解成本压力，通用汽车计划到 2028 年将北美工厂自动化规模提升 20%",
-      "originalUrl": "https://www.ithome.com/1/028/561.htm",
-      "summary": "IT之家 11 月 17 日消息，据路透社今天（17 日）援引两名知情人士消息称，面对劳动力成本上涨及制造业回流美国带来的成本压力，通用汽车计划到 2028 年，将北美工厂的机器人及其他自动化技术应用规模提高 20%。 多名消息人士称，通用汽车同时也在自主研发机器人，并在印第安纳州科科莫工厂进行组装，重点开发用于厂内零部件运输的自主移动机器人。 通用汽车去年曾介绍自主研发机器人技术的计划，目前仍同时向外部供应商采购机器人设备。 另外两名熟悉通用汽车供应链的人士透露，通用汽车还…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:12:11.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "mobility"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "b5bc1542334922a1bca731f5",
-      "title": "英伟达董事会设立国家安全与出口管制监督委员会",
-      "originalUrl": "https://www.ithome.com/1/028/545.htm",
-      "summary": "IT之家 11 月 17 日消息，英伟达今日宣布，董事会已设立国家安全与出口管制监督委员会。这一新设常设委员会负责在董事会层面监督公司的国家安全政策、出口管制合规及全球贸易风险管理。 英伟达现有的国家安全团队与全球贸易合规团队，其日常运营情况将直接向该委员会及临时首席执行官科莱特 · 克雷斯（Colette Kress）汇报。 委员会由董事苏珊娜 · 诺拉 · 约翰逊（Suzanne Nora Johnson）担任主席，成员包括董事斯蒂芬 ·C· 尼尔（Stephen C. …",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T15:05:09.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "034b4b20802be90c50e9be3d",
-      "title": "Government commits to new settlement for young people and to invest in success rather than pay for failure",
-      "originalUrl": "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
-      "sourcePublishedAt": "2026-11-17T15:01:52+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "Government backs Alan Milburn’s call for ‘whole-system reform’ to shift from paying for failure through the benefits system to investing earlier in young people. New locally-led youth services to rollout from next year to join up disconnect",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><div>\n  <ul>\n    <li>\n      <p>Government backs Alan Milburn’s call for ‘whole-system reform’ to shift from paying for failure through the benefits system to investing earlier in young people.</p>\n    </li>\n    <li>\n      <p>New locally-led youth services to rollout from next year to join up disconnected employment, health and skills support around young people.</p>\n    </li>\n    <li>\n      <p>Every young person to have one route into support and a guaranteed next step into college, training, an apprenticeship, work experience or a job.</p>\n    </li>\n    <li>\n      <p>Wider recommendations to be considered alongside the Timms Review, with the Government to set out next steps on welfare reform in the coming weeks before a White Paper in the new year.</p>\n    </li>\n  </ul>\n</div>\n\n<p>The Government has strongly endorsed the need for a new settlement for young people, where the focus is on job support rather than crude cuts, opportunity matched by responsibility, a safety net for those who cannot work, and a welfare system that helps people fulfil their potential rather than writing them off.</p>\n\n<p>The Milburn Young People and Work Review was commissioned by the government following a rise in the number of young people not in employment, education, or training (NEET), with the total now close to a million.</p>\n\n<p>Alan Milburn’s final report is wide-ranging, with recommendations spanning the whole of government. The Government will carefully consider the whole report alongside the Timms review and set out the next steps on welfare reform in the coming weeks, ahead of a white paper next year.</p>\n\n<p>However, the government has agreed with the core principles in the report and the need for a complete rethink in the approach – including going far beyond traditional welfare reform, with a fundamental reshaping of how we support young people through education, training and into good jobs.</p>\n\n<p>It will require a whole childhood approach, investing and intervening earlier in young people’s success instead of continuing to pay for failure through the benefits system. That is how we bring back hope and get the benefits bill down in a sustainable way.</p>\n\n<p>Delivering this shift will mean building the services and support young people need after years of cuts and underinvestment. Today, the government is setting out some immediate steps to start delivering the new settlement for young people.</p>\n\n<p>A new locally led youth service:</p>\n\n<ul>\n  <li>\n    <p>Young people will no longer be left to navigate a patchwork of disconnected services or be at risk of falling through the gaps. New locally led youth services will bring together employment, health, skills and wider youth support in one place starting from next year. This will give young people one route to get the help they need, one plan to get back on track and guaranteed opportunities in education, training or work.</p>\n  </li>\n  <li>\n    <p>Rather than a one-size-fits-all scheme, Mayors and local leaders will shape services around local needs, connecting young people to the jobs and opportunities in their area. For 18 to 24-year-olds who are not in education or work, or at serious risk of becoming NEET, it will become the main route into support and tackle the cliff edge that can occur as young people reach adulthood.</p>\n  </li>\n</ul>\n\n<p>A new Opportunity and Support Guarantee for young people:</p>\n\n<ul>\n  <li>\n    <p>The government is committing to a new Opportunity and Support Guarantee to ensure every young person will have a real opportunity to gain a college place, training, an apprenticeship, high-quality work experience or a job and the health, employment and practical support to take up that offer.</p>\n  </li>\n  <li>\n    <p>The current system fails the people it is there to help, trapping millions in dependency for years. The new system will be based on the principle that support for the young person comes first, followed by the expectation that they will participate. This will shift the focus from what a young person cannot do, and from consigning them to a life on benefits, to identifying what they need to build a future. A safety net will always be there for those who cannot work.</p>\n  </li>\n</ul>\n\n<p>A new Youth Opportunities Unit in the heart of government:</p>\n\n<ul>\n  <li>A new government unit will report directly to the Prime Minister and make youth opportunity a priority across government. It will join up education, employment, health and local government so that national reforms will translate into real opportunities for young people.</li>\n</ul>\n\n<h2>Responding to the Alan Milburn Review, the Prime Minister Andy Burnham said:</h2>\n\n<blockquote>\n  <p>I want to thank Alan Milburn for undertaking this hugely important piece of work, which must be a watershed moment for our country. We will carefully consider all the recommendations and come back with the Government’s full response in the coming weeks, but our direction is already clear: a fundamental overhaul of how we support young people.</p>\n</blockquote>\n\n<blockquote>\n  <p>It is an economic and moral catastrophe and a moral failure that we now have a million 16- to 24-year-olds who are not in education, employment or training. They are not part of a lost generation, but a let-down generation. And I’m determined to put that right. We will completely rethink and reshape our approach. This will not be the traditional piecemeal welfare reform, but a new settlement for young people that puts prevention and participation at its heart.</p>\n</blockquote>\n\n<blockquote>\n  <p>Rather than making crude cuts which do not and have never worked we will invest in success instead of continuing to pay for failure through the benefits system. There will be early intervention in education, new technical pathways in schools, and new opportunities and guaranteed local routes into work, which young people will be expected to take up when they can.</p>\n</blockquote>\n\n<blockquote>\n  <p>Put simply, this will be our approach: jobs rather than crude cuts; investment and prevention rather than abandonment; opportunity matched by responsibility; a safety net for those who cannot work; and a welfare system that helps people fulfil their potential rather than writing them off. That is how we can bring back hope and get the benefits bill down for good in a sustainable way.</p>\n</blockquote>\n\n<h2>Work and Pensions Secretary Pat McFadden said:</h2>\n\n<blockquote>\n  <p>For too long, too many young people have been written off, and the consequences for them and their life chances have been dire.</p>\n</blockquote>\n\n<blockquote>\n  <p>I commissioned Alan Milburn to take a system-wide look at the barriers facing young people. I thank him for his report and welcome the ambition of its conclusion that nothing short of a complete overhaul is needed.</p>\n</blockquote>\n\n<blockquote>\n  <p>We need a new settlement for the next generation and that is why we will fundamentally redesign the system around early intervention and clear expectations, giving young people a future to match their talents.</p>\n</blockquote>\n\n<h2>Additional information</h2>\n\n<ul>\n  <li>\n    <p>Many of the questions Alan Milburn’s review raises about health and the benefits system overlap with the Timms Review, so the Government will consider the two together before setting out a full response to both reports in White Paper in the next year.</p>\n  </li>\n  <li>\n    <p>The UK government will work with devolved governments to support the best outcomes for young people across both reserved and devolved policy areas.</p>\n  </li>\n  <li>\n    <p>The new commitments today follow the Government’s work already underway to create opportunities for young people through the Youth Guarantee and wider reforms.</p>\n  </li>\n  <li>\n    <p>The Youth Guarantee will help nearly one million young people into earning or learning, creating up to 500,000 opportunities. This includes: an expanding network of Youth Hubs across Great Britain, training and work experience, and support for employers to recruit young people.</p>\n  </li>\n  <li>\n    <p>The Jobs Guarantee is a key part of the Youth Guarantee and ensures every eligible 18 to 24-year-old in Great Britain claiming Universal Credit and looking for work is guaranteed a fully funded, six-month job matched to their skills. This is now being rolled out across Great Britain. From April, those who are eligible under the scheme will also be supported into work sooner, after 12 months rather than 18.</p>\n  </li>\n  <li>\n    <p>The Government has also acted to narrow the gap between the Universal Credit standard and health rates, restored face-to-face assessments, and is investing a record £3.5 billion in employment support for disabled people and those with long-term health conditions.</p>\n  </li>\n  <li>\n    <p>Further detail on local delivery arrangements, funding and implementation, including through legislation, will be set out in due course.</p>\n  </li>\n  <li>\n    <p>The Rewiring the State Delivery Plan will set out how the Government will use regional devolution to put more power in the hands of local leaders to join up services around the needs of young people and deliver the system reform called for in Alan Milburn’s report.</p>\n  </li>\n  <li>\n    <p>The Government is also implementing its response to the Curriculum and Assessment Review and will consult shortly on the new national curriculum.</p>\n  </li>\n  <li>\n    <p>Reform of education and skills in England has been a priority from the Prime Minister’s first weeks in office. One of his first announcements was to put technical and academic education on a more equal footing, creating clearer routes into post-16 technical education so young people can pursue the path that best matches their talents.</p>\n  </li>\n  <li>\n    <p>It builds on £4 billion for SEND reform in England, including £1.8 billion for specialist support in communities and £1.6 billion for earlier support in schools, so more children get the extra help they need to set them up for the future.</p>\n  </li>\n</ul>\n\n</div>",
-      "bodyText": "\n  \n    \n      Government backs Alan Milburn’s call for ‘whole-system reform’ to shift from paying for failure through the benefits system to investing earlier in young people.\n    \n    \n      New locally-led youth services to rollout from next year to join up disconnected employment, health and skills support around young people.\n    \n    \n      Every young person to have one route into support and a guaranteed next step into college, training, an apprenticeship, work experience or a job.\n    \n    \n      Wider recommendations to be considered alongside the Timms Review, with the Government to set out next steps on welfare reform in the coming weeks before a White Paper in the new year.\n    \n  \n\n\nThe Government has strongly endorsed the need for a new settlement for young people, where the focus is on job support rather than crude cuts, opportunity matched by responsibility, a safety net for those who cannot work, and a welfare system that helps people fulfil their potential rather than writing them off.\n\nThe Milburn Young People and Work Review was commissioned by the government following a rise in the number of young people not in employment, education, or training (NEET), with the total now close to a million.\n\nAlan Milburn’s final report is wide-ranging, with recommendations spanning the whole of government. The Government will carefully consider the whole report alongside the Timms review and set out the next steps on welfare reform in the coming weeks, ahead of a white paper next year.\n\nHowever, the government has agreed with the core principles in the report and the need for a complete rethink in the approach – including going far beyond traditional welfare reform, with a fundamental reshaping of how we support young people through education, training and into good jobs.\n\nIt will require a whole childhood approach, investing and intervening earlier in young people’s success instead of continuing to pay for failure through the benefits system. That is how we bring back hope and get the benefits bill down in a sustainable way.\n\nDelivering this shift will mean building the services and support young people need after years of cuts and underinvestment. Today, the government is setting out some immediate steps to start delivering the new settlement for young people.\n\nA new locally led youth service:\n\n\n  \n    Young people will no longer be left to navigate a patchwork of disconnected services or be at risk of falling through the gaps. New locally led youth services will bring together employment, health, skills and wider youth support in one place starting from next year. This will give young people one route to get the help they need, one plan to get back on track and guaranteed opportunities in education, training or work.\n  \n  \n    Rather than a one-size-fits-all scheme, Mayors and local leaders will shape services around local needs, connecting young people to the jobs and opportunities in their area. For 18 to 24-year-olds who are not in education or work, or at serious risk of becoming NEET, it will become the main route into support and tackle the cliff edge that can occur as young people reach adulthood.\n  \n\n\nA new Opportunity and Support Guarantee for young people:\n\n\n  \n    The government is committing to a new Opportunity and Support Guarantee to ensure every young person will have a real opportunity to gain a college place, training, an apprenticeship, high-quality work experience or a job and the health, employment and practical support to take up that offer.\n  \n  \n    The current system fails the people it is there to help, trapping millions in dependency for years. The new system will be based on the principle that support for the young person comes first, followed by the expectation that they will participate. This will shift the focus from what a young person cannot do, and from consigning them to a life on benefits, to identifying what they need to build a future. A safety net will always be there for those who cannot work.\n  \n\n\nA new Youth Opportunities Unit in the heart of government:\n\n\n  A new government unit will report directly to the Prime Minister and make youth opportunity a priority across government. It will join up education, employment, health and local government so that national reforms will translate into real opportunities for young people.\n\n\nResponding to the Alan Milburn Review, the Prime Minister Andy Burnham said:\n\n\n  I want to thank Alan Milburn for undertaking this hugely important piece of work, which must be a watershed moment for our country. We will carefully consider all the recommendations and come back with the Government’s full response in the coming weeks, but our direction is already clear: a fundamental overhaul of how we support young people.\n\n\n\n  It is an economic and moral catastrophe and a moral failure that we now have a million 16- to 24-year-olds who are not in education, employment or training. They are not part of a lost generation, but a let-down generation. And I’m determined to put that right. We will completely rethink and reshape our approach. This will not be the traditional piecemeal welfare reform, but a new settlement for young people that puts prevention and participation at its heart.\n\n\n\n  Rather than making crude cuts which do not and have never worked we will invest in success instead of continuing to pay for failure through the benefits system. There will be early intervention in education, new technical pathways in schools, and new opportunities and guaranteed local routes into work, which young people will be expected to take up when they can.\n\n\n\n  Put simply, this will be our approach: jobs rather than crude cuts; investment and prevention rather than abandonment; opportunity matched by responsibility; a safety net for those who cannot work; and a welfare system that helps people fulfil their potential rather than writing them off. That is how we can bring back hope and get the benefits bill down for good in a sustainable way.\n\n\nWork and Pensions Secretary Pat McFadden said:\n\n\n  For too long, too many young people have been written off, and the consequences for them and their life chances have been dire.\n\n\n\n  I commissioned Alan Milburn to take a system-wide look at the barriers facing young people. I thank him for his report and welcome the ambition of its conclusion that nothing short of a complete overhaul is needed.\n\n\n\n  We need a new settlement for the next generation and that is why we will fundamentally redesign the system around early intervention and clear expectations, giving young people a future to match their talents.\n\n\nAdditional information\n\n\n  \n    Many of the questions Alan Milburn’s review raises about health and the benefits system overlap with the Timms Review, so the Government will consider the two together before setting out a full response to both reports in White Paper in the next year.\n  \n  \n    The UK government will work with devolved governments to support the best outcomes for young people across both reserved and devolved policy areas.\n  \n  \n    The new commitments today follow the Government’s work already underway to create opportunities for young people through the Youth Guarantee and wider reforms.\n  \n  \n    The Youth Guarantee will help nearly one million young people into earning or learning, creating up to 500,000 opportunities. This includes: an expanding network of Youth Hubs across Great Britain, training and work experience, and support for employers to recruit young people.\n  \n  \n    The Jobs Guarantee is a key part of the Youth Guarantee and ensures every eligible 18 to 24-year-old in Great Britain claiming Universal Credit and looking for work is guaranteed a fully funded, six-month job matched to their skills. This is now being rolled out across Great Britain. From April, those who are eligible under the scheme will also be supported into work sooner, after 12 months rather than 18.\n  \n  \n    The Government has also acted to narrow the gap between the Universal Credit standard and health rates, restored face-to-face assessments, and is investing a record £3.5 billion in employment support for disabled people and those with long-term health conditions.\n  \n  \n    Further detail on local delivery arrangements, funding and implementation, including through legislation, will be set out in due course.\n  \n  \n    The Rewiring the State Delivery Plan will set out how the Government will use regional devolution to put more power in the hands of local leaders to join up services around the needs of young people and deliver the system reform called for in Alan Milburn’s report.\n  \n  \n    The Government is also implementing its response to the Curriculum and Assessment Review and will consult shortly on the new national curriculum.\n  \n  \n    Reform of education and skills in England has been a priority from the Prime Minister’s first weeks in office. One of his first announcements was to put technical and academic education on a more equal footing, creating clearer routes into post-16 technical education so young people can pursue the path that best matches their talents.\n  \n  \n    It builds on £4 billion for SEND reform in England, including £1.8 billion for specialist support in communities and £1.6 billion for earlier support in schools, so more children get the extra help they need to set them up for the future.\n  \n\n\n",
-      "bodyHash": "560b6cde17bc329f0a5721ebdda0fb0cfc9828078e130b1c37245353f251b60d",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "Department for Work and Pensions"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-17T15:01:52+00:00",
-        "sourceVersion": "a0f8bf66-d2d9-418a-a423-fd527fb34ffe"
-      },
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-19T01:27:04.575Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "dcb58e86dd4a416dd991e08c",
-      "title": "More than 1,000 air defence missiles for Ukraine as UK delivers £240 million in winter support",
-      "originalUrl": "https://www.gov.uk/government/news/more-than-1000-air-defence-missiles-for-ukraine-as-uk-delivers-240-million-in-winter-support",
-      "sourcePublishedAt": "2026-11-17T15:00:00+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "£240 million in air defence support will help Ukraine defend itself this winter against Putin’s barbaric attacks. Support includes more than 1,000 additional short-range air defence missiles, and more than a dozen air defence radars. More t",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><ul>\n  <li>£240 million in air defence support will help Ukraine defend itself this winter against Putin’s barbaric attacks.</li>\n  <li>Support includes more than 1,000 additional short-range air defence missiles, and more than a dozen air defence radars.</li>\n  <li>More than 50 countries expected to come together to pledge support for Ukraine as part of Ukraine Defence Contact Group, providing military kit for Ukraine co-chaired by the Defence Secretary at NATO HQ in Brussels today.</li>\n</ul>\n\n<p>More than 1,000 new air defence systems proven against Russia’s jet-powered drones will be supplied by the UK to strengthen Ukraine’s defences this winter. </p>\n\n<p>The Defence Secretary has today (17 November 2026) announced the new support as he co-chaired the 50-nation strong Ukraine Defence Contact Group at NATO Headquarters in Brussels.</p>\n\n<p>The £240 million air defence package for Ukraine forms part of the £500 million announced at the Budget to plug urgent gaps in Ukraine’s air defences this winter.</p>\n\n<p>The package includes more than 1,000 short-range air defence missiles and launchers. These systems have proven effective against the Iranian-designed jet-powered Shahed drones that Russia is using to strike Ukrainian cities and infrastructure.</p>\n\n<p>Deliveries to Ukraine’s armed forces will begin from mid-December, building on the 400 surface-to-air missiles the UK has already supplied Ukraine ahead of winter. Under this package the UK will also supply over a dozen air defence radars to help Ukraine identify incoming strikes, providing critical support to its defence through the winter.</p>\n\n<p>This support comes in response to direct requests from Ukraine’s leaders, and forms part of the £500 million package for Ukraine this winter announced at the Budget, on top of the wider £10 billion commitment to Ukraine. The Prime Minister will outline the remaining support at the Coalition of the Willing meeting on Thursday.</p>\n\n<h3>Defence Secretary Wes Streeting MP said:</h3>\n\n<blockquote>\n  <p>In Ukraine, President Putin uses winter as a weapon. That’s why we must continue to convert our steadfast commitment for Ukraine into capability that will help defend against barbaric Russian attacks.</p>\n\n  <p>We are using funding the Chancellor pledged at the Budget to support Ukraine this winter to deliver over 1,000 air defence missiles, as part of our ongoing commitment to mobilise allies and strengthen Ukraine’s defences.</p>\n\n  <p>Ukraine’s frontline is the frontline for freedom and democracy, and we will stand with them for as long as it takes.</p>\n</blockquote>\n\n<p>The support includes missiles from Thales Belfast and air defence radars sourced from the UK and Europe.</p>\n\n<p>Today’s support pledge comes as the UK, alongside France, is currently leading the Multinational Force Ukraine’s first major exercise in Poland this month. Exercise Koalicja tests how to move, protect and supply a force that would help rebuild Ukraine’s Armed Forces once the fighting ends.</p>\n\n<p>Defence Secretary Wes Streeting and German Defence Minister Boris Pistorius today co-chair the Ukraine Defence Contact Group, which brings together almost 50 nations to coordinate and deliver vital military support for Ukraine. This is the group’s 37th meeting and takes place at NATO HQ in Brussels.</p>\n\n<p>Today also sees the UK, Sweden and Ukraine sign a Letter of Intent committing to the principle of providing Swedish Gripen fighter jets to Ukraine with a formidable range of battle-proven weapons systems, ensuring Ukraine has the capabilities it needs when it needs them.</p>\n\n<p>This follows this year’s announcement of €300 million in investment to help deliver Gripens to Ukraine. Companies across the UK supply critical components for the Gripen, including the radar and landing gear, with more than 30% of each aircraft manufactured in the UK.</p>\n</div>",
-      "bodyText": "\n  £240 million in air defence support will help Ukraine defend itself this winter against Putin’s barbaric attacks.\n  Support includes more than 1,000 additional short-range air defence missiles, and more than a dozen air defence radars.\n  More than 50 countries expected to come together to pledge support for Ukraine as part of Ukraine Defence Contact Group, providing military kit for Ukraine co-chaired by the Defence Secretary at NATO HQ in Brussels today.\n\n\nMore than 1,000 new air defence systems proven against Russia’s jet-powered drones will be supplied by the UK to strengthen Ukraine’s defences this winter. \n\nThe Defence Secretary has today (17 November 2026) announced the new support as he co-chaired the 50-nation strong Ukraine Defence Contact Group at NATO Headquarters in Brussels.\n\nThe £240 million air defence package for Ukraine forms part of the £500 million announced at the Budget to plug urgent gaps in Ukraine’s air defences this winter.\n\nThe package includes more than 1,000 short-range air defence missiles and launchers. These systems have proven effective against the Iranian-designed jet-powered Shahed drones that Russia is using to strike Ukrainian cities and infrastructure.\n\nDeliveries to Ukraine’s armed forces will begin from mid-December, building on the 400 surface-to-air missiles the UK has already supplied Ukraine ahead of winter. Under this package the UK will also supply over a dozen air defence radars to help Ukraine identify incoming strikes, providing critical support to its defence through the winter.\n\nThis support comes in response to direct requests from Ukraine’s leaders, and forms part of the £500 million package for Ukraine this winter announced at the Budget, on top of the wider £10 billion commitment to Ukraine. The Prime Minister will outline the remaining support at the Coalition of the Willing meeting on Thursday.\n\nDefence Secretary Wes Streeting MP said:\n\n\n  In Ukraine, President Putin uses winter as a weapon. That’s why we must continue to convert our steadfast commitment for Ukraine into capability that will help defend against barbaric Russian attacks.\n\n  We are using funding the Chancellor pledged at the Budget to support Ukraine this winter to deliver over 1,000 air defence missiles, as part of our ongoing commitment to mobilise allies and strengthen Ukraine’s defences.\n\n  Ukraine’s frontline is the frontline for freedom and democracy, and we will stand with them for as long as it takes.\n\n\nThe support includes missiles from Thales Belfast and air defence radars sourced from the UK and Europe.\n\nToday’s support pledge comes as the UK, alongside France, is currently leading the Multinational Force Ukraine’s first major exercise in Poland this month. Exercise Koalicja tests how to move, protect and supply a force that would help rebuild Ukraine’s Armed Forces once the fighting ends.\n\nDefence Secretary Wes Streeting and German Defence Minister Boris Pistorius today co-chair the Ukraine Defence Contact Group, which brings together almost 50 nations to coordinate and deliver vital military support for Ukraine. This is the group’s 37th meeting and takes place at NATO HQ in Brussels.\n\nToday also sees the UK, Sweden and Ukraine sign a Letter of Intent committing to the principle of providing Swedish Gripen fighter jets to Ukraine with a formidable range of battle-proven weapons systems, ensuring Ukraine has the capabilities it needs when it needs them.\n\nThis follows this year’s announcement of €300 million in investment to help deliver Gripens to Ukraine. Companies across the UK supply critical components for the Gripen, including the radar and landing gear, with more than 30% of each aircraft manufactured in the UK.\n",
-      "bodyHash": "de1acdc46a7882ebd72f3ac1c869fce53d767d7afc6f8885347dac2863e54e65",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/more-than-1000-air-defence-missiles-for-ukraine-as-uk-delivers-240-million-in-winter-support",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "Ministry of Defence"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-17T15:00:00+00:00",
-        "sourceVersion": "6246b6af-3c78-4d16-bc17-1f54a9b57e6e"
-      },
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T19:22:14.037Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "2ec8ca9103f5fdb2b5a42298",
-      "title": "索尼赢得英国近 20 亿英镑诉讼：PlayStation 数字游戏定价未被认定违法",
-      "originalUrl": "https://www.ithome.com/1/028/544.htm",
-      "summary": "IT之家 11 月 17 日消息，据路透社报道，索尼在英国赢得了一场索赔近 20 亿英镑（IT之家注：现汇率约合 176.11 亿元人民币）的诉讼。 当地时间 17 日，伦敦竞争上诉法庭驳回了全部诉讼请求，认定原告未能证明索尼利用 PlayStation 的垄断地位抬高数字游戏价格，违反竞争法。 原告指控，索尼滥用市场支配地位，强制 PlayStation 主机的数字游戏及附加内容只能通过 PlayStation Store 交易，导致数字版游戏比实体版更贵。 索尼在庭审中反…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:46:25.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "entertainment"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "177c030cd4efda54a6cc29fc",
-      "title": "比亚迪王传福：只有可持续发展才能实现长期发展，“我赢你输”的路子走不远",
-      "originalUrl": "https://www.ithome.com/1/028/543.htm",
-      "summary": "IT之家 11 月 17 日消息，比亚迪汽车官方刚刚发布视频，分享了集团董事长兼总裁王传福在 2026 年 APEC 工商领导人峰会上的完整版讲话。 面对主持人提问：“可持续发展对于比亚迪来说是什么定位？”王传福直言：“只有可持续发展才能实现长期发展，‘我赢你输’的路子走不远。” 王传福表示，地球也是一样，只有可持续环境改善的发展，才能真正让人类持续成长、持续进步。因此，我们在发展的同时，也要改善好我们的环境，要减少二氧化碳的排放。 据IT之家今日早些时候报道，王传福还在 A…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:45:13.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "mobility"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "9ed8cc1849535c94eee9da46",
-      "title": "华为 Mate X8 大折叠手机上手效果图发布，何刚揭秘新机外观设计细节",
-      "originalUrl": "https://www.ithome.com/1/028/542.htm",
-      "summary": "IT之家 11 月 17 日消息，华为 Mate X8 及全场景新品发布会今日官宣定档 11 月 24 日 14:30 举行。届时，华为将发布最新一代大折叠旗舰手机。 华为官方今日也发布了多张宣传图，展示了 Mate X8 的上手效果，紫金锦、青云锦、丹霞锦、苍穹黑、雪域白五款配色全覆盖。 据华为董事、终端 BG CEO 何刚介绍，全新华为 Mate X8 把东方美学融入产品设计。新机采用“钇晶宝石嵌入寰宇星环”的设计思路，轴盖处还有鎏光腰线。从官图来看，鎏光腰线的颜色与手机…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:38:07.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "832af4b09d17f86e94fd0a35",
-      "title": "APEC工商领导人峰会聚焦区域合作 共绘亚太发展蓝图",
-      "originalUrl": "https://www.chinanews.com.cn/cj/2026/11-17/10733790.shtml",
-      "summary": "2026年APEC工商领导人峰会今天举行，现场情况如何，来看记者发回的报道。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-finance",
-        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:35:24.000Z",
-      "timeIssue": null,
-      "channels": [
-        "finance",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-finance",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-18T02:22:01.035Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "2c2c33f8212e2249426ad8f9",
-      "title": "一组数字，看深圳与APEC“双向奔赴”",
-      "originalUrl": "https://www.chinanews.com.cn/gn/2026/11-17/10733789.shtml",
-      "summary": "深圳是中国改革开放的试验田，也是中国互利共赢开放战略的重要窗口。一组数字，看深圳与APEC的“双向奔赴”。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:33:18.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "860896b08859b7fadbd44019",
-      "title": "Steam 新一周游戏销量榜公布：《欧卡 2》75% 折扣登顶，国区《影之刃零》连续霸榜",
-      "originalUrl": "https://www.ithome.com/1/028/540.htm",
-      "summary": "IT之家 11 月 17 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 11 月 10 日 - 2026 年 11 月 17 日，无免费游戏），《欧洲卡车模拟 2》以 75% 折扣强势登顶全球榜，其全新 DLC《欧洲卡车模拟 2 - Coaches》与《欧洲卡车模拟 2 - Iceland》双双首次进入榜单，国区方面《影之刃零》继续蝉联榜首。 全球榜单： 欧洲卡车模拟 2 使命召唤：现代战争 4 Bodycam AION 2 影之刃零 足球经理 27…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:31:07.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "entertainment"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "736b7c9feb9e169a7757a291",
-      "title": "微软 Win11 26H2 内存优化实测：8GB 内存机型体验显著改善",
-      "originalUrl": "https://www.ithome.com/1/028/539.htm",
-      "summary": "IT之家 11 月 17 日消息，就在今年年初，售价低于 800 美元（IT之家注：现汇率约合 5,343 元人民币）的 Windows 笔记本电脑，16GB 内存还是相当常见的入门配置，能够在一定程度上弥补 Windows 11 越来越臃肿带来的性能问题。 然而，随着今年内存价格大幅上涨，8GB 内存再次成为不少笔记本电脑的入门配置。苹果 MacBook Neo 凭借 8GB 内存尚能应付日常使用，但 Windows 笔记本电脑的情况可能就没那么乐观了，甚至包括微软自家的 …",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-17T14:28:19.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-17T19:46:40.443Z",
-      "lastSeenAt": "2026-11-17T19:46:40.443Z",
-      "updatedAt": "2026-11-17T19:46:40.443Z",
-      "version": 1,
-      "history": []
     }
   ],
   "sourceStatus": {
@@ -261416,8 +261396,8 @@
       "id": "ithome",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": null,
       "lastModified": null,
       "discovered": 60,
@@ -261428,8 +261408,8 @@
       "id": "sspai",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": null,
       "lastModified": null,
       "discovered": 10,
@@ -261440,11 +261420,11 @@
       "id": "chinanews-society",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
-      "etag": "\"6b253d06-3cd2\"",
-      "lastModified": "Fri, 18 Dec 2026 14:02:46 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
+      "etag": "\"6b25be3b-3d11\"",
+      "lastModified": "Fri, 18 Dec 2026 23:14:03 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -261452,11 +261432,11 @@
       "id": "chinanews-finance",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
-      "etag": "\"6b254739-458d\"",
-      "lastModified": "Fri, 18 Dec 2026 14:46:17 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
+      "etag": "\"6b25c09b-446d\"",
+      "lastModified": "Fri, 18 Dec 2026 23:24:11 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -261464,8 +261444,8 @@
       "id": "chinanews-life",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": "\"6b255912-2570\"",
       "lastModified": "Fri, 18 Dec 2026 16:02:26 GMT",
       "discovered": 0,
@@ -261476,8 +261456,8 @@
       "id": "chinanews-jk",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": "\"69aa3e2a-2832\"",
       "lastModified": "Fri, 06 Mar 2026 02:38:34 GMT",
       "discovered": 0,
@@ -261488,8 +261468,8 @@
       "id": "chinanews-culture",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": "\"6b253b1a-3dcd\"",
       "lastModified": "Fri, 18 Dec 2026 13:54:34 GMT",
       "discovered": 0,
@@ -261500,11 +261480,11 @@
       "id": "chinanews-edu",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
-      "etag": "\"6b25016c-231f\"",
-      "lastModified": "Fri, 18 Dec 2026 09:48:28 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
+      "etag": "\"6b25bb35-1888\"",
+      "lastModified": "Fri, 18 Dec 2026 23:01:09 GMT",
+      "discovered": 12,
       "failures": 0,
       "error": null
     },
@@ -261512,8 +261492,8 @@
       "id": "chinanews-sports",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "etag": "\"6b255f82-3dc6\"",
       "lastModified": "Fri, 18 Dec 2026 16:29:54 GMT",
       "discovered": 0,
@@ -261524,10 +261504,10 @@
       "id": "chinanews-scroll-news",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
-      "etag": "\"6b25778c-43d0\"",
-      "lastModified": "Fri, 18 Dec 2026 18:12:28 GMT",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
+      "etag": "\"6b25cd2a-3cb0\"",
+      "lastModified": "Sat, 19 Dec 2026 00:17:46 GMT",
       "discovered": 30,
       "failures": 0,
       "error": null
@@ -261535,8 +261515,8 @@
     "govuk-fulltext": {
       "id": "govuk-fulltext",
       "status": "ok",
-      "checkedAt": "2026-12-18T21:05:14.371Z",
-      "lastSuccessAt": "2026-12-18T21:05:14.371Z",
+      "checkedAt": "2026-12-19T00:24:44.732Z",
+      "lastSuccessAt": "2026-12-19T00:24:44.732Z",
       "discovered": 20,
       "rejected": 0,
       "contentSchema": 3,
