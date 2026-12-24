@@ -1,8 +1,85 @@
 {
   "schemaVersion": "1",
-  "collectedAt": "2026-12-24T16:23:51.488Z",
-  "lastSuccessfulCollectionAt": "2026-12-24T16:23:51.488Z",
+  "collectedAt": "2026-12-24T21:28:22.085Z",
+  "lastSuccessfulCollectionAt": "2026-12-24T21:28:22.085Z",
   "items": [
+    {
+      "id": "cd5b0de899b346557692b2d7",
+      "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+      "originalUrl": "https://www.ithome.com/1/047/240.htm",
+      "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 s…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-24T16:37:58.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-24T21:28:22.085Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
+      "updatedAt": "2026-12-24T21:28:22.085Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "da35852919dd78fce95597d2",
+      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+      "originalUrl": "https://www.ithome.com/1/047/239.htm",
+      "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的，其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节。 警方介绍，鉴于视频发布者鲁某立即删除了该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合成管理规…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-24T16:17:04.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-24T21:28:22.085Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
+      "updatedAt": "2026-12-24T21:28:22.085Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "b2de1f0aef1b013e1facfb00",
+      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
+      "originalUrl": "https://www.ithome.com/1/047/238.htm",
+      "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为《星之海：日落版》（Sea of Stars: Sunset Edition）。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-24T16:05:17.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-24T21:28:22.085Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
+      "updatedAt": "2026-12-24T21:28:22.085Z",
+      "version": 1,
+      "history": []
+    },
     {
       "id": "7a66d387ea5582fe459fe1ed",
       "title": "中国成功发射遥感五十一号01-03星",
@@ -49,7 +126,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -75,7 +152,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -153,7 +230,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -229,7 +306,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -281,7 +358,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -360,7 +437,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -410,7 +487,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -435,7 +512,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -488,7 +565,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -514,7 +591,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -539,7 +616,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -616,7 +693,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -641,7 +718,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -666,7 +743,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -718,7 +795,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -771,7 +848,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -796,7 +873,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -849,7 +926,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -875,7 +952,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -900,7 +977,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -979,7 +1056,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -1297,7 +1374,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -1604,7 +1681,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -1654,7 +1731,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -1681,7 +1758,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2135,7 +2212,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2312,7 +2389,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2362,7 +2439,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2388,7 +2465,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2440,7 +2517,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2491,7 +2568,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2668,7 +2745,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2693,7 +2770,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2744,7 +2821,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2820,7 +2897,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2845,7 +2922,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2920,7 +2997,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2946,7 +3023,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -2996,7 +3073,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3021,7 +3098,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3047,7 +3124,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3089,7 +3166,7 @@
         "sourceVersion": "722c68d4-0386-425d-a193-a1855f0bc9e0"
       },
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3115,7 +3192,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3140,7 +3217,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3216,7 +3293,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3291,7 +3368,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3317,7 +3394,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3343,7 +3420,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3393,7 +3470,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3419,7 +3496,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3445,7 +3522,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3495,7 +3572,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3520,7 +3597,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3546,7 +3623,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3647,7 +3724,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3672,7 +3749,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3698,7 +3775,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3723,7 +3800,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -3928,7 +4005,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -4231,7 +4308,7 @@
         "sourceVersion": "44a307c5-13bb-4ccb-9941-c7bc8d9a128c"
       },
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -5655,7 +5732,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -7282,7 +7359,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -8508,7 +8585,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -8937,7 +9014,7 @@
         "sourceVersion": "95758b5c-4a29-4d25-9985-7e4e697333a5"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -8979,7 +9056,7 @@
         "sourceVersion": "e7e162c5-8e7f-4601-8aff-1dd534bcb3c7"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -9928,7 +10005,7 @@
         "sourceVersion": "72a5d8d7-f81e-40d4-8ebe-98ab79a0032a"
       },
       "firstSeenAt": "2026-12-23T21:31:27.939Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 2,
       "history": [
@@ -10488,7 +10565,7 @@
         "sourceVersion": "b96b237b-9944-4066-a601-3903c8d8f3c5"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -13881,7 +13958,7 @@
         "sourceVersion": "78b6eab8-1577-433a-b16f-978ab8042c71"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -13924,7 +14001,7 @@
         "sourceVersion": "8aa7eca4-0cb5-4ebe-836c-d9316b5b578e"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -14270,7 +14347,7 @@
         "sourceVersion": "09add3ff-73ac-44aa-9d20-33b804714a31"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -14295,7 +14372,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -14337,7 +14414,7 @@
         "sourceVersion": "970dd8c8-7f00-40cc-8c77-ba3ae5242097"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -16750,7 +16827,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -18018,7 +18095,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -19596,7 +19673,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -19714,7 +19791,7 @@
         "sourceVersion": "615af7c5-f11a-4751-8f02-c36cd1614b63"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -19806,7 +19883,7 @@
         "sourceVersion": "45f7e8de-0b8c-4f2f-9e5a-d2eb4eaeacb5"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -19848,7 +19925,7 @@
         "sourceVersion": "16a95939-7848-4fd3-9704-648bc3035654"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 2,
       "history": [
@@ -20734,7 +20811,7 @@
         "sourceVersion": "5be4294e-4d48-40c9-ab21-31728302bd8c"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -20801,7 +20878,7 @@
         "sourceVersion": "42baf0db-d208-479d-9c12-bcadac8a60ee"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -21618,7 +21695,7 @@
         "sourceVersion": "de6cdb8d-d684-40b0-8bf5-3e1eac1b135a"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -22075,7 +22152,7 @@
         "sourceVersion": "ae881a11-3db3-4464-9304-0c868cac2662"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 2,
       "history": [
@@ -23753,7 +23830,7 @@
         "sourceVersion": "dbeee428-5072-4235-8674-8929d676fb71"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -24202,7 +24279,7 @@
         "sourceVersion": "c0b1e08a-3ff6-4879-8d11-800dc3441f4b"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 2,
       "history": [
@@ -25378,7 +25455,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -27002,7 +27079,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-22T07:55:13.251Z",
-      "lastSeenAt": "2026-12-24T16:23:51.488Z",
+      "lastSeenAt": "2026-12-24T21:28:22.085Z",
       "updatedAt": "2026-12-22T07:55:13.251Z",
       "version": 1,
       "history": []
@@ -260888,81 +260965,6 @@
       "updatedAt": "2026-11-24T10:22:44.046Z",
       "version": 1,
       "history": []
-    },
-    {
-      "id": "66fea6161deb7e7e69092109",
-      "title": "湖北建始：山水 “生金” 点亮乡村振兴路",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-24/10737006.shtml",
-      "summary": "中新网恩施11月24日电 题：湖北建始：山水“生金”点亮乡村振兴路",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-24T08:46:08.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-24T10:22:44.046Z",
-      "lastSeenAt": "2026-11-24T10:22:44.046Z",
-      "updatedAt": "2026-11-24T10:22:44.046Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "dff36b4371571f39ca2ce094",
-      "title": "印尼青年学者赴津研学交流 探索中印尼高校合作新路径",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-24/10736992.shtml",
-      "summary": "中新网天津11月24日电 (薛淳月)记者从天津职业技术师范大学获悉，“山海有约·同行致远”2026年印度尼西亚青年学者来华研学交流营15日至24日在天津举行。来自印度尼西亚玛琅国立大学的师生通过专题讲座、实践研修和学术论坛等活动，深入了解中国职业教育发展与科技创新成果，探索两国高校在人才培养、学术研究等领域的合作新路径。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-24T08:46:06.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-24T10:22:44.046Z",
-      "lastSeenAt": "2026-11-24T10:22:44.046Z",
-      "updatedAt": "2026-11-24T10:22:44.046Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "f5cb3b72433fb0547ae33315",
-      "title": "上海222个街镇园区反诈防范服务平台投用",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-24/10736967.shtml",
-      "summary": "中新网上海11月24日电 (记者 李姝徵)上海警方24日披露，上海全市222个街镇(园区)“守护群众钱袋子”防范服务平台已全部建成投入运行。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-24T08:44:12.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-24T10:22:44.046Z",
-      "lastSeenAt": "2026-11-24T10:22:44.046Z",
-      "updatedAt": "2026-11-24T10:22:44.046Z",
-      "version": 1,
-      "history": []
     }
   ],
   "sourceStatus": {
@@ -260970,8 +260972,8 @@
       "id": "ithome",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": null,
       "lastModified": null,
       "discovered": 60,
@@ -260982,8 +260984,8 @@
       "id": "sspai",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": null,
       "lastModified": null,
       "discovered": 10,
@@ -260994,11 +260996,11 @@
       "id": "chinanews-society",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d3d32-3f70\"",
       "lastModified": "Thu, 24 Dec 2026 15:41:38 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261006,11 +261008,11 @@
       "id": "chinanews-finance",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d3781-41c0\"",
       "lastModified": "Thu, 24 Dec 2026 15:17:21 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261018,11 +261020,11 @@
       "id": "chinanews-life",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d2075-ffa\"",
       "lastModified": "Thu, 24 Dec 2026 13:39:01 GMT",
-      "discovered": 7,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261030,8 +261032,8 @@
       "id": "chinanews-jk",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"69aa3e2a-2832\"",
       "lastModified": "Fri, 06 Mar 2026 02:38:34 GMT",
       "discovered": 0,
@@ -261042,11 +261044,11 @@
       "id": "chinanews-culture",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d2944-40d4\"",
       "lastModified": "Thu, 24 Dec 2026 14:16:36 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261054,11 +261056,11 @@
       "id": "chinanews-edu",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d2d22-3ae5\"",
       "lastModified": "Thu, 24 Dec 2026 14:33:06 GMT",
-      "discovered": 26,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261066,11 +261068,11 @@
       "id": "chinanews-sports",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d25d4-3c23\"",
       "lastModified": "Thu, 24 Dec 2026 14:01:56 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -261078,19 +261080,19 @@
       "id": "chinanews-scroll-news",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "etag": "\"6b2d4254-41e9\"",
       "lastModified": "Thu, 24 Dec 2026 16:03:32 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
     "govuk-fulltext": {
       "id": "govuk-fulltext",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:23:51.488Z",
-      "lastSuccessAt": "2026-12-24T16:23:51.488Z",
+      "checkedAt": "2026-12-24T21:28:22.085Z",
+      "lastSuccessAt": "2026-12-24T21:28:22.085Z",
       "discovered": 20,
       "rejected": 0,
       "contentSchema": 3,
