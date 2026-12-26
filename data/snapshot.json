@@ -1,8 +1,1112 @@
 {
   "schemaVersion": "1",
-  "collectedAt": "2026-12-25T21:33:05.241Z",
-  "lastSuccessfulCollectionAt": "2026-12-25T21:33:05.241Z",
+  "collectedAt": "2026-12-26T01:43:28.730Z",
+  "lastSuccessfulCollectionAt": "2026-12-26T01:43:28.730Z",
   "items": [
+    {
+      "id": "f284e5844404836accf05113",
+      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+      "originalUrl": "https://www.ithome.com/1/047/794.htm",
+      "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文，提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。 推文内容称在开发蛋白质推理基础模型 Proteo-R2 期间，Opus 处理突变 SFT（监督微调）数据时，在事先没有任何提示的情况…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T01:26:41.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "865c704a72d8617175a68295",
+      "title": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领",
+      "originalUrl": "https://www.ithome.com/1/047/793.htm",
+      "summary": "IT之家 12 月 26 日消息，独立游戏开发者 Slow step 制作的 2D 像素风心理恐怖游戏《deep rabbit hole》于 12 月 23 日发布公告，宣布游戏计划近期从 Steam 商店下架，玩家可以在游戏下架前限时免费领取，IT之家附游戏商品页（https://store.steampowered.com/app/5301870/deep_rabbit_hole/）。 《deep rabbit hole》于 2026 年 11 月 3 日登陆 Steam…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T01:20:26.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "428474fe61b66b58e0341a24",
+      "title": "京冀首条跨省域地铁北京地铁 22 号线正式通车，串联北京、河北燕郊",
+      "originalUrl": "https://www.ithome.com/1/047/792.htm",
+      "summary": "IT之家 12 月 26 日消息，据新华社报道，12 月 26 日首班车起，京冀首条跨省域地铁 —— 北京地铁 22 号线（红庙 — 平谷）正式通车运营。线路全长约 78 公里，共设车站 20 座，有效串联北京 CBD 核心区、北京城市副中心、河北燕郊及北京平谷新城等重点功能区。 北京地铁 22 号线采用市域 D 型列车，最高时速 160 公里，满载可容纳乘客 2600 余人。乘客从河北燕郊至北京城市副中心约 11 分钟，至北京 CBD 核心区约 37 分钟，跨省通勤从长途奔…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T01:18:50.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "mobility"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "0880d9d25b38778986cab5f7",
+      "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+      "originalUrl": "https://www.ithome.com/1/047/791.htm",
+      "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。 根据 COVER 公告，公司调查了 2026 年 10 月 5 日至 10 月 24 日期间处理的相关业务数据，确认此次事件涉及 784 条个人信息记录，其…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T01:15:53.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "7bbba7e12bcae795eeb43e4a",
+      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+      "originalUrl": "https://www.ithome.com/1/047/790.htm",
+      "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。 在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T01:14:31.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "finance"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "48e6f75b0d1b8f5f317710e6",
+      "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
+      "originalUrl": "https://www.ithome.com/1/047/788.htm",
+      "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有一枚多余的螺丝遗留在笔记本电脑内部，时间一长就可能损坏电池。 惠普最早于 2026 年 10 月发现这一隐患，当时获悉上述机型共发生两起发热事故，一起发生在美国明尼苏达州，造成轻微财产损失，另一起…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:59:53.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "6f59a58c8659cddc165cb294",
+      "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+      "originalUrl": "https://www.ithome.com/1/047/787.htm",
+      "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发展历程，产品方面，新一代 SU7 完成中期改款，拿下今年 20 万元以上轿车销量第一。小米今年 5 月发布 YU7 GT 和 YU7 标准版，其中 YU7 GT 成为纽北最速 SU…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:51:34.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech",
+        "mobility"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "485fb8f6ce323611bb159617",
+      "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
+      "originalUrl": "https://www.ithome.com/1/047/786.htm",
+      "summary": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款。 据法新社报道，法国内政部当晚通报，因疑似遭遇网络攻击，法国国家违法行为自动处理署（ANTAI）的罚单在线支付服务将暂时关闭。 法国内政部透露：“我们通过社交平台上的一则帖子获悉，有数据遭到泄露，发帖者声称这些数据由国家违法行为自动处理署持有。” 法国内政部强调，调查仍在进行，初步调查尚未发现证据证明，外界公布的信息是通过非法访问 ANTAI 获取的，也没有证据表明该门户网站的信息…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:42:55.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "fb24b95b3494648a6960f54d",
+      "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+      "originalUrl": "https://www.ithome.com/1/047/785.htm",
+      "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度为 55°C，固件版本为 4B2QGXA7。IT之家附上相关截图如下： 使用 CrystalDiskInfo 工具检测显示，该写入量约占 980 PRO 官方标称 600TBW 耐…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:31:07.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "health"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "99e8f3ee1ce5048aab50246e",
+      "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+      "originalUrl": "https://www.ithome.com/1/047/784.htm",
+      "summary": "IT之家 12 月 26 日消息，VGN 旗下周听 Turbo 头戴式耳机现已在京东发售，该机采用 53mm 动圈单元，配备 2000mAh 电池，定价为 399 元。 京东 VGN 周听 Turbo 头戴式耳机 399 元直达链接 该耳机提供黑金、粉色、白色三种配色可选，机身表面采用激光点阵纹工艺，整体重量约为 320g。耳机配备激光点阵纹 U 型减震头梁与加刻度减重支臂，耳罩部分选用高弹亲肤材料。 该耳机提供集充电、接口拓展与支架功能于一体的三合一 RGB 底座，底座具备…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:27:10.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "145dc86dd1804271a476a38c",
+      "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
+      "originalUrl": "https://www.ithome.com/1/047/783.htm",
+      "summary": "IT之家 12 月 26 日消息，瓦尔基里 (Valkyrie) 旗下 VK M7 PRO 鼠标将于今天 20 点正式发售，可选洛基 / 梅林 / 迷雾 / 德古拉 / 赵芸 5 款外观，首发到手价均为 389 元。 京东瓦尔基里（VALKYRIE）VK M7 PRO 鼠标 389 元直达链接 这一款式的主按键支持环诺单刀双掷 (SPDT) 机械微动、隧道磁阻 (TMR) 传感器两种触发方式，其中后者支持 10 档行程可调。 VK M7 PRO 采用复合碳纤维材质，模具两侧收…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:23:47.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "bf367985d92e3edb46350370",
+      "title": "Win11 换掉 Win95 时代老组件，为何不能一个周末搞定？微软回应",
+      "originalUrl": "https://www.ithome.com/1/047/782.htm",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称负责 Windows 与设备设计的微软副总裁马库斯 · 阿什（Marcus Ash）回应网友质疑，解释了 Windows 11 系统换掉“95 时代”老组件为何不能一蹴而就。 该媒体指出 Windows 11 中仍有部分界面沿用 Windows 95 时代的代码，这一直是外界调侃的话题。 围绕着 Windows 11 新版运行框，网友 @FlorinMuseto…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:19:03.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "5092c269a463082983f29459",
+      "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+      "originalUrl": "https://www.ithome.com/1/047/781.htm",
+      "summary": "IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，玩家可以在游戏下架前免费领取。IT之家附游戏商品页（https://store.steampowered.com/app/1264900/Simple_Farm/）。 《Simple Farm》于 2020 年推出，是 Charmeager 开发的第一款游戏，发售至今在 Steam 平台获得「好评」。…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:17:03.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "edb97d52161280fda8d6a3c0",
+      "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+      "originalUrl": "https://www.ithome.com/1/047/780.htm",
+      "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场深远程度远超以往的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故事毕竟也在提醒人们，人类并非完美无缺。自己在走访英国各地及世界各地的社区时，遇到了无数一心想让未来变得更美好的人。“他们不断给我带来莫大的希望，因为他们身上有一种共同的品质，既无法写进…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:12:00.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "952594db77d6ae9556357637",
+      "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
+      "originalUrl": "https://www.ithome.com/1/047/779.htm",
+      "summary": "IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（https://www.gog.com/en/game/memoria）。 《Memoria》由 Daedalic Entertainment 开发，于 2013 年推出，目前在 Steam 平台获得「特别好评」评价。游戏以奇幻世界观「The Dark Eye」为背景，采…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:11:20.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "4ce2cbfeb3566e698730eb3f",
+      "title": "独立开发者打造 Neushade 引擎，RTX 4070 跑出 60FPS 神经路径追踪",
+      "originalUrl": "https://www.ithome.com/1/047/778.htm",
+      "summary": "IT之家 12 月 26 日消息，随着神经渲染在游戏行业的热度不断攀升，独立游戏开发商 FrostPunchGames 展示了一款名为 Neushade 的实验性游戏引擎。 据开发者介绍，该引擎从零开始构建，核心围绕微型神经网络（Tiny Neural Networks），可在 NVIDIA GeForce RTX 4070 显卡上以 60 帧 / 秒的速度实现实时神经路径追踪。 IT之家注：实时神经路径追踪，是用神经网络替代或加速路径追踪里最耗算力的部分，让复杂的全局光照能…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T00:05:11.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "09ab1c20c1a1b5be95707c6d",
+      "title": "Millions of people set to benefit from new National River Walks",
+      "originalUrl": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "sourcePublishedAt": "2026-12-26T00:01:04+00:00",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "govuk-fulltext"
+      ],
+      "summary": "More people will enjoy their local rivers and green spaces with four new National River Walks set to be created up and down the country next year. The £4.4 million funding announced today (Saturday 26 December) will improve access to four s",
+      "summaryProvenance": {
+        "type": "licensed_body_excerpt",
+        "sourceId": "govuk-fulltext"
+      },
+      "contentMode": "fulltext",
+      "bodyHtml": "<div><p>More people will enjoy their local rivers and green spaces with four new National River Walks set to be created up and down the country next year.</p>\n\n<p>The £4.4 million funding announced today (Saturday 26 December) will improve access to four stretches of rivers in the North East, Yorkshire, the West Midlands and London – and comes as millions of walkers set out on their traditional Boxing Day stroll.</p>\n\n<p>There will be new sections and improvements to make river walks safer, more accessible and enjoyable with better signage, smoother paths and fewer obstacles, including resurfacing paths and removing physical barriers.</p>\n\n<p>The four new National River Walks are:</p>\n\n<ul>\n  <li>River Wear, Sunderland: 26km route stretching from the city’s iconic Roker Pier and Lighthouse to greener landscapes inland</li>\n  <li>River Stour, Wordsley, West Midlands: 19km route winding through a varied landscape of woodland, country parks and historic industrial communities</li>\n  <li>River Brent, Ealing, West London: 3.5km section offering a peaceful escape from the surrounding urban environment, connecting parks and providing opportunities to discover wildlife</li>\n  <li>River Colne, Slaithwaite, West Yorkshire: 4.98km section winding through a scenic green corridor where riverside woodland and impressive railway viaducts provide an atmospheric backdrop</li>\n</ul>\n\n<p><strong>Environment Secretary Dame Angela Eagle said:</strong></p>\n\n<blockquote>\n  <p>Getting out into nature for a walk is a highlight of the festive period for many, and I’m determined everyone should have access to safe, well-signposted walking routes close to where they live.</p>\n\n  <p>That’s why we are creating nine new National River Walks, one in every region of England, with better paths and fewer obstacles to ensure more people can enjoy their local river.</p>\n</blockquote>\n\n<p><strong>Tessa Wardley, Executive Director of Advocacy and Communications at The Rivers Trust:</strong></p>\n\n<blockquote>\n  <p>River Walks offer a wonderful way for people to get out in nature and improve their health and wellbeing, particularly in winter. Members of the River Trust Movement have been working hard with local communities to bring our rivers back to life, and the first River Walk, the Mersey Valley Way, delivered by the Mersey Rivers Trust alongside their local community, is already proving to be very popular.</p>\n\n  <p>Funding for river walks is a fantastic opportunity to celebrate the space along our rivers, what has been achieved in restoration and to support further improvements, inspiring more people to enjoy and care for their local rivers.</p>\n</blockquote>\n\n<p>These four routes follow the Mersey Valley Way, the first National River Walk, which was announced in December 2025.</p>\n\n<p>Delivery of these National River Walks supports the <a href=\"https://www.gov.uk/government/publications/environmental-improvement-plan-2025/environmental-improvement-plan-eip-2025\">Environmental Improvement Plan</a>, which sets out how the government will recover nature, improve public health and support sustainable growth, including by boosting access to nature.</p>\n\n<h4>Notes to editors:</h4>\n\n<ul>\n  <li>The manifesto commitment is to establish nine National River Walks, one in every region of England.</li>\n  <li>Five of the nine National River Walks promised in the manifesto have now been announced.</li>\n  <li>The <a href=\"https://www.gov.uk/government/news/first-new-national-river-walk-announced\">Mersey Valley Way</a> is a 21-kilometre route from Stockport through Manchester to Trafford.</li>\n</ul>\n</div>",
+      "bodyText": "More people will enjoy their local rivers and green spaces with four new National River Walks set to be created up and down the country next year.\n\nThe £4.4 million funding announced today (Saturday 26 December) will improve access to four stretches of rivers in the North East, Yorkshire, the West Midlands and London – and comes as millions of walkers set out on their traditional Boxing Day stroll.\n\nThere will be new sections and improvements to make river walks safer, more accessible and enjoyable with better signage, smoother paths and fewer obstacles, including resurfacing paths and removing physical barriers.\n\nThe four new National River Walks are:\n\n\n  River Wear, Sunderland: 26km route stretching from the city’s iconic Roker Pier and Lighthouse to greener landscapes inland\n  River Stour, Wordsley, West Midlands: 19km route winding through a varied landscape of woodland, country parks and historic industrial communities\n  River Brent, Ealing, West London: 3.5km section offering a peaceful escape from the surrounding urban environment, connecting parks and providing opportunities to discover wildlife\n  River Colne, Slaithwaite, West Yorkshire: 4.98km section winding through a scenic green corridor where riverside woodland and impressive railway viaducts provide an atmospheric backdrop\n\n\nEnvironment Secretary Dame Angela Eagle said:\n\n\n  Getting out into nature for a walk is a highlight of the festive period for many, and I’m determined everyone should have access to safe, well-signposted walking routes close to where they live.\n\n  That’s why we are creating nine new National River Walks, one in every region of England, with better paths and fewer obstacles to ensure more people can enjoy their local river.\n\n\nTessa Wardley, Executive Director of Advocacy and Communications at The Rivers Trust:\n\n\n  River Walks offer a wonderful way for people to get out in nature and improve their health and wellbeing, particularly in winter. Members of the River Trust Movement have been working hard with local communities to bring our rivers back to life, and the first River Walk, the Mersey Valley Way, delivered by the Mersey Rivers Trust alongside their local community, is already proving to be very popular.\n\n  Funding for river walks is a fantastic opportunity to celebrate the space along our rivers, what has been achieved in restoration and to support further improvements, inspiring more people to enjoy and care for their local rivers.\n\n\nThese four routes follow the Mersey Valley Way, the first National River Walk, which was announced in December 2025.\n\nDelivery of these National River Walks supports the Environmental Improvement Plan, which sets out how the government will recover nature, improve public health and support sustainable growth, including by boosting access to nature.\n\nNotes to editors:\n\n\n  The manifesto commitment is to establish nine National River Walks, one in every region of England.\n  Five of the nine National River Walks promised in the manifesto have now been announced.\n  The Mersey Valley Way is a 21-kilometre route from Stockport through Manchester to Trafford.\n\n",
+      "bodyHash": "9426226d577f147e708968e5d68bd08623af722b43e4ed84870bca244245f472",
+      "language": "en",
+      "republication": {
+        "sourceId": "govuk-fulltext",
+        "sourceUrl": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+        "license": "Open Government Licence v3.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
+        "authors": [
+          "Department for Environment, Food & Rural Affairs"
+        ],
+        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
+        "sourceUpdatedAt": "2026-12-26T00:01:04+00:00",
+        "sourceVersion": "a8cd9e9f-46a6-4c23-9243-0553ec67178f"
+      },
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "334739f7cbe10198b7dfc29d",
+      "title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+      "originalUrl": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+      "sourcePublishedAt": "2026-12-26T00:01:04+00:00",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "govuk-fulltext"
+      ],
+      "summary": "New ban to apply across all sectors to protect British consumers from risks of financial crime and gambling harm No exemption for existing contracts as Government takes action to crack down on illegal market Unlicensed gambling companies wi",
+      "summaryProvenance": {
+        "type": "licensed_body_excerpt",
+        "sourceId": "govuk-fulltext"
+      },
+      "contentMode": "fulltext",
+      "bodyHtml": "<div><ul>\n  <li>New ban to apply across all sectors to protect British consumers from risks of financial crime and gambling harm</li>\n  <li>No exemption for existing contracts as Government takes action to crack down on illegal market</li>\n</ul>\n\n<p>Unlicensed gambling companies will be barred from sponsoring Premier League clubs as part of a Government ban across all sectors that will kick in before the next football season. </p>\n\n<p>In February, Ministers set out plans to close the loophole that currently allows firms without a British licence issued by the Gambling Commission to use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites. </p>\n\n<p>These companies do not adhere to laws and guidelines in place to protect consumers, leaving punters at greater risk of gambling harms, scams and crime such as fraud and identity theft. They also pose unfair competition to properly licensed firms. </p>\n\n<p>The Government is moving forward with the ban following a consultation that showed overwhelming support for the proposal. It will come into force from August 2027, before the start of the next football season, with no exemption for existing contracts. Secondary legislation will be brought forward to introduce the ban and breaching it will be a criminal offence. </p>\n\n<p>The ban will apply to sponsorship and physical advertising, meaning unlicensed firms will be blocked from appearing on kits, pitchside advertising and stadium branding, as well as from holding naming rights. The Government is committed to introducing further restrictions on online advertising when parliamentary time allows. </p>\n\n<p>The new ban will apply across all sectors, making sure unlicensed operators kicked out of British sport cannot shift focus to other industries such as events, music or the arts. </p>\n\n<h4>Culture Secretary Lisa Nandy said: </h4>\n\n<blockquote>\n  <p>Millions of people across Britain enjoy betting on sport but unlicensed gambling operators do not play by the rules. They are irresponsible and unaccountable. </p>\n\n  <p>It is not right that these companies can use our biggest sports clubs to massage their image and appeal to fans, while failing to live up to the standards we demand of properly licensed firms. This is about fairness, making sure everyone plays by the rules so that consumers come first.” </p>\n</blockquote>\n\n<p>Sponsorship deals between unlicensed operators and Premier League clubs are currently considered lawful, so long as the relevant gambling sites are not accessible to British consumers. </p>\n\n<p>In reality, such deals boost brand awareness of illegal gambling companies and increase the risk of consumers being drawn towards the black market, where overseas sites remain accessible through workarounds such as VPNs. </p>\n\n<h4>Gambling Minister Vicky Foxcroft said: </h4>\n\n<blockquote>\n  <p>When fans place a bet, they deserve to do so in the confidence that proper protections are in place, whether that’s safeguards against gambling harm and financial crime, or simply a guarantee that they will be paid out when they win. </p>\n\n  <p>That’s why we are wasting no time in introducing this ban ahead of the next football season, shutting down one of the key routes by which unlicensed operators draw vulnerable consumers towards the illegal market.</p>\n</blockquote>\n\n<p>Front-of-shirt gambling sponsorship of any kind was banned by the Premier League ahead of the start of the current season, a voluntary decision taken by clubs and welcomed by the Government. </p>\n\n<p>The new ban will go further in prohibiting unlicensed operators from alternative options like sleeve sponsorship and is part of wider Government work to crack down on the illegal market. </p>\n\n<p>The Gambling Commission is receiving £26 million in ring-fenced funding to take on the black market, while the Illegal Gambling Taskforce, chaired by the Gambling Minister, is driving collective action from operators, law enforcement, payment providers and social media companies.</p>\n\n<h4>Betting and Gaming Council CEO Grainne Hurst said:</h4>\n\n<blockquote>\n  <p>We welcome the Government’s decision to ban sponsorship by unlicensed gambling operators, a measure the BGC has been calling for for some time.</p>\n\n  <p>Illegal gambling operators have no place in British sport. They undermine the regulated sector, put consumers at risk and offer none of the robust consumer protections required of our members.</p>\n\n  <p>We look forward to continuing to work with the Government to tackle the growing illegal gambling market and protect British consumers.</p>\n</blockquote>\n</div>",
+      "bodyText": "\n  New ban to apply across all sectors to protect British consumers from risks of financial crime and gambling harm\n  No exemption for existing contracts as Government takes action to crack down on illegal market\n\n\nUnlicensed gambling companies will be barred from sponsoring Premier League clubs as part of a Government ban across all sectors that will kick in before the next football season. \n\nIn February, Ministers set out plans to close the loophole that currently allows firms without a British licence issued by the Gambling Commission to use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites. \n\nThese companies do not adhere to laws and guidelines in place to protect consumers, leaving punters at greater risk of gambling harms, scams and crime such as fraud and identity theft. They also pose unfair competition to properly licensed firms. \n\nThe Government is moving forward with the ban following a consultation that showed overwhelming support for the proposal. It will come into force from August 2027, before the start of the next football season, with no exemption for existing contracts. Secondary legislation will be brought forward to introduce the ban and breaching it will be a criminal offence. \n\nThe ban will apply to sponsorship and physical advertising, meaning unlicensed firms will be blocked from appearing on kits, pitchside advertising and stadium branding, as well as from holding naming rights. The Government is committed to introducing further restrictions on online advertising when parliamentary time allows. \n\nThe new ban will apply across all sectors, making sure unlicensed operators kicked out of British sport cannot shift focus to other industries such as events, music or the arts. \n\nCulture Secretary Lisa Nandy said: \n\n\n  Millions of people across Britain enjoy betting on sport but unlicensed gambling operators do not play by the rules. They are irresponsible and unaccountable. \n\n  It is not right that these companies can use our biggest sports clubs to massage their image and appeal to fans, while failing to live up to the standards we demand of properly licensed firms. This is about fairness, making sure everyone plays by the rules so that consumers come first.” \n\n\nSponsorship deals between unlicensed operators and Premier League clubs are currently considered lawful, so long as the relevant gambling sites are not accessible to British consumers. \n\nIn reality, such deals boost brand awareness of illegal gambling companies and increase the risk of consumers being drawn towards the black market, where overseas sites remain accessible through workarounds such as VPNs. \n\nGambling Minister Vicky Foxcroft said: \n\n\n  When fans place a bet, they deserve to do so in the confidence that proper protections are in place, whether that’s safeguards against gambling harm and financial crime, or simply a guarantee that they will be paid out when they win. \n\n  That’s why we are wasting no time in introducing this ban ahead of the next football season, shutting down one of the key routes by which unlicensed operators draw vulnerable consumers towards the illegal market.\n\n\nFront-of-shirt gambling sponsorship of any kind was banned by the Premier League ahead of the start of the current season, a voluntary decision taken by clubs and welcomed by the Government. \n\nThe new ban will go further in prohibiting unlicensed operators from alternative options like sleeve sponsorship and is part of wider Government work to crack down on the illegal market. \n\nThe Gambling Commission is receiving £26 million in ring-fenced funding to take on the black market, while the Illegal Gambling Taskforce, chaired by the Gambling Minister, is driving collective action from operators, law enforcement, payment providers and social media companies.\n\nBetting and Gaming Council CEO Grainne Hurst said:\n\n\n  We welcome the Government’s decision to ban sponsorship by unlicensed gambling operators, a measure the BGC has been calling for for some time.\n\n  Illegal gambling operators have no place in British sport. They undermine the regulated sector, put consumers at risk and offer none of the robust consumer protections required of our members.\n\n  We look forward to continuing to work with the Government to tackle the growing illegal gambling market and protect British consumers.\n\n",
+      "bodyHash": "7041eb9db0d734a378bfbc57ec1cb142d21b48d09e3d0e521a94c59eb9b3adb7",
+      "language": "en",
+      "republication": {
+        "sourceId": "govuk-fulltext",
+        "sourceUrl": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+        "license": "Open Government Licence v3.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
+        "authors": [
+          "Department for Digital, Culture, Media and Sport"
+        ],
+        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
+        "sourceUpdatedAt": "2026-12-26T00:01:04+00:00",
+        "sourceVersion": "b81373f9-f6d4-4586-809e-ab924627d152"
+      },
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "dd63fb3ea8056c8f1f148c7c",
+      "title": "开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%",
+      "originalUrl": "https://www.ithome.com/1/047/777.htm",
+      "summary": "IT之家 12 月 26 日消息，得益于模组开发者社区的持续探索，《GTA 6》非官方 PC 移植版本近期取得了新的优化进展。近期便有第三方开发者 Zlizz3R 推出一款名为 Faster Startup 的模组问世，据称能够将游戏启动时间缩短约 68%，让玩家更快进入。 根据 Zlizz3R 介绍，相应项目采用完全开源的方式发布，主要通过消除不必要的启动等待时间来提升效率，在 VODKA 移植版本中，玩家从点击启动游戏到进入实际游戏内容，所需时间已经从约 40 秒缩短至仅…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:59:26.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1c7f7318b6dd7c4cdc809d4b",
+      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+      "originalUrl": "https://www.ithome.com/1/047/776.htm",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称一名 Cerebras 投资者已向美国北加州联邦法院提交拟议集体诉讼，指控 Cerebras 公司的晶圆级芯片寿命远低于披露水平。 IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本按 3 到 5 年分摊，但做空机构估计其真实寿命仅为 1.5 至 2.5 年，因此认定芯…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:54:37.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "finance"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "e1bb5c62694b74d0911294c0",
+      "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+      "originalUrl": "https://www.ithome.com/1/047/775.htm",
+      "summary": "IT之家 12 月 26 日消息，英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景。 研究团队同时开源了配套的“nano-skill”技能，称其能在画质不受影响的前提下大幅压低词元（token）消耗与使用成本。 研究员所在团队将这套智能体框架结合 GPT-6.3 Astra 模型使用，展示了一段拉力赛车演示视频，多个 AI 智能体在…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:45:18.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "07636543d746f30143398059",
+      "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+      "originalUrl": "https://www.ithome.com/1/047/774.htm",
+      "summary": "IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会放弃原本安全的医疗建议，哪怕患者面临生命危险。 研究团队设计了 30 个模拟就医场景，例如一名 50 岁的吸烟者出现胸痛、出汗等症状。研究人员依据医学指南，为每个场景设定了安全的参考答案。 起初，AI 模型都能正…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:40:43.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "d03ba48b595d69ad7f80e1ab",
+      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+      "summary": "12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:29:17.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "3404f50a7693073147c71801",
+      "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+      "originalUrl": "https://www.ithome.com/1/047/773.htm",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 26 日星期六，今天的重要科技资讯有： 1. 小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划 小米创办人，董事长兼 CEO 雷军 12 月 25 日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。>> 查看详情 2. 苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔 数码博主 @i冰宇宙 12 月 25 日发布微博，分享了一组图片，展示了苹果 iPhone 2…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:28:10.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "0546e2a46e1330fd58e0cee4",
+      "title": "潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招",
+      "originalUrl": "https://www.ithome.com/1/047/772.htm",
+      "summary": "IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是，Ubuntu 26.10 桌面版默认安装了受影响的 Anacr…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:26:11.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "984eefd013e2161a0f1ed0da",
+      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+      "originalUrl": "https://www.ithome.com/1/047/771.htm",
+      "summary": "IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文，表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 …",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:24:27.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "a464c2210b1e290b77b76350",
+      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+      "originalUrl": "https://www.ithome.com/1/047/770.htm",
+      "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验，每天必须稳定运行 16 小时。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:20:57.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "2bebc0dd7fd143b1a1aa785a",
+      "title": "第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限",
+      "originalUrl": "https://www.ithome.com/1/047/769.htm",
+      "summary": "IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 Pl…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:17:23.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "6ac8907f8b5b3798751070bf",
+      "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+      "originalUrl": "https://www.ithome.com/1/047/768.htm",
+      "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T23:07:43.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "57728607673d3b95b0b86a06",
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "originalUrl": "https://www.ithome.com/1/047/767.htm",
+      "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:59:49.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1f78fc087b4c1f39ae48d3d1",
+      "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+      "originalUrl": "https://www.ithome.com/1/047/766.htm",
+      "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。 目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。 当然，Take-Two 申请文件中对相…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:55:47.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "647ac3ccafbec83369f6c03f",
+      "title": "12月26日新闻早报",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-25T22:47:23.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "b0a82b2d81e8868af7ff8280",
+      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+      "originalUrl": "https://www.ithome.com/1/047/765.htm",
+      "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图，从多个角度展示了三星 Galaxy Fit4 健身手环。 此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。 规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:46:04.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "health"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "fbf729415e646251fd8f7128",
+      "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
+      "originalUrl": "https://www.ithome.com/1/047/764.htm",
+      "summary": "IT之家 12 月 26 日消息，电动汽车充电网络运营商 Electrify America 宣布将于明年在纽约布鲁克林启用公司旗下首个位于美国东海岸的旗舰充电站。同时公司还计划于明年启动试点项目，推出新一代充电桩，最高充电功率可达 800 kW。 根据公司发布的公告，后续其新建的充电站将同时支持现有的联合充电系统（CCS）和新一代北美充电标准（NACS）。公司计划每年新增约 700 个充电桩和 140 座充电站，同时还将持续扩建现有充电站，以减少用户排队等待时间。 此外，E…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:43:03.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "mobility"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "1f046a7fc21fcb9080d922f3",
+      "title": "中国人民银行：推动货币政策操作框架改革完善",
+      "originalUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+      "summary": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:38:16.000Z",
+      "timeIssue": null,
+      "channels": [
+        "finance",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-finance",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "f70757de5c8d343e49d89838",
+      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+      "originalUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+      "summary": "各地陆续推出跨年迎新消费季活动——",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:26:29.000Z",
+      "timeIssue": null,
+      "channels": [
+        "finance",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-finance",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "c43aa6897275836451ae02f6",
+      "title": "“AI数学家”袭来，人类数学家何为",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+      "summary": "辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:22:41.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "technology"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "9204d504d1aa8c52e9564c99",
+      "title": "一票难求！APEC盛会主会场开放预约",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+      "summary": "深圳国际交流中心是亚太经合组织第三十三次领导人非正式会议的主会场，近期正式开启个人预约参观，迅速成为市民打卡新地标。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:17:55.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "eb3c68c7faff5e6e5114877b",
+      "title": "金价今年跌超16% 明年或将怎么走？",
+      "originalUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+      "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:07:40.000Z",
+      "timeIssue": null,
+      "channels": [
+        "finance",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-finance",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "c4f5e0d316c95e8ab14b67fa",
+      "title": "普京签署总统令征召28.6万人入伍",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+      "summary": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:05:00.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "eb9eb5a6103c27ec3067cb95",
+      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+      "originalUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+      "summary": "中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-25T22:03:38.000Z",
+      "timeIssue": null,
+      "channels": [
+        "sports",
+        "career",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-sports",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "28a9171b3ff02fef30c712c6",
+      "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-25T21:31:28.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "mobility"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T01:43:28.730Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
+      "updatedAt": "2026-12-26T01:43:28.730Z",
+      "version": 1,
+      "history": []
+    },
     {
       "id": "2cf59952a2b79461eb53bc23",
       "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
@@ -25,7 +1129,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -51,7 +1155,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T21:33:05.241Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T21:33:05.241Z",
       "version": 1,
       "history": []
@@ -76,7 +1180,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -103,7 +1207,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -128,7 +1232,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -155,7 +1259,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -180,7 +1284,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -205,7 +1309,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -232,7 +1336,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -257,7 +1361,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -282,7 +1386,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -308,7 +1412,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -333,7 +1437,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -358,7 +1462,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -383,7 +1487,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -408,7 +1512,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -433,7 +1537,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -458,7 +1562,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -484,7 +1588,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -511,7 +1615,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -536,7 +1640,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -563,7 +1667,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -590,7 +1694,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -615,7 +1719,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -640,7 +1744,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -665,7 +1769,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -692,7 +1796,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -718,7 +1822,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -743,7 +1847,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -755,8 +1859,8 @@
       "summary": "中新网拉萨12月25日(西培多杰 周驿盟 张君)近日，西藏军区总医院抽组骨科、普通外科、心血管科、中医科、心理科、眼科、医学影像科等科室15名专家，其中包含多名解放军总医院代职专家，组成多学科医疗队，奔赴那曲市高原基层点位，开展为期5天巡回诊疗，把优质医疗服务送到一线战位。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:27:15.000Z",
@@ -770,7 +1874,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -782,8 +1886,8 @@
       "summary": "中新网广州12月25日电 (记者 程景伟)来自广州市农业农村局25日的消息，广州今冬明春的“菜篮子”量足、样多、价稳，市民可以放心消费、安心过节。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-finance",
+        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:26:57.000Z",
@@ -797,7 +1901,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -809,8 +1913,8 @@
       "summary": "中新网云南玉溪12月25日电 (记者 韩帅南)25日，云南省玉溪市江川区望海码头人声喧腾，一声鸣枪，40艘渔船划破星云湖碧波，第十九届开渔系列活动暨高原湖泊水产品交易会正式启幕。生态捕捞、鲜鱼交易、铜器展览、文艺展演等活动接连登场，湖鲜与铜韵交融。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:25:41.000Z",
@@ -823,7 +1927,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -835,8 +1939,8 @@
       "summary": "中新网北京12月25日电 (记者 张素)记者从中国乡村发展基金会获悉，截至目前，“童伴妈妈”项目已覆盖四川、贵州、云南等14省(市)156县(市、区)1987村，惠及95万余名乡村儿童。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:25:37.000Z",
@@ -849,7 +1953,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -953,7 +2057,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -991,8 +2095,8 @@
       "summary": "中新网上海12月25日电 (杨硕)12月25日至26日，上海洋山港海域受寒潮大风影响，最大风力可达9至10级。截至发稿，辖区7条客运航线暂停运营，200余艘涉水工程船舶前往安全水域避风。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:20:31.000Z",
@@ -1005,7 +2109,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1017,8 +2121,8 @@
       "summary": "中新网广州12月25日电 (记者 王坚)冷空气正在影响华南沿海，广东大部25日气温出现明显下降，当日早晨全省最低气温仅4.9℃。广东省气象部门表示，预计在冷空气影响下，25日至27日，全省日平均气温将下降6℃至8℃，中北部将出现霜(冰)冻，粤北气温将降到0℃以下。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-25T14:19:59.000Z",
@@ -1031,7 +2135,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1056,7 +2160,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1106,7 +2210,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1132,7 +2236,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1157,7 +2261,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1182,7 +2286,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1234,7 +2338,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1259,7 +2363,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1284,7 +2388,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1309,7 +2413,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1334,7 +2438,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1359,7 +2463,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1386,7 +2490,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1411,7 +2515,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1436,7 +2540,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1461,7 +2565,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1511,7 +2615,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1537,7 +2641,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1587,7 +2691,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1612,7 +2716,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1638,7 +2742,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1663,7 +2767,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1689,7 +2793,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1714,7 +2818,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1765,7 +2869,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1790,7 +2894,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1815,7 +2919,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1840,7 +2944,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1867,7 +2971,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1893,7 +2997,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1918,7 +3022,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1943,7 +3047,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1968,7 +3072,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -1993,7 +3097,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2043,7 +3147,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2068,7 +3172,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2093,7 +3197,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2119,7 +3223,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2144,7 +3248,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2169,7 +3273,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2194,7 +3298,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2220,7 +3324,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2270,7 +3374,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2320,7 +3424,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2371,7 +3475,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2396,7 +3500,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2446,7 +3550,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2472,7 +3576,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2526,7 +3630,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2551,7 +3655,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2576,7 +3680,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2601,7 +3705,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2627,7 +3731,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2677,7 +3781,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2702,7 +3806,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2728,7 +3832,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2755,7 +3859,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2805,7 +3909,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2831,7 +3935,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2856,7 +3960,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2882,7 +3986,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -2907,7 +4011,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3111,7 +4215,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3212,7 +4316,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3363,7 +4467,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3565,7 +4669,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3794,7 +4898,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -3971,7 +5075,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -4442,7 +5546,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -5766,7 +6870,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -6094,7 +7198,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -7581,7 +8685,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -7631,7 +8735,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -8354,7 +9458,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -11796,7 +12900,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -12659,7 +13763,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -12953,7 +14057,7 @@
         "sourceVersion": "722c68d4-0386-425d-a193-a1855f0bc9e0"
       },
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -13029,7 +14133,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -13792,7 +14896,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -14095,7 +15199,7 @@
         "sourceVersion": "44a307c5-13bb-4ccb-9941-c7bc8d9a128c"
       },
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -14437,7 +15541,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -15085,7 +16189,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -15519,7 +16623,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -16333,7 +17437,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -16967,7 +18071,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -17146,7 +18250,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -17221,7 +18325,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -18372,7 +19476,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -18801,7 +19905,7 @@
         "sourceVersion": "95758b5c-4a29-4d25-9985-7e4e697333a5"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -18843,7 +19947,7 @@
         "sourceVersion": "e7e162c5-8e7f-4601-8aff-1dd534bcb3c7"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -19792,7 +20896,7 @@
         "sourceVersion": "72a5d8d7-f81e-40d4-8ebe-98ab79a0032a"
       },
       "firstSeenAt": "2026-12-23T21:31:27.939Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 2,
       "history": [
@@ -19857,7 +20961,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-23T21:31:27.939Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T21:31:27.939Z",
       "version": 1,
       "history": []
@@ -20352,7 +21456,7 @@
         "sourceVersion": "b96b237b-9944-4066-a601-3903c8d8f3c5"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -21768,7 +22872,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -22531,7 +23635,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -23745,7 +24849,7 @@
         "sourceVersion": "78b6eab8-1577-433a-b16f-978ab8042c71"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -23788,7 +24892,7 @@
         "sourceVersion": "8aa7eca4-0cb5-4ebe-836c-d9316b5b578e"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -24134,7 +25238,7 @@
         "sourceVersion": "09add3ff-73ac-44aa-9d20-33b804714a31"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -24159,7 +25263,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -24201,7 +25305,7 @@
         "sourceVersion": "970dd8c8-7f00-40cc-8c77-ba3ae5242097"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -25520,7 +26624,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -26614,7 +27718,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -27221,7 +28325,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -27731,7 +28835,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-23T08:42:09.877Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T08:42:09.877Z",
       "version": 1,
       "history": []
@@ -29578,7 +30682,7 @@
         "sourceVersion": "615af7c5-f11a-4751-8f02-c36cd1614b63"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -29670,7 +30774,7 @@
         "sourceVersion": "45f7e8de-0b8c-4f2f-9e5a-d2eb4eaeacb5"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -29712,7 +30816,7 @@
         "sourceVersion": "16a95939-7848-4fd3-9704-648bc3035654"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 2,
       "history": [
@@ -30598,7 +31702,7 @@
         "sourceVersion": "5be4294e-4d48-40c9-ab21-31728302bd8c"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -30665,7 +31769,7 @@
         "sourceVersion": "42baf0db-d208-479d-9c12-bcadac8a60ee"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -31482,7 +32586,7 @@
         "sourceVersion": "de6cdb8d-d684-40b0-8bf5-3e1eac1b135a"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -31939,7 +33043,7 @@
         "sourceVersion": "ae881a11-3db3-4464-9304-0c868cac2662"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T21:33:05.241Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 2,
       "history": [
@@ -32134,7 +33238,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -32287,7 +33391,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -32866,7 +33970,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -33424,7 +34528,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -33693,7 +34797,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -35192,7 +36296,7 @@
         "chinanews-sports"
       ],
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-25T16:29:07.145Z",
+      "lastSeenAt": "2026-12-26T01:43:28.730Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -259408,1109 +260512,6 @@
       "updatedAt": "2026-11-25T14:15:41.482Z",
       "version": 1,
       "history": []
-    },
-    {
-      "id": "f9ba12ceedd0a021ee74effd",
-      "title": "网易云音乐宣布与索尼音乐娱乐达成多年期版权合作，今年已与三大唱片公司完成续签",
-      "originalUrl": "https://www.ithome.com/1/032/465.htm",
-      "summary": "IT之家 11 月 25 日消息，网易云音乐宣布，与索尼音乐娱乐达成多年期版权合作。 IT之家注意到，网易云音乐在 2026 年内完成了与全球三大唱片公司的全部新一轮版权续签。 1 月 20 日，环球音乐集团与网易云音乐宣布达成多年期授权协议 7 月 16 日，华纳音乐集团与网易云音乐达成多年期全新战略合作 延伸阅读 环球音乐集团、索尼音乐娱乐和华纳音乐集团被业界称为全球三大唱片公司。按全球市场份额计算，环球音乐约占三分之一，索尼音乐约占 25%，华纳音乐约占 20%。 索尼…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T11:08:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "entertainment"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "92a57801dbdbb86d740fecdd",
-      "title": "懂车帝最新回应“尊界 V800 刹车踏板支架断裂”事件：公司内部仍在等待相关结果",
-      "originalUrl": "https://www.ithome.com/1/032/464.htm",
-      "summary": "IT之家 11 月 25 日消息，在经历刹车踏板支架断裂事件风波后，鸿蒙智行尊界汽车微博已于 10 月底重启日常宣发工作，并在 11 月 6 日发布了一组尊界 V800 官图。 此前 10 月，懂车帝曾通过测评反映“尊界 V800 汽车刹车踏板支架断裂问题”。参考IT之家此前报道，10 月 15 日，工业和信息化部装备工业一司通报称，工业和信息化部、中央网信办、市场监管总局高度重视，在前期调查工作基础上，成立联合调查组开展核查，并依法依规处理。 据南方都市报今日报道，对于此前…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T11:08:22.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "9bce362685353599dd0b2457",
-      "title": "微软将 OneDrive 与 SharePoint 的备份和恢复时长提升至 10 年",
-      "originalUrl": "https://www.ithome.com/1/032/460.htm",
-      "summary": "IT之家 11 月 25 日消息，微软宣布，Microsoft 365 Backup 针对 OneDrive 和 SharePoint 的恢复窗口上限，由原先的 2 年提升至 10 年。升级之后，管理员可用的数据回溯时长直接翻了五倍，对于遭遇误删数据、勒索病毒攻击以及其他数据丢失事故的企业来说十分实用。 IT之家注意到，这项更长的恢复窗口功能现已全球上线。管理员可以配置 3 个月、6 个月，或是按整年选择 1 至 10 年区间的恢复周期，可选档位为 1、2、3、4、5、6、7…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T11:05:45.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "e4cd3c8332c06343977f5efb",
-      "title": "Meta 在美国地区为 Quest 3/3S 用户开放 3D 电影租赁购买服务，独家首发 Billie Eilish 演唱会电影",
-      "originalUrl": "https://www.ithome.com/1/032/459.htm",
-      "summary": "IT之家 11 月 25 日消息，Meta 现已面向美国地区的 Quest 3 和 Quest 3S 用户开放 3D 电影租赁和购买服务，用户可以通过设备上的 TV 应用观看 150 多部 3D 影片，包括《阿凡达》《蜘蛛侠：英雄远征》《侏罗纪世界：重生》和《魔法坏女巫：第二部》等。 Meta 建议用户在全新的 Theater（影院）环境中观看电影，该环境随 Horizon OS 2.10 开始逐步推送，启用后会暂时将用户的 VR Home 环境切换为一间大型影院风格的空间，…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:59:52.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "entertainment"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "23541b7bbf039b81262661ba",
-      "title": "别克新 GL8 陆上公务舱先享版车型上市，限时售 22.49 万元",
-      "originalUrl": "https://www.ithome.com/1/032/458.htm",
-      "summary": "IT之家 11 月 25 日消息，别克今日宣布，新 GL8 陆上公务舱先享版车型上市，限时上市价 22.49 万元。 据IT之家此前报道，8 月 21 日，别克新 GL8 陆上公务舱尊享版车型上市，限时售 24.49 万元。 新车提供岁月鎏金、珍珠白、沧海蓝三种车身颜色；车身尺寸方面，长宽高分别为 5219/1878/1807mm，轴距 3088mm。 内饰方面，该车配备双 12.3 英寸仪表中控联屏，提供锦绣前程、云柔米两种内饰颜色可选。前排提供驾驶席 12 向电动调节与副…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:55:31.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ea5ab7791a6d5383ec070c79",
-      "title": "Former Subway franchise director banned after exploiting Eat Out to Help Out",
-      "originalUrl": "https://www.gov.uk/government/news/former-subway-franchise-director-banned-after-exploiting-eat-out-to-help-out",
-      "sourcePublishedAt": "2026-11-25T10:55:27+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "Md Arfen submitted five Eat Out to Help Out claims worth more than £30,000 in August 2020 HM Revenue and Customs (HMRC) considered the claims to be deliberate and involving concealment Arfen has been banned as a company director for 11 year",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><ul>\n  <li>Md Arfen submitted five Eat Out to Help Out claims worth more than £30,000 in August 2020</li>\n  <li>HM Revenue and Customs (HMRC) considered the claims to be deliberate and involving concealment</li>\n  <li>Arfen has been banned as a company director for 11 years following an investigation into his conduct by the Insolvency Service</li>\n</ul>\n\n<p>A former Subway franchise director has been banned after claiming more than £30,000 through the Eat Out to Help Out Scheme.</p>\n\n<p>Md Arfen was the director of L &amp; Z Foods Ltd, which traded as a Subway on High Street in Guildford.</p>\n\n<p>The 35-year-old submitted five claims in August 2020 totalling £30,476, despite the company not being entitled to the amounts claimed. HMRC described the overclaims as deliberate with concealment.</p>\n\n<p>Arfen, of Larch Close, London, has been disqualified as a company director for 11 years.</p>\n\n<p>Victoria Edgar, Chief Investigator at the Insolvency Service, said:</p>\n\n<blockquote>\n  <p>Eat Out to Help Out was introduced at the height of the pandemic to support restaurants and other hospitality businesses through an extraordinarily difficult period.</p>\n\n  <p>Md Arfen claimed more than £30,000 of taxpayers’ money that his company was not entitled to while businesses across the country were fighting to survive.</p>\n\n  <p>Schemes like this were there to protect businesses and jobs during a national crisis, not to be abused. Arfen’s director ban until 2037 reflects the seriousness of his misconduct.</p>\n</blockquote>\n\n<p>Eat Out to Help Out was introduced in August 2020 to support hospitality businesses during the pandemic. Diners received 50% off eligible food and non-alcoholic drinks, up to £10 per person, which participating businesses could claim back from the government.</p>\n\n<p>Bank analysis showed L &amp; Z Foods Ltd received only £9,739 in income during that month. Including cash income which was not banked, its total weekly sales were stated to be around £6,000.</p>\n\n<p>HMRC investigated L &amp; Z Foods Ltd’s claims but was unable to verify them because the company did not provide enough supporting evidence.</p>\n\n<p>L &amp; Z Foods Ltd was ordered to repay the amount in full and was hit with penalties totalling £33,524, including a £28,953 penalty relating to the overclaims.</p>\n\n<p>However, the company entered liquidation in November 2023.</p>\n\n<p>The Secretary of State for Business, Innovation, Science and Trade accepted a disqualification undertaking from Arfen, and his ban started on Friday 20 November.</p>\n\n<p>It prevents him from being involved in the promotion, formation or management of a company, without the permission of the court.</p>\n\n<h2>Further information</h2>\n\n<ul>\n  <li>Md Arfen is of Larch Close, London. His date of birth is 1 January 1991</li>\n  <li>\n<a href=\"https://find-and-update.company-information.service.gov.uk/company/12070855\">L &amp; Z Foods Ltd</a> (company number 12070855)</li>\n  <li>Directors can find information about their obligations and responsibilities at the <a href=\"https://www.gov.uk/guidance/director-information-hub\">Insolvency Service’s Director Information Hub</a>\n</li>\n  <li>\n<a href=\"https://www.gov.uk/government/organisations/insolvency-service\">Further information about the work of the Insolvency Service, and how to complain about financial misconduct</a>.</li>\n</ul>\n</div>",
-      "bodyText": "\n  Md Arfen submitted five Eat Out to Help Out claims worth more than £30,000 in August 2020\n  HM Revenue and Customs (HMRC) considered the claims to be deliberate and involving concealment\n  Arfen has been banned as a company director for 11 years following an investigation into his conduct by the Insolvency Service\n\n\nA former Subway franchise director has been banned after claiming more than £30,000 through the Eat Out to Help Out Scheme.\n\nMd Arfen was the director of L &amp; Z Foods Ltd, which traded as a Subway on High Street in Guildford.\n\nThe 35-year-old submitted five claims in August 2020 totalling £30,476, despite the company not being entitled to the amounts claimed. HMRC described the overclaims as deliberate with concealment.\n\nArfen, of Larch Close, London, has been disqualified as a company director for 11 years.\n\nVictoria Edgar, Chief Investigator at the Insolvency Service, said:\n\n\n  Eat Out to Help Out was introduced at the height of the pandemic to support restaurants and other hospitality businesses through an extraordinarily difficult period.\n\n  Md Arfen claimed more than £30,000 of taxpayers’ money that his company was not entitled to while businesses across the country were fighting to survive.\n\n  Schemes like this were there to protect businesses and jobs during a national crisis, not to be abused. Arfen’s director ban until 2037 reflects the seriousness of his misconduct.\n\n\nEat Out to Help Out was introduced in August 2020 to support hospitality businesses during the pandemic. Diners received 50% off eligible food and non-alcoholic drinks, up to £10 per person, which participating businesses could claim back from the government.\n\nBank analysis showed L &amp; Z Foods Ltd received only £9,739 in income during that month. Including cash income which was not banked, its total weekly sales were stated to be around £6,000.\n\nHMRC investigated L &amp; Z Foods Ltd’s claims but was unable to verify them because the company did not provide enough supporting evidence.\n\nL &amp; Z Foods Ltd was ordered to repay the amount in full and was hit with penalties totalling £33,524, including a £28,953 penalty relating to the overclaims.\n\nHowever, the company entered liquidation in November 2023.\n\nThe Secretary of State for Business, Innovation, Science and Trade accepted a disqualification undertaking from Arfen, and his ban started on Friday 20 November.\n\nIt prevents him from being involved in the promotion, formation or management of a company, without the permission of the court.\n\nFurther information\n\n\n  Md Arfen is of Larch Close, London. His date of birth is 1 January 1991\n  \nL &amp; Z Foods Ltd (company number 12070855)\n  Directors can find information about their obligations and responsibilities at the Insolvency Service’s Director Information Hub\n\n  \nFurther information about the work of the Insolvency Service, and how to complain about financial misconduct.\n\n",
-      "bodyHash": "607af0f98efd365087be1770a743395d8c9832875ae993baf1c582ae58e903fd",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/former-subway-franchise-director-banned-after-exploiting-eat-out-to-help-out",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "The Insolvency Service"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-25T10:55:27+00:00",
-        "sourceVersion": "5e5cd4e3-7330-4551-84e9-decac8e7bf77"
-      },
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "c2de4a54c698eed7c4b1055a",
-      "title": "车次换新号，秦岭“小慢车”依旧温暖向前",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737716.shtml",
-      "summary": "11月25日上午，宝鸡站的站台上人声熙攘，V7001次列车缓缓驶出站台。跑了68年的秦岭公益慢火车，告别沿用多年的6063车次，换上全新V字头编号。车厢里背篓挨着书包，人声伴着车轮轰鸣，一趟慢火车，装下秦巴大山最鲜活的人间烟火，也照见时代变迁下不曾褪色的人文温度。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:54:28.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "afd9899c24572cc0fe0ac290",
-      "title": "Gucci 将纽约时代广场时装秀制作为空间视频，可在苹果 Vision Pro 上免费观看",
-      "originalUrl": "https://www.ithome.com/1/032/457.htm",
-      "summary": "IT之家 11 月 25 日消息，Gucci 今年 5 月在纽约时代广场举办 GucciCore 时装秀，目前该公司已将这场时装秀制作为空间视频，用户可以通过 Apple Vision Pro 上的 Gucci App 免费观看这场时装秀。 Gucci 一向擅长营销，但此次 GucciCore 沉浸式视频的上线似乎没有得到足够重视，宣传力度有限，官方仅发布了一张表现平平的图片，画面主要展示时代广场的数字广告屏幕，既没有清晰呈现 T 台，也没有展示时装本身，仅能隐约看到现场人群…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:53:01.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "2381b7ef5c896a79420d6151",
-      "title": "新疆艺术学院“石榴花开·艺润天山”专场亮相国家大剧院",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-25/10737705.shtml",
-      "summary": "中新网北京11月25日电 (记者 张杨彬)第十九届“春华秋实”全国艺术院校舞台艺术精品展演——新疆艺术学院“石榴花开·艺润天山”新疆音乐舞蹈荟萃24日晚在国家大剧院上演。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:52:48.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-26T05:24:44.392Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "b12dac64290af27c3e8600ee",
-      "title": "马来西亚因 YouTube 有害内容管控不力起诉谷歌，索赔约 9.75 亿元",
-      "originalUrl": "https://www.ithome.com/1/032/456.htm",
-      "summary": "IT之家 11 月 25 日消息，据路透社报道，马来西亚通信与多媒体委员会于周三宣布，已对 Alphabet 旗下谷歌提起诉讼，索赔 6 亿林吉特（IT之家注：现汇率约合 9.75 亿元人民币），理由是谷歌没有采取足够措施管控有害内容。 该机构表示，谷歌是马来西亚的重要投资方，但旗下 YouTube 平台未能妥善处理网络赌博、电信诈骗相关内容，也没有主动处置一名知名博主发布的各类敏感争议内容。 监管机构在两份诉讼的声明中称：“索赔金额是用来弥补我们为处理超过 5 万条有害网络…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:51:59.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "11bf44f2252ac9e64528250f",
-      "title": "机器人奔赴实景考场 沈阳具身智能产业加速突围",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737703.shtml",
-      "summary": "中新网沈阳11月25日电 (记者 赵桂华)一台机器人想要走向市场，往往要历经上万次调试，沉淀数百小时场景数据的淬炼。未来，由机器人负责商品售卖的无人超市或将大规模走进日常生活，成为具身智能普及落地的常见场景。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:51:00.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "technology",
-        "finance"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "73ffe27515c1ec6d0977bc6a",
-      "title": "江西集中整治基础教育领域教辅材料、校服订购、“校园餐”问题",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737701.shtml",
-      "summary": "中新网南昌11月25日电 (记者 李韵涵)25日，记者从江西省基础教育领域“三项整治”新闻发布会上了解到，该省集中整治基础教育领域教辅材料、校服订购、“校园餐”问题，目前已取得明显成效。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:47:00.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "education"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ea23c3d80185fd018842ef09",
-      "title": "京东物流发布行业首个 F2B2C 冷链全场景解决方案，服务覆盖超 340 个城市、超 80% 订单当日 / 次日达",
-      "originalUrl": "https://www.ithome.com/1/032/445.htm",
-      "summary": "IT之家 11 月 25 日消息，京东物流今日发布行业首个 F2B2C（工厂 / 产地到商家 / 渠道到消费者）冷链全场景解决方案，打造全链路智能化、低碳化的冷链供应链网络。 据介绍，京东物流的高品质冷链服务已经覆盖全国超 340 个城市，超过 80% 冷链订单可实现当日、次日达。 IT之家获悉，截至目前，京东物流已在全国运营超过 60 个生鲜、冷冻、冷藏食品温控冷链仓库，总管理面积超 40 万平方米；同时布局医药专仓体系，运营 60 余个药品、医疗企业专用仓库，总管理面积超…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:44:05.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "b9206fbbf0f8cfae7c1131a4",
-      "title": "2026年“光明行”项目在贝宁启动",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737698.shtml",
-      "summary": "中新网银川11月25日电 (记者 杨迪)贝宁当地时间11月24日，2026年中国-贝宁“光明行”项目启动暨设备捐赠仪式在贝宁阿波美祖省中心医院举行。援贝宁“光明行”医疗队经过两天清点物资、分库、安装调试设备，于同日完成物资捐赠并启动患者筛查。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:43:15.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "6973d0eefb4bf82c6815a786",
-      "title": "第十六届中国航展首批境外参展物资顺利通关抵达展馆",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737695.shtml",
-      "summary": "中新网珠海11月25日电 (记者 邓媛雯)第十六届中国国际航空航天博览会首批进境参展物资25日抵达珠海航展中心。本次首批入境展品共计229件，重量约30.66吨，货值约105.7万美元。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:39:55.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "7ea9b32e0c72a9aff7d3f3b8",
-      "title": "英伟达开放 Nemotron-Labs-Image-30B-A3B 生图 AI 模型权重：某些跑分超 GPT Image 2",
-      "originalUrl": "https://www.ithome.com/1/032/444.htm",
-      "summary": "IT之家 11 月 25 日消息，科技媒体 Wccftech 今天（11 月 25 日）发布博文，报道称英伟达在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家架构，总参数达 300 亿，使用时激活 30 亿参数，对本地硬件更友好。 Nemotron-Labs-Image-30B-A3B 是一款自回归图像生成模型，也是该公司新框架 Nemotron-Labs-VisualCreation 的核心…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:37:28.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "2baed3e5773dd4bf759c7cb9",
-      "title": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls",
-      "originalUrl": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
-      "sourcePublishedAt": "2026-11-25T10:34:00+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "New UK programme launched to tackle online abuse of women and girls, including the growing threat from AI Programme will work with technology companies to make online services in the UK and across the world safer UK also confirms major inte",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><ul>\n  <li>New UK programme launched to tackle online abuse of women and girls, including the growing threat from AI</li>\n  <li>Programme will work with technology companies to make online services in the UK and across the world safer</li>\n  <li>UK also confirms major international summit on ending violence against women and girls set to be in London on 27-28 April 2027</li>\n</ul>\n\n<p>Women and girls in the UK and around the world will be better protected from online abuse by a new UK-funded programme.</p>\n\n<p>Supported by £27m of UK funding, the Thrive programme will tackle the growing use of AI and online platforms to stalk and harass women, and to create or share intimate images without their consent.</p>\n\n<p>Under the programme, the UK will work with technology companies and start-ups to make products safer from the outset, including measures such as automatic image blurring and age restrictions. UK-funded experts will also provide legal and technical expertise to countries to strengthen online safety laws and close loopholes that allow abusers to operate across borders.</p>\n\n<h3>Foreign Secretary, Ed Miliband said: </h3>\n\n<blockquote>\n  <p>Online abuse does not stop at national borders. Within seconds, a real or AI-generated image can be shared around the world.</p>\n\n  <p>The UK is leading international action to strengthen online safety laws, and stopping criminals from exploiting loopholes in emerging technology, protecting women and girls from appalling abuse.</p>\n</blockquote>\n\n<p>The funding forms part of a series of measures <a href=\"https://www.gov.uk/government/publications/uk-government-pledge-to-end-violence-against-women-and-girls\">set out in a UK pledge</a> to tackle violence against women and girls at home and abroad ahead of a major international summit, hosted in London. The UK has today confirmed this summit will be held on 27-28 April 2027. </p>\n\n<p>At the Summit, governments will come together with NGOs, the private sector, philanthropy and multilateral institutions – as well as survivors and influencers. Governments will make concrete commitments, share what works and collaborate to end violence against women and girls. This follows the UK’s domestic mission to halve violence against women and girls in a decade, announced in December 2025. </p>\n\n<p>Online abuse is a growing global threat. Around 85% of women worldwide have witnessed or experienced online violence, while advances in AI are creating new risks. Reports of online image abuse to the UK’s Revenge Porn Helpline rose 1,463% between 2019 and 2025.</p>\n\n<h3>Foreign Office Minister for tackling Violence Against Women and Girls, Uma Kumaran said: </h3>\n\n<blockquote>\n  <p>Violence against women and girls is one of the greatest injustices in our world today. One in three women will experience abuse in their lifetime.</p>\n\n  <p>That’s why we are cracking down on online abuse around the world and strengthening protections for survivors. And we’re not stopping there - next April the United Kingdom will bring governments, survivors and partners from around the world together in London for a global summit to drive action and speed up progress towards ending violence against women and girls.</p>\n</blockquote>\n\n<h3>Zara McDermott, documentary maker and campaigner said:</h3>\n\n<blockquote>\n  <p>Having shared my own story of experiencing intimate image abuse at just 14 years old, I know how important it is for survivors to feel heard and supported.</p>\n\n  <p>Through my work as a documentary maker, I have had the privilege of listening to so many survivors share their experiences of violence and abuse. Time and time again, I hear stories of women and girls whose lives have been profoundly affected, often leaving them feeling silenced, isolated or unfairly burdened with shame.</p>\n\n  <p>What has always struck me is the extraordinary courage it takes to speak out, and how much more we need to do to ensure survivors feel heard, believed and protected.</p>\n\n  <p>Online abuse is everywhere; it travels borders and the globe. I am pleased to see the UK government taking action on a global scale to strengthen protections for women and girls, hold perpetrators accountable and create a safer digital world for future generations.</p>\n</blockquote>\n\n<p>In line with the government’s announcement this week on bolstering protection for women facing domestic abuse, the UK has also initiated international work to explore stronger cross-border protections for victims of domestic abuse and other harmful behaviours. </p>\n\n<p>The UK government is also putting together a global advisory board of survivors, to enable people with lived experience to influence decisions on how we tackle violence against women and girls.</p>\n\n<h3>Notes to editors </h3>\n\n<ol>\n  <li>The <a href=\"https://www.gov.uk/government/news/foreign-secretary-launches-new-international-coalition-to-end-violence-against-women-and-girls\">International Coalition to End Violence Against Women and Girls</a> was launched by the UK in 2026. The coalition members are: UK, South Africa, Brazil, Morocco, Spain, Jamaica, Bosnia and Herzegovina, Australia and France. </li>\n  <li>The Global Summit on Violence Against Women and Girls will take place in London on 27 and 28 April 2027. Countries are expected to make commitments in time for the summit and report progress against them. </li>\n  <li>Thrive will scale up the global Non-Consensual Intimate Image (NCII) abuse clearing centre, enabling more countries, platforms and support organisations to work together to identify, report and remove harmful content before it spreads further online. The programme will also develop a Model National Framework on Addressing NCII to help governments strengthen legislation, policy, regulation and enforcement responses. This will help countries strengthen their own national responses while promoting greater international consistency in tackling the issue.</li>\n  <li>The programme is funding experts to work directly with technology companies, including AI developers and digital start-ups in emerging markets, to build safety into products from the outset. Companies will receive expert support to identify and address risks such as image-based abuse, online harassment and harms enabled by artificial intelligence, helping make online services safer for women and girls.</li>\n  <li>The International Survivor Advisory Board will be established in partnership with the Brave Movement. The Brave Movement, launched in 2022, is a survivor-centered global advocacy movement dedicated to ensuring that all children and adolescents can live free from sexual violence.</li>\n  <li>Last year, the UK unveiled its <a href=\"https://www.gov.uk/government/publications/freedom-from-violence-and-abuse-a-cross-government-strategy\">national VAWG strategy</a>, setting out how the UK will meet its ambition to halve VAWG in a decade.</li>\n  <li>The UK has made intimate image abuse, cyberflashing and choking priority offences under the <a href=\"https://www.gov.uk/government/collections/online-safety-act\">Online Safety Act</a> – treating this material with the same seriousness as child abuse or terrorism and placing legal duties on platforms to stop this content before it reaches users. The UK has also introduced legal requirements that mean tech firms must now remove intimate images shared without consent within 48 hours of being flagged, shifting the burden from victims to platforms. An amendment to the <a href=\"https://www.gov.uk/government/collections/crime-and-policing-act-2026\">Crime and Policing Bill</a> also created a new offence criminalising so‑called “nudification apps”, AI tools that generate synthetic sexualised images of women and girls.</li>\n</ol>\n</div>",
-      "bodyText": "\n  New UK programme launched to tackle online abuse of women and girls, including the growing threat from AI\n  Programme will work with technology companies to make online services in the UK and across the world safer\n  UK also confirms major international summit on ending violence against women and girls set to be in London on 27-28 April 2027\n\n\nWomen and girls in the UK and around the world will be better protected from online abuse by a new UK-funded programme.\n\nSupported by £27m of UK funding, the Thrive programme will tackle the growing use of AI and online platforms to stalk and harass women, and to create or share intimate images without their consent.\n\nUnder the programme, the UK will work with technology companies and start-ups to make products safer from the outset, including measures such as automatic image blurring and age restrictions. UK-funded experts will also provide legal and technical expertise to countries to strengthen online safety laws and close loopholes that allow abusers to operate across borders.\n\nForeign Secretary, Ed Miliband said: \n\n\n  Online abuse does not stop at national borders. Within seconds, a real or AI-generated image can be shared around the world.\n\n  The UK is leading international action to strengthen online safety laws, and stopping criminals from exploiting loopholes in emerging technology, protecting women and girls from appalling abuse.\n\n\nThe funding forms part of a series of measures set out in a UK pledge to tackle violence against women and girls at home and abroad ahead of a major international summit, hosted in London. The UK has today confirmed this summit will be held on 27-28 April 2027. \n\nAt the Summit, governments will come together with NGOs, the private sector, philanthropy and multilateral institutions – as well as survivors and influencers. Governments will make concrete commitments, share what works and collaborate to end violence against women and girls. This follows the UK’s domestic mission to halve violence against women and girls in a decade, announced in December 2025. \n\nOnline abuse is a growing global threat. Around 85% of women worldwide have witnessed or experienced online violence, while advances in AI are creating new risks. Reports of online image abuse to the UK’s Revenge Porn Helpline rose 1,463% between 2019 and 2025.\n\nForeign Office Minister for tackling Violence Against Women and Girls, Uma Kumaran said: \n\n\n  Violence against women and girls is one of the greatest injustices in our world today. One in three women will experience abuse in their lifetime.\n\n  That’s why we are cracking down on online abuse around the world and strengthening protections for survivors. And we’re not stopping there - next April the United Kingdom will bring governments, survivors and partners from around the world together in London for a global summit to drive action and speed up progress towards ending violence against women and girls.\n\n\nZara McDermott, documentary maker and campaigner said:\n\n\n  Having shared my own story of experiencing intimate image abuse at just 14 years old, I know how important it is for survivors to feel heard and supported.\n\n  Through my work as a documentary maker, I have had the privilege of listening to so many survivors share their experiences of violence and abuse. Time and time again, I hear stories of women and girls whose lives have been profoundly affected, often leaving them feeling silenced, isolated or unfairly burdened with shame.\n\n  What has always struck me is the extraordinary courage it takes to speak out, and how much more we need to do to ensure survivors feel heard, believed and protected.\n\n  Online abuse is everywhere; it travels borders and the globe. I am pleased to see the UK government taking action on a global scale to strengthen protections for women and girls, hold perpetrators accountable and create a safer digital world for future generations.\n\n\nIn line with the government’s announcement this week on bolstering protection for women facing domestic abuse, the UK has also initiated international work to explore stronger cross-border protections for victims of domestic abuse and other harmful behaviours. \n\nThe UK government is also putting together a global advisory board of survivors, to enable people with lived experience to influence decisions on how we tackle violence against women and girls.\n\nNotes to editors \n\n\n  The International Coalition to End Violence Against Women and Girls was launched by the UK in 2026. The coalition members are: UK, South Africa, Brazil, Morocco, Spain, Jamaica, Bosnia and Herzegovina, Australia and France. \n  The Global Summit on Violence Against Women and Girls will take place in London on 27 and 28 April 2027. Countries are expected to make commitments in time for the summit and report progress against them. \n  Thrive will scale up the global Non-Consensual Intimate Image (NCII) abuse clearing centre, enabling more countries, platforms and support organisations to work together to identify, report and remove harmful content before it spreads further online. The programme will also develop a Model National Framework on Addressing NCII to help governments strengthen legislation, policy, regulation and enforcement responses. This will help countries strengthen their own national responses while promoting greater international consistency in tackling the issue.\n  The programme is funding experts to work directly with technology companies, including AI developers and digital start-ups in emerging markets, to build safety into products from the outset. Companies will receive expert support to identify and address risks such as image-based abuse, online harassment and harms enabled by artificial intelligence, helping make online services safer for women and girls.\n  The International Survivor Advisory Board will be established in partnership with the Brave Movement. The Brave Movement, launched in 2022, is a survivor-centered global advocacy movement dedicated to ensuring that all children and adolescents can live free from sexual violence.\n  Last year, the UK unveiled its national VAWG strategy, setting out how the UK will meet its ambition to halve VAWG in a decade.\n  The UK has made intimate image abuse, cyberflashing and choking priority offences under the Online Safety Act – treating this material with the same seriousness as child abuse or terrorism and placing legal duties on platforms to stop this content before it reaches users. The UK has also introduced legal requirements that mean tech firms must now remove intimate images shared without consent within 48 hours of being flagged, shifting the burden from victims to platforms. An amendment to the Crime and Policing Bill also created a new offence criminalising so‑called “nudification apps”, AI tools that generate synthetic sexualised images of women and girls.\n\n",
-      "bodyHash": "565e39f4d39c514d82994de6a9171a4870b840790c1a9e057fdc504604c2b655",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "Foreign, Commonwealth & Development Office"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-25T10:34:00+00:00",
-        "sourceVersion": "e22fb4fa-7628-4229-b0ce-bc1bfe3d0000"
-      },
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "1ca8230b2f5a99d0f41a8bb0",
-      "title": "再添大国重器：国内首台 16 兆瓦级燃气轮机通过鉴定，具备商业化应用条件",
-      "originalUrl": "https://www.ithome.com/1/032/443.htm",
-      "summary": "IT之家 11 月 25 日消息，哈尔滨电气集团有限公司（哈电集团）今日宣布，11 月 24 日，哈电集团汽轮机公司自主研制的国内首台 16 兆瓦级燃气轮机（HGT16），顺利通过中国机械工业联合会组织的产品鉴定，标志着该机组具备商业化应用条件，我国中小型自主燃气轮机领域再添大国重器。 IT之家获悉，HGT16 燃气轮机采用三转子结构设计，整机出力 18 兆瓦，发电效率超 35%，天然气工况下氮氧化物（@15% O₂）排放低于 25ppm，清洁低碳优势突出。机组适配机械驱动、…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:33:37.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "finance"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "426fd2d2c5314b70dcd3cc94",
-      "title": "大风蓝色预警：新疆青海等8省区部分地区阵风可达7至9级",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737700.shtml",
-      "summary": "中国天气网讯 中央气象台11月25日18时发布大风蓝色预警：",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:31:33.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "6d4c10ac7460ccd9f891c9f0",
-      "title": "阿维塔 06T Max 先锋版上市：搭载 896 线激光雷达，限时权益价 19.99 万元",
-      "originalUrl": "https://www.ithome.com/1/032/442.htm",
-      "summary": "IT之家 11 月 25 日消息，阿维塔 06T Max 先锋版已上市，新车官方指导价为 21.99 万元，叠加限时权益后售价下探至 19.99 万元。新车定位中型纯电轿车，CLTC 工况纯电续航达 652 公里。作为车系新增版本，该车进一步拉低了阿维塔 06 的购入门槛。 IT之家注意到，阿维塔 06T Max 先锋版延续现款车型设计语言，采用低趴宽体车身姿态，配备标志性双层 LED 灯组，前包围两侧集成远近光灯组，并搭载主动式格栅。值得一提的是，该版本配备 896 线激光…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:28:49.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "d461500efb02c1d2164e34d7",
-      "title": "《深圳传》面世 解码经济特区开放基因",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-25/10737686.shtml",
-      "summary": "中新网广州11月25日电 (记者 程景伟)据广东人民出版社25日消息，作家、近代史研究者叶曙明新作《深圳传》近日正式出版。该书是广东人民出版社“粤港澳大湾区城市传记系列”的新作。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:26:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment",
-        "finance"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-26T05:24:44.392Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "f21e2a484058994356f8321a",
-      "title": "山西公安“十五五”护航高质量发展：创新、协调、绿色、开放、共享五维发力",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737676.shtml",
-      "summary": "中新网太原11月25日电 (记者 李庭耀)高质量发展，公安机关既是护航者，也是参与者。“十五五”时期山西公安将如何发力？中共山西省委宣传部、山西省人民政府新闻办公室25日举办开局起步“十五五”系列主题新闻发布会，山西省公安厅党委书记、厅长董煜华给出答案：围绕服务创新、协调、绿色、开放、共享五个维度，完善服务高质量发展体系，在法治轨道上提升服务保障整体效能。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:26:07.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "55a74ac3cb7dc812b83a61b9",
-      "title": "影石 Luna Ultra 云台相机官宣支持荣耀一碰传，已支持 Magic9 系列手机",
-      "originalUrl": "https://www.ithome.com/1/032/441.htm",
-      "summary": "IT之家 11 月 25 日消息，影石 Insta360 昨日宣布，拍完不用等，影石 Luna Ultra 全新支持荣耀一碰传。 据介绍，在 Luna Ultra 的素材回放或选择页面，用手机顶部触碰相机手柄侧面，即可直接发起传输。 据介绍，该功能现已支持荣耀 Magic9、荣耀 Magic9 Pro Max、荣耀 Magic9 超能版手机。 据IT之家此前报道，7 月 17 日，影石系列旗舰产品正式入驻荣耀门店，首批 44 家门店将陆续上新影石产品。 相关阅读： 《3999…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:26:03.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "9e76ecad2258a609aeff741b",
-      "title": "中刚时尚与文化共生艺术节在线上启幕",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-25/10737667.shtml",
-      "summary": "中新网北京11月25日电 “非遗共生·时尚共融——中刚时尚与文化共生艺术节”25日在线上正式启幕。艺术节以“三色合股，共织未来”为主题，汇聚中刚两国文化机构、艺术家与普通民众，通过艺术展览、跨国沙龙和影像作品，搭建两国人民交流共享、展示共创的平台。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:25:22.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-26T05:24:44.392Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "cab282a29e2f5b0958ded471",
-      "title": "吉林省第225例造血干细胞捐献者完成捐献",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737666.shtml",
-      "summary": "中新网长春11月25日电 (记者 郭佳)25日，来自吉林省白城市的李岩顺利完成造血干细胞捐献，成为吉林省第225例、中华骨髓库第24496例造血干细胞捐献者。他捐献的造血干细胞将为一名素未谋面的血液病患者带去生命希望。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:25:16.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a77a77bfbc20d4e7d6ad2fe1",
-      "title": "亚马逊今年资本开支预计达 2200 亿美元创历史新高，AWS CFO 称 AI 赛道宁快勿慢",
-      "originalUrl": "https://www.ithome.com/1/032/435.htm",
-      "summary": "IT之家 11 月 25 日消息，亚马逊预计今年资本开支将达到约 2,200 亿美元（IT之家注：现汇率约合 1.47 万亿元人民币），创下历史纪录，资金主要投向 AWS 以及人工智能基础设施。 AWS 首席财务官约翰 · 费尔顿（John Felton）在接受 Business Insider 邮件采访时表示，公司会提前锁定土地、电力、审批这类建设周期漫长的资源，而服务器等设备采购则延后，等客户订单给出更明确的需求信号再出手。 他说：“我们争取在合适的最晚时点做出正确决策。…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:24:06.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "finance"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "9acce12b6b49846be0e6024e",
-      "title": "7.8mm 厚度藏两个风扇：余承东揭秘华为风驰散热支架技术原理，喷口峰值风速达 30m/s",
-      "originalUrl": "https://www.ithome.com/1/032/427.htm",
-      "summary": "IT之家 11 月 25 日消息，在今年 10 月 28 日的华为双十一焕新季 · 全场景新品发布会上，华为董事、终端 BG CEO 何刚发布了华为风驰散热支架。该支架厚度 7.8mm，藏有两个风扇，定价 299 元。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东今日发布视频，揭秘了风驰散热支架的技术原理。 这款支架有一个亮点，可以粘住背板光滑表面的手机，但不黏纸张、手掌等粗糙表面物体，可以反复掰下来使用，同时还没有粘胶。 余承东透露，这是因为华为风驰散热支…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:22:26.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "00ed8c5fdf93a585fbafeab1",
-      "title": "部分第三方产品不兼容 11 月微软 Win11 更新，导致身份验证故障",
-      "originalUrl": "https://www.ithome.com/1/032/421.htm",
-      "summary": "IT之家 11 月 25 日消息，科技媒体 bleepingcomputer 今天（11 月 25 日）发布博文，报道称微软确认由于部分第三方产品不兼容新的安全要求，导致部分 Windows 11 用户安装微软 11 月累积更新后，可能会出现登录或身份验证失败故障。 IT之家曾于 11 月 12 日报道，微软为了降低中间人攻击和 NTLM 中继攻击风险，在 11 月发布的累积更新中修复高危远程代码执行漏洞 CVE-2026-118737，并通过 2 个阶段实施修复。 该漏洞存…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:20:05.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "cb281105f59548c838561b30",
-      "title": "《燕云十六声》DLSS 5 体验：去除“网游味”，让武侠世界更拟真",
-      "originalUrl": "https://www.ithome.com/1/032/414.htm",
-      "summary": "英伟达的 DLSS 5 技术一经推出，便受到了广大玩家的追捧，不少民间大神将 DLSSNR 的 DLL 提取出来，做出了自制版的 DLSS 5“外挂”，玩家们研究发现一些游戏中自制版 DLSS 5 的效果很不错，甚至画面表现可以用惊艳来形容。 不过问题在于，没有 NVIDIA 和游戏官方的联合调校，玩家手搓参数的 DLSS 5 效果并不稳定，部分游戏调过了容易出现恐怖谷效应，而在优先考虑画质的前提下，性能帧数和游戏体验又难以兼顾。 因此，很多玩家都希望自己喜欢的游戏能够尽快适…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:19:01.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "7b2d1cd21d0c7e40cd90345c",
-      "title": "冷空气持续影响 广东最低气温降至10.3℃",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737690.shtml",
-      "summary": "中新网广州11月25日电 (记者 王坚)在冷空气持续影响下，广东多地24日白天到25日白天出现降雨，25日早晨，全省最低气温仅10.3℃。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:18:56.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "277de462550ecd0f335bb748",
-      "title": "一鼎一壶间 非洲留学生在河南博物院“读”懂青铜中国",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737678.shtml",
-      "summary": "中新网郑州11月25日电 题：一鼎一壶间 非洲留学生在河南博物院“读”懂青铜中国",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:16:08.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "education"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "6d4704a508889d575cedd663",
-      "title": "何小鹏：机器人产业规模将超汽车，关键是做出高等级机器人、跑通商业模型",
-      "originalUrl": "https://www.ithome.com/1/032/410.htm",
-      "summary": "IT之家 11 月 25 日消息，据新浪科技报道，今日 2026 小鹏科技日结束后，小鹏集团董事长、CEO 何小鹏与小鹏集团副董事长、总裁顾宏地共同出席媒体对话环节。围绕机器人业务的发展前景，何小鹏给出了“长期极度乐观、短期保持审慎”的判断。 何小鹏表示，从中长期来看，机器人产业的规模“毋庸置疑”，一定会成为世界上超过汽车的最大产业。 不过，何小鹏也清醒地指出了当前行业面临的现实挑战。他表示，现阶段很多机器人的销量并不大，全球机器人市场可能仅有几万台规模。问题的核心在于何时能…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:15:38.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "mobility",
-        "finance"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "c29a2f39c1311a5a451371bc",
-      "title": "（乡村行·看振兴）广西柳江“一棚双收”：葡萄架下彩椒香 立体套种助增收",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737671.shtml",
-      "summary": "中新网广西柳州11月25日电(韦新娜)眼下，在广西柳州市柳江区进德镇龙新村，一场椒香与果香交织的甜蜜邂逅在田间上演，架上收葡萄、架下摘彩椒，让一亩田地收获两份收益，为乡村产业增收开辟新路径。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:15:26.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a08667710c801b152ae7a776",
-      "title": "全球超万支队伍报名参与第五届琶洲算法大赛",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737668.shtml",
-      "summary": "中新网广州11月25日电(记者 许青青)第五届琶洲算法大赛生态赋能大会25日在广州琶洲举行。本届琶洲算法大赛由广州市人民政府主办，吸引87个国家和地区10263支队伍报名，一批获奖算法、合作项目与创新平台集中亮相。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:14:52.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "technology"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T23:16:18.288Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "1fcd91fea18f9437e7e0e0aa",
-      "title": "4837MHz：AMD 计算与图形事业部总经理参与刷新 GPU 频率世界纪录",
-      "originalUrl": "https://www.ithome.com/1/032/404.htm",
-      "summary": "IT之家 11 月 25 日消息，根据 AMD 计算与图形事业部总经理 Jack Huynh 当地时间在 X 平台分享的动态，其与 AMD 超频团队成员 Bill \"Sampson\" Alverson 一道以 4837MHz 刷新了 GPU 频率世界纪录（在场的还有知名超频高手 Allen \"Splave\" Golibersuch）。 ▲ 前排三人从左至右分别为 Sampson、Splave、Jack Huynh 此次超频在美国得克萨斯州奥斯汀一家新开业的 Microcent…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:14:27.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "30e0c03aa8fef412821b75e5",
-      "title": "历时 8 年，第 150 万辆吉利缤越量产下线",
-      "originalUrl": "https://www.ithome.com/1/032/402.htm",
-      "summary": "IT之家 11 月 25 日消息，吉利汽车今日宣布，吉利缤越第 150 万辆正式下线。 官方表示，吉利缤越热销全球 70 个国家和地区，连续 3 年稳居 A0 级燃油 SUV 销量榜首。 据IT之家此前报道，2026 年 10 月 27 日，2027 款吉利缤越超能版上市，共推出 3 款车型，售价 6.68 万 — 7.88 万元，限时先享价 5.98 万 — 7.18 万元，搭载 Flyme Auto 2 智能座舱系统，车身尺寸为 4345*1800*1609mm，轴距 2…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:14:09.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "8167e4b35452ca0e7dd5818f",
-      "title": "特写：62名几内亚一线铁路职工内蒙古学艺记",
-      "originalUrl": "https://www.chinanews.com.cn/sh/2026/11-25/10737658.shtml",
-      "summary": "中新网包头11月25日电 题：62名几内亚一线铁路职工内蒙古学艺记",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-society",
-        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:14:06.000Z",
-      "timeIssue": null,
-      "channels": [
-        "local-life",
-        "mobility"
-      ],
-      "sourceIds": [
-        "chinanews-society"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "969c9bf09aa7729cfe17f732",
-      "title": "何小鹏谈特斯拉 FSD 实时渲染新功能：技术上并不是那么困难，要看值不值得用算力实现",
-      "originalUrl": "https://www.ithome.com/1/032/381.htm",
-      "summary": "IT之家 11 月 25 日消息，据新浪科技报道，2026 小鹏科技日后，小鹏集团董事长、CEO 何小鹏与媒体对话。 近日，特斯拉 FSD v15 推送后，全新 Reality View 实时渲染画面引起热议。它采用第三人称跟随视角，把道路、车辆、建筑、光影实时重建为立体 3D 场景，质感比较逼真。 何小鹏表示，自己还没有用过那个版本，在互联网上看过视频，也许现在只是一个在科研中的过程，具体不太了解。 “我认为一个更好的世界模型的交互界面，最重要的是应该用在研发，用在评测上面…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:06:19.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "mobility"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "1720a79787eeab2109557b35",
-      "title": "三星三折叠手机 Galaxy Z Trifold 2 曝光：代号 Q9m，基于 Z Fold9 Ultra 开发",
-      "originalUrl": "https://www.ithome.com/1/032/380.htm",
-      "summary": "IT之家 11 月 25 日消息，荷兰科技媒体 Galaxy Club 昨日（11 月 24 日）发布博文，报道称三星正在酝酿三折叠手机继任者（上市后预估名为 Galaxy Z Trifold 2），内部开发代号为 Q9m，预估将于 2027 年发布，基于 Galaxy Z Fold9 系列折叠手机开发。 IT之家注：三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。不过初代 Trifold 被视为较为实验性的产品，仅在韩国等少数市场…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:04:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "993cd20c328cebdf4ca3ed59",
-      "title": "华为余承东解释为何 Mate X8 不标配“云晰柔光膜”：大多数人不喜欢，会少量牺牲分辨率",
-      "originalUrl": "https://www.ithome.com/1/032/379.htm",
-      "summary": "IT之家 11 月 25 日消息，在昨天下午的 HUAWEI Mate X8 及全场景新品发布会上，华为 Mate X8 大折旗舰机正式发布。华为官方还为这款新机推出了云晰柔光膜，用户在华为授权服务中心可购买更换。 关于为何不标配“云晰柔光膜”，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东也给出了解释： 大多数人不太喜欢这种柔光膜，因为它（IT之家注：此处预计指 Mate X8）不像平板和 PC，尺寸大、人离得远。手机拿得离人近，柔光这一块牺牲一定的（少量）…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T10:02:01.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology",
-        "consumer-tech"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "13852f4c5dfe9ea729f57014",
-      "title": "我国神舟飞船已完全恢复“打一备一”常态运行模式",
-      "originalUrl": "https://www.ithome.com/1/032/378.htm",
-      "summary": "IT之家 11 月 25 日消息，神舟二十四号载人飞船发射今日取得圆满成功，航天员乘组顺利进驻“天宫”空间站，中外航天员实现首次“太空握手”。 据央视军事报道，从空间站任务开始，长二 F 火箭和神舟飞船都会采取“双发并行、一主一备”的模式。 中国航天科技集团李喆说：“去年发射神舟二十二号以后，我们紧急完成神舟二十三号的出厂，后面神舟二十四号、神舟二十五号也是提前开展研制。这一次任务，完全恢复了‘打一备一’的任务常态运行模式。” 综合IT之家此前报道，中国载人航天工程办公室 2…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T09:56:52.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "f7cacf39c0f92c0c34f3cc37",
-      "title": "8.99 万元起，奇瑞捷途环游者 EV 上市 20 小时大定破万",
-      "originalUrl": "https://www.ithome.com/1/032/377.htm",
-      "summary": "IT之家 11 月 25 日消息，奇瑞旗下捷途汽车今日宣布，捷途环游者 EV 上市 20 小时大定破 10,000 台。 据IT之家此前报道，新车长宽高分别为 4475/1880/1700 毫米，轴距 2735 毫米，共推出 5 款车型，售价区间为 8.99 万元至 12.59 万元。 车型售价（万元） 550km 后驱畅行版8.99 550km 后驱智行版9.79 550km 后驱智臻版10.79 550km 后驱智臻版 +10.99 510kmXWD 四驱智臻版12.59…",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "ithome",
-        "feedUrl": "https://www.ithome.com/rss/",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-25T09:51:37.000Z",
-      "timeIssue": null,
-      "channels": [
-        "technology"
-      ],
-      "sourceIds": [
-        "ithome"
-      ],
-      "firstSeenAt": "2026-11-25T14:15:41.482Z",
-      "lastSeenAt": "2026-11-25T14:15:41.482Z",
-      "updatedAt": "2026-11-25T14:15:41.482Z",
-      "version": 1,
-      "history": []
     }
   ],
   "sourceStatus": {
@@ -260518,8 +260519,8 @@
       "id": "ithome",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": null,
       "lastModified": null,
       "discovered": 60,
@@ -260530,8 +260531,8 @@
       "id": "sspai",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": null,
       "lastModified": null,
       "discovered": 10,
@@ -260542,11 +260543,11 @@
       "id": "chinanews-society",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
-      "etag": "\"6b2e89b1-41f8\"",
-      "lastModified": "Fri, 25 Dec 2026 15:20:17 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
+      "etag": "\"6b2efcf1-4058\"",
+      "lastModified": "Fri, 25 Dec 2026 23:32:01 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -260554,11 +260555,11 @@
       "id": "chinanews-finance",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
-      "etag": "\"6b2e8eaf-44d0\"",
-      "lastModified": "Fri, 25 Dec 2026 15:41:35 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
+      "etag": "\"6b2ef348-3fbb\"",
+      "lastModified": "Fri, 25 Dec 2026 22:50:48 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -260566,8 +260567,8 @@
       "id": "chinanews-life",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": "\"6b2e3d1b-d26\"",
       "lastModified": "Fri, 25 Dec 2026 09:53:31 GMT",
       "discovered": 0,
@@ -260578,8 +260579,8 @@
       "id": "chinanews-jk",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": "\"69aa3e2a-2832\"",
       "lastModified": "Fri, 06 Mar 2026 02:38:34 GMT",
       "discovered": 0,
@@ -260590,8 +260591,8 @@
       "id": "chinanews-culture",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": "\"6b2e81cf-4212\"",
       "lastModified": "Fri, 25 Dec 2026 14:46:39 GMT",
       "discovered": 0,
@@ -260602,8 +260603,8 @@
       "id": "chinanews-edu",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "etag": "\"6b2e7c3b-40d5\"",
       "lastModified": "Fri, 25 Dec 2026 14:22:51 GMT",
       "discovered": 0,
@@ -260614,11 +260615,11 @@
       "id": "chinanews-sports",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
-      "etag": "\"6b2e985d-3911\"",
-      "lastModified": "Fri, 25 Dec 2026 16:22:53 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
+      "etag": "\"6b2ee855-3960\"",
+      "lastModified": "Fri, 25 Dec 2026 22:04:05 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -260626,19 +260627,19 @@
       "id": "chinanews-scroll-news",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
-      "etag": "\"6b2e985c-414c\"",
-      "lastModified": "Fri, 25 Dec 2026 16:22:52 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
+      "etag": "\"6b2efece-3ac2\"",
+      "lastModified": "Fri, 25 Dec 2026 23:39:58 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
     "govuk-fulltext": {
       "id": "govuk-fulltext",
       "status": "ok",
-      "checkedAt": "2026-12-25T21:33:05.241Z",
-      "lastSuccessAt": "2026-12-25T21:33:05.241Z",
+      "checkedAt": "2026-12-26T01:43:28.730Z",
+      "lastSuccessAt": "2026-12-26T01:43:28.730Z",
       "discovered": 20,
       "rejected": 0,
       "contentSchema": 3,
