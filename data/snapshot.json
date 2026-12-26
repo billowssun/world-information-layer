@@ -1,8 +1,444 @@
 {
   "schemaVersion": "1",
-  "collectedAt": "2026-12-26T19:40:04.777Z",
-  "lastSuccessfulCollectionAt": "2026-12-26T19:40:04.777Z",
+  "collectedAt": "2026-12-26T23:36:27.433Z",
+  "lastSuccessfulCollectionAt": "2026-12-26T23:36:27.433Z",
   "items": [
+    {
+      "id": "2b6edb7bf3d03221547dded5",
+      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "originalUrl": "https://www.ithome.com/1/048/001.htm",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量 华为终端 CEO 何刚在访谈中透露，余承东曾在发布会上临时宣布新机仅搭载鸿蒙系统，事先未与团队商议，此举意在不留退路、坚定开发者信心。>> 查看详情 2. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 因 Anthropic 限制 …",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:26:19.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech",
+        "finance"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "50cb973b92886ebc4eca858b",
+      "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+      "originalUrl": "https://www.ithome.com/1/048/000.htm",
+      "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“全太阳系首发 iOS 加屏下指纹”。 据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到，这台 K90 手机在设置页面能够找到“触控 ID 与密码”设置项，进去后可以添加指纹，并支持用于 iPhon…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:18:49.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "34cedec8867d004135330bcd",
+      "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+      "originalUrl": "https://www.ithome.com/1/047/999.htm",
+      "summary": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。 据介绍，这款产品附带两条六自由度机械臂、RGB-D 摄像头和 NUC BOX-358H 迷你主机。其中机械臂采用主从式设计，用户只需手动操控主机械臂演示所需动作，从机械臂便会同步复现相应动作。系统还可记录相关数据，用于 AI 模型训练。 同时该套件还带有 RGB-D 摄像头，可同时采集色彩及深度信息，帮助机器人感知…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:13:02.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "75ff57a6bd61f019676e7450",
+      "title": "小米米家冰箱巨能装 Pro 513L 法式发售：双系统设计、机身薄至 60cm，2999 元",
+      "originalUrl": "https://www.ithome.com/1/047/998.htm",
+      "summary": "IT之家 12 月 27 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（点此访问）发售，定价为 2999 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。 同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 60cm，容量可达 513L，方便用户安装。 IT之家注意到，该产品的保湿抽屉内置生态保湿…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:08:35.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "dc8b6a7bdf19f11b08f6035b",
+      "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
+      "originalUrl": "https://www.ithome.com/1/047/997.htm",
+      "summary": "IT之家 12 月 27 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东发售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。 京东荣耀 Life FlyClip 3 耳机 349 元直达链接 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res Wireless 认证，支持…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:05:39.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "32caf58fca4e1835e142f88c",
+      "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+      "originalUrl": "https://www.ithome.com/1/047/996.htm",
+      "summary": "IT之家 12 月 27 日消息，开发者 Paul Praschl 及 nfzerox 合作，成功让 2020 款苹果 iPad Pro 11 英寸（A12Z）原生运行 macOS Golden Gate 27.3.1 系统。 与通过兼容层形式在 iPadOS 上运行 macOS 应用不同，相应项目通过直接移植 macOS 内核，实现了裸机（Bare Metal）启动，令 macOS 在 iPad 上原生流畅运行，支持多种系统功能及第三方应用。 目前，该项目需要搭配 Wave…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:03:01.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "consumer-tech"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "376dffa5ada35310c9c54652",
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "originalUrl": "https://www.ithome.com/1/047/995.htm",
+      "summary": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 工作区支持配置多个本地目录。 体验优化 改善长会话界面在加载、滚动…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T23:00:28.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "09d64258360b3898c9bc7b29",
+      "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+      "originalUrl": "https://www.ithome.com/1/047/994.htm",
+      "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性，梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资。 康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人工智能和自动驾驶技术的发展，行业正在经历百余年…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:51:42.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology",
+        "mobility",
+        "finance"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "3b66194afe1ac0110286bc21",
+      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+      "originalUrl": "https://www.ithome.com/1/047/993.htm",
+      "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 2025 年 4 月参加 LlamaCon 活…",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "ithome",
+        "feedUrl": "https://www.ithome.com/rss/",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:44:39.000Z",
+      "timeIssue": null,
+      "channels": [
+        "technology"
+      ],
+      "sourceIds": [
+        "ithome"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "ae7b659cda838c07d84eafce",
+      "title": "12月27日新闻早报",
+      "originalUrl": "https://www.chinanews.com.cn/iframe/2026/12-27/10755435.shtml",
+      "summary": null,
+      "summaryProvenance": null,
+      "sourcePublishedAt": "2026-12-26T22:43:19.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "85d8e272d153ff6a5c4f4380",
+      "title": "以军称打死黎真主党武装总参谋长",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+      "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:36:47.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "0e3bdf2dfd31fce9ab6992d8",
+      "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+      "originalUrl": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+      "summary": "增加107种新药，新版医保药品目录2027年1月1日起落地执行",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:22:26.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "health"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "abce05e568f4ef6efe746440",
+      "title": "二〇二六 当AI成为“文化合伙人”",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml",
+      "summary": "2026年，AI不再只是技术名词。AI走进非遗博览会、博物馆、电影院……让“原本很难讲述的故事”顺利登上荧屏，也让普通人把心事唱成一支MV；它陪人深夜聊天，走进校园，也把版权与人格权益的新课题推到台前。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:14:23.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "technology",
+        "entertainment"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "17b78b8d68e76119f3c2636a",
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+      "originalUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "summary": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:09:59.000Z",
+      "timeIssue": null,
+      "channels": [
+        "finance",
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-finance",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "ba3d909c49fbb0432e2b08ce",
+      "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
+      "originalUrl": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
+      "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:07:17.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-society",
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "286b91cddd37172583049d56",
+      "title": "巴西南部一养老院火灾致14人死亡",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+      "summary": "中新社圣保罗12月26日电 巴西圣卡塔琳娜州消防部门26日通报，该州贝卢港市一家养老院发生的火灾已造成14人死亡，另有7人被送医救治。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:03:21.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "e8b95432cd5b4a290ef4bb65",
+      "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+      "originalUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+      "summary": "中新社阿斯塔纳12月26日电 (记者 单璐)哈萨克斯坦阿斯塔纳电视台26日援引哈国家统计局数据称，2026—2027学年，哈萨克斯坦高校新招收中国本科留学生1447人，同比增长约33%。在本学年新招收的本科留学生中，中国留学生人数位居第二，仅次于土库曼斯坦留学生人数。",
+      "summaryProvenance": {
+        "type": "publisher_feed_excerpt",
+        "sourceId": "chinanews-scroll-news",
+        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "maxCharacters": 240
+      },
+      "sourcePublishedAt": "2026-12-26T22:01:32.000Z",
+      "timeIssue": null,
+      "channels": [
+        "local-life",
+        "education"
+      ],
+      "sourceIds": [
+        "chinanews-scroll-news"
+      ],
+      "firstSeenAt": "2026-12-26T23:36:27.433Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
+      "updatedAt": "2026-12-26T23:36:27.433Z",
+      "version": 1,
+      "history": []
+    },
     {
       "id": "a460b559858c0fb250fb91b6",
       "title": "年底敬自己",
@@ -23,7 +459,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -49,7 +485,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -75,7 +511,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -100,7 +536,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -126,7 +562,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -153,7 +589,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -179,7 +615,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T19:40:04.777Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T19:40:04.777Z",
       "version": 1,
       "history": []
@@ -204,7 +640,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -230,7 +666,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -255,7 +691,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -283,7 +719,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -308,7 +744,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -333,7 +769,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -358,7 +794,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -383,7 +819,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -408,7 +844,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -433,7 +869,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -459,7 +895,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -485,7 +921,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -510,7 +946,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -536,7 +972,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -561,7 +997,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -587,7 +1023,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -613,7 +1049,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -639,7 +1075,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -665,7 +1101,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -690,7 +1126,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -717,7 +1153,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -743,7 +1179,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -768,7 +1204,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -796,7 +1232,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -824,7 +1260,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -850,7 +1286,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -877,7 +1313,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -905,7 +1341,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -931,7 +1367,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -959,7 +1395,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -998,8 +1434,8 @@
       "summary": "央视网消息：12月26日和27日两天寒潮天气继续向东向南铺展。中央气象台26日晨继续发布寒潮蓝色预警：预计，当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地降温可达12℃以上。12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。受寒潮影响，中东部地区及东部、南部海域风力较大，中央气象台继续发布大风蓝色预警。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-26T13:01:18.000Z",
@@ -1012,7 +1448,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1051,8 +1487,8 @@
       "summary": "中新网新疆额敏12月26日电 (袁鹏冲)“冰雪新疆·山水相连”中亚媒体新疆行参访团25日来到额敏县天鹅湖，观看越冬天鹅，了解当地湿地保护和候鸟守护情况。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-26T12:58:58.000Z",
@@ -1065,7 +1501,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1077,8 +1513,8 @@
       "summary": "2026年，“旅游强国”首次写入国家五年规划，人们旅行的打开方式也更为多元。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-26T12:58:22.000Z",
@@ -1092,7 +1528,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1117,7 +1553,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1129,8 +1565,8 @@
       "summary": "中新社成都12月26日电 (记者 王鹏 刘忠俊)四川省泸州市泸县26日16时58分发生4.5级地震。记者从泸州市应急管理局获悉，此次地震暂无人员伤亡。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-society",
+        "feedUrl": "https://www.chinanews.com.cn/rss/society.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-26T12:57:54.000Z",
@@ -1143,7 +1579,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1206,8 +1642,8 @@
       "summary": "中新网广州12月26日电 (记者 郭军)2026广东城市更新高质量发展大会暨观摩交流活动25日在广州召开。记者从会上获悉，今年前三季度，广东省推进城市更新项目3789个，完成投资3256亿元。",
       "summaryProvenance": {
         "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-scroll-news",
-        "feedUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "sourceId": "chinanews-finance",
+        "feedUrl": "https://www.chinanews.com.cn/rss/finance.xml",
         "maxCharacters": 240
       },
       "sourcePublishedAt": "2026-12-26T12:55:20.000Z",
@@ -1221,7 +1657,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1303,7 +1739,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1328,7 +1764,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1353,7 +1789,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1404,7 +1840,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1429,7 +1865,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1455,7 +1891,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1480,7 +1916,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1505,7 +1941,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1530,7 +1966,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1556,7 +1992,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1582,7 +2018,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1632,7 +2068,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1657,7 +2093,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1682,7 +2118,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1707,7 +2143,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1732,7 +2168,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1757,7 +2193,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1784,7 +2220,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1810,7 +2246,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1836,7 +2272,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1886,7 +2322,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1911,7 +2347,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1937,7 +2373,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1962,7 +2398,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -1987,7 +2423,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2012,7 +2448,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2037,7 +2473,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2062,7 +2498,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2088,7 +2524,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2113,7 +2549,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2138,7 +2574,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2163,7 +2599,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2188,7 +2624,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2213,7 +2649,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2238,7 +2674,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2263,7 +2699,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2288,7 +2724,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2313,7 +2749,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2340,7 +2776,7 @@
         "chinanews-society"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2365,7 +2801,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2415,7 +2851,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2518,7 +2954,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2569,7 +3005,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2594,7 +3030,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2620,7 +3056,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2646,7 +3082,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2672,7 +3108,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2698,7 +3134,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2724,7 +3160,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2749,7 +3185,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2774,7 +3210,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2800,7 +3236,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2826,7 +3262,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2876,7 +3312,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2901,7 +3337,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2927,7 +3363,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2952,7 +3388,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -2978,7 +3414,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3028,7 +3464,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3053,7 +3489,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3079,7 +3515,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3104,7 +3540,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3130,7 +3566,7 @@
         "chinanews-finance"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3155,7 +3591,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3208,7 +3644,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3315,7 +3751,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3369,7 +3805,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3396,7 +3832,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3529,7 +3965,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3555,7 +3991,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3580,7 +4016,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T15:14:19.664Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T15:14:19.664Z",
       "version": 1,
       "history": []
@@ -3630,7 +4066,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3685,7 +4121,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3711,7 +4147,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3736,7 +4172,7 @@
         "ithome"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -3840,7 +4276,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -4227,7 +4663,7 @@
         "chinanews-scroll-news"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T15:14:19.664Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -5843,7 +6279,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-26T08:32:37.423Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T08:32:37.423Z",
       "version": 1,
       "history": []
@@ -7289,7 +7725,7 @@
         "sourceVersion": "a8cd9e9f-46a6-4c23-9243-0553ec67178f"
       },
       "firstSeenAt": "2026-12-26T01:43:28.730Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T01:43:28.730Z",
       "version": 1,
       "history": []
@@ -7331,7 +7767,7 @@
         "sourceVersion": "b81373f9-f6d4-4586-809e-ab924627d152"
       },
       "firstSeenAt": "2026-12-26T01:43:28.730Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-26T01:43:28.730Z",
       "version": 1,
       "history": []
@@ -11508,7 +11944,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T16:29:07.145Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-25T16:29:07.145Z",
       "version": 1,
       "history": []
@@ -13709,7 +14145,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -15574,7 +16010,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -16297,7 +16733,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-25T08:54:44.121Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-25T08:54:44.121Z",
       "version": 1,
       "history": []
@@ -20896,7 +21332,7 @@
         "sourceVersion": "722c68d4-0386-425d-a193-a1855f0bc9e0"
       },
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -21735,7 +22171,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T16:23:51.488Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 1,
       "history": []
@@ -22038,7 +22474,7 @@
         "sourceVersion": "44a307c5-13bb-4ccb-9941-c7bc8d9a128c"
       },
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -23462,7 +23898,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -25089,7 +25525,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T08:43:58.848Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T08:43:58.848Z",
       "version": 1,
       "history": []
@@ -26315,7 +26751,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -26744,7 +27180,7 @@
         "sourceVersion": "95758b5c-4a29-4d25-9985-7e4e697333a5"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -26786,7 +27222,7 @@
         "sourceVersion": "e7e162c5-8e7f-4601-8aff-1dd534bcb3c7"
       },
       "firstSeenAt": "2026-12-24T01:50:17.521Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T01:50:17.521Z",
       "version": 1,
       "history": []
@@ -27735,7 +28171,7 @@
         "sourceVersion": "72a5d8d7-f81e-40d4-8ebe-98ab79a0032a"
       },
       "firstSeenAt": "2026-12-23T21:31:27.939Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-24T16:23:51.488Z",
       "version": 2,
       "history": [
@@ -28295,7 +28731,7 @@
         "sourceVersion": "b96b237b-9944-4066-a601-3903c8d8f3c5"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -31688,7 +32124,7 @@
         "sourceVersion": "78b6eab8-1577-433a-b16f-978ab8042c71"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -31731,7 +32167,7 @@
         "sourceVersion": "8aa7eca4-0cb5-4ebe-836c-d9316b5b578e"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -32077,7 +32513,7 @@
         "sourceVersion": "09add3ff-73ac-44aa-9d20-33b804714a31"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -32102,7 +32538,7 @@
         "sspai"
       ],
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -32144,7 +32580,7 @@
         "sourceVersion": "970dd8c8-7f00-40cc-8c77-ba3ae5242097"
       },
       "firstSeenAt": "2026-12-23T16:30:22.808Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 1,
       "history": []
@@ -37521,7 +37957,7 @@
         "sourceVersion": "615af7c5-f11a-4751-8f02-c36cd1614b63"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -37613,7 +38049,7 @@
         "sourceVersion": "45f7e8de-0b8c-4f2f-9e5a-d2eb4eaeacb5"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T01:42:43.806Z",
       "version": 1,
       "history": []
@@ -37655,7 +38091,7 @@
         "sourceVersion": "16a95939-7848-4fd3-9704-648bc3035654"
       },
       "firstSeenAt": "2026-12-23T01:42:43.806Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-23T16:30:22.808Z",
       "version": 2,
       "history": [
@@ -38541,7 +38977,7 @@
         "sourceVersion": "5be4294e-4d48-40c9-ab21-31728302bd8c"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -38608,7 +39044,7 @@
         "sourceVersion": "42baf0db-d208-479d-9c12-bcadac8a60ee"
       },
       "firstSeenAt": "2026-12-22T21:24:32.667Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 1,
       "history": []
@@ -39425,7 +39861,7 @@
         "sourceVersion": "de6cdb8d-d684-40b0-8bf5-3e1eac1b135a"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-22T15:48:23.134Z",
       "version": 1,
       "history": []
@@ -39882,7 +40318,7 @@
         "sourceVersion": "ae881a11-3db3-4464-9304-0c868cac2662"
       },
       "firstSeenAt": "2026-12-22T15:48:23.134Z",
-      "lastSeenAt": "2026-12-26T19:40:04.777Z",
+      "lastSeenAt": "2026-12-26T23:36:27.433Z",
       "updatedAt": "2026-12-22T21:24:32.667Z",
       "version": 2,
       "history": [
@@ -259950,473 +260386,6 @@
       "updatedAt": "2026-11-26T15:43:16.539Z",
       "version": 1,
       "history": []
-    },
-    {
-      "id": "18cbfe2a4c47c19fd9345f0a",
-      "title": "导演傅东育：现实主义题材剧怎样避免“悬浮感”？",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738162.shtml",
-      "summary": "中新网北京11月26日电(记者 上官云)“李光洁演出了中式父子的拧巴劲”“蒋欣这段哭戏可以进北影教材”……最近，电视剧《多喜一家人》的相关话题多次登上热搜。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T08:21:56.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "defcf62041c51f834d2a3540",
-      "title": "揭秘冰糖葫芦：又名“酸蘸儿” 寓意福禄绵长",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738160.shtml",
-      "summary": "中新网北京11月26日电(记者 上官云)“糖葫芦好看它竹签儿穿，象征幸福和团圆。”入冬之后，很多人都喜欢买一串冰糖葫芦解馋，脆甜可口，馅料丰富。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T08:20:30.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "74f0fe1bc3a086042a27950e",
-      "title": "AI参与人才招聘，边界在哪里？",
-      "originalUrl": "https://www.chinanews.com.cn/edu/2026/11-26/10738129.shtml",
-      "summary": "据11月24日《中国青年报》报道，2026年秋招季，AI面试官正越来越多地出现在企业招聘中。此前，不少高校和人力资源服务公司在就业辅导培训中引入AI模拟面试设备，让求职者有更多练习和试错的机会。如今，AI面试官从“练习场”走上“考场”，成为部分企业筛选求职者的一道门槛。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-edu",
-        "feedUrl": "https://www.chinanews.com.cn/rss/edu.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T08:11:22.000Z",
-      "timeIssue": null,
-      "channels": [
-        "education",
-        "technology",
-        "career"
-      ],
-      "sourceIds": [
-        "chinanews-edu"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-30T16:06:02.099Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "6533704bb1feb9c6cf48deb2",
-      "title": "海内外学者热议跨文化视域下美术与设计传承创新",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738126.shtml",
-      "summary": "中新网肇庆11月26日电 (许青青 黄伟哲)据肇庆学院26日介绍，为推动美术、设计领域跨国界、跨学科学术对话，“互鉴·共生：跨文化视域下美术与设计传承创新”国际学术研讨会近日在该校举办，来自中国、越南、泰国、马来西亚等国家和地区的专家学者从不同维度呈现跨文化美术与设计研究的前沿思考。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:56:03.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "a37f185c10658f1e7e8e210e",
-      "title": "雪场陆续开板 新手滑雪该如何挑选装备？",
-      "originalUrl": "https://www.chinanews.com.cn/ty/2026/11-26/10738118.shtml",
-      "summary": "近期，山西各大雪场陆续开板。位于朔州市山阴县的广武国际滑雪场，是山西规模较大的雪场之一，已建成16条竞赛级雪道。前几日，这里已经开始了新雪季的试营业。现场情况如何？跟随记者镜头，一探究竟。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-sports",
-        "feedUrl": "https://www.chinanews.com.cn/rss/sports.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:41:42.000Z",
-      "timeIssue": null,
-      "channels": [
-        "sports"
-      ],
-      "sourceIds": [
-        "chinanews-sports"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "1bb27b171cee62f28267cfe5",
-      "title": "“越山向海”人车接力中国赛12月11日首次落地苏州",
-      "originalUrl": "https://www.chinanews.com.cn/ty/2026/11-26/10738093.shtml",
-      "summary": "人民网北京11月26日电 (记者杨磊)日前，记者从赛事组委会获悉，2026越山向海人车接力中国赛·苏州站将于12月11日至12日举行。这是越山向海落地赛事首次落户华东地区。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-sports",
-        "feedUrl": "https://www.chinanews.com.cn/rss/sports.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:12:13.000Z",
-      "timeIssue": null,
-      "channels": [
-        "sports"
-      ],
-      "sourceIds": [
-        "chinanews-sports"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "6d10bc9d2743e545dd8685c7",
-      "title": "50天倒计时：吉林省以多元传播讲好长春大冬会故事",
-      "originalUrl": "https://www.chinanews.com.cn/ty/2026/11-26/10738083.shtml",
-      "summary": "中新网长春11月26日电 (李彦国 高龙安 李思宇)26日，距离长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)开幕还剩50天，吉林省正式启动长春大冬会“千城万屏”联动宣传暨“点赞长春大冬会”网络名人雪季宣传系列活动。70位网络名人参与活动，现场还发布了“网络名人走进长春大冬会行动计划”。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-sports",
-        "feedUrl": "https://www.chinanews.com.cn/rss/sports.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:07:50.000Z",
-      "timeIssue": null,
-      "channels": [
-        "sports"
-      ],
-      "sourceIds": [
-        "chinanews-sports"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "56687a559353cda2644eb70f",
-      "title": "“东方好莱坞”浙江横店打造赛事之城：人人都可当主角",
-      "originalUrl": "https://www.chinanews.com.cn/ty/2026/11-26/10738082.shtml",
-      "summary": "中新网金华11月26日电 题：“东方好莱坞”浙江横店打造赛事之城：人人都可当主角",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-sports",
-        "feedUrl": "https://www.chinanews.com.cn/rss/sports.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:07:44.000Z",
-      "timeIssue": null,
-      "channels": [
-        "sports"
-      ],
-      "sourceIds": [
-        "chinanews-sports"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "ec77f09c4475ff8ccb3bda70",
-      "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
-      "originalUrl": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
-      "sourcePublishedAt": "2026-11-26T07:01:00+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "Around £8 billion invested to upgrade submarine availability and readiness, enhancing the UK’s deterrence and national security. Investment will create 3,000 new British jobs, plus around 2,500 apprentice and graduate opportunities, boostin",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><ul>\n  <li>\n    <p>Around £8 billion invested to upgrade submarine availability and readiness, enhancing the UK’s deterrence and national security.  </p>\n  </li>\n  <li>\n    <p>Investment will create 3,000 new British jobs, plus around 2,500 apprentice and graduate opportunities, boosting growth and supporting government drive to get young people into work.  </p>\n  </li>\n  <li>\n    <p>Funding supports wider £26 billion investment programme to turn naval bases into warfighting-ready facilities.  </p>\n  </li>\n</ul>\n\n<p>The Ministry of Defence’s £8 billion Gateway Agreement, awarded to UK firm Babcock, will transform the way submarine maintenance and critical naval base services are delivered, tackling bottlenecks and modernising ways of working.  </p>\n\n<p>Around 3,000 new highly skilled jobs will be created under the agreement, mainly across Plymouth, Clyde and Bristol. Additionally, around 2,500 apprentice and graduate roles will be created – delivering opportunities for young people not currently in education, employment or training.  </p>\n\n<p>The contract is the second major multi-billion-pound submarine-related deal that the MOD has signed since the Defence Investment Plan was published, showing how the department is fulfilling its commitment to investing in defence and stepping up warfighting readiness.  </p>\n\n<h3>Prime Minister Andy Burnham said: </h3>\n<blockquote>\n\n  <p>With this new agreement we’re not just investing in our national security, we’re also making a huge investment in our people. We’re providing opportunities to get young people into work, to bring jobs to communities in Plymouth, Clyde and beyond, and to boost growth across the UK. </p>\n\n  <p>Keeping the public safe will always be my top priority. This investment is a clear demonstration of that commitment - supporting not just the submarines that maintain our nuclear deterrent but also the people who build and maintain them.</p>\n</blockquote>\n\n<h3>Defence Secretary Wes Streeting MP said:  </h3>\n<blockquote>\n\n  <p>Our nuclear submarines are the cornerstone of our national security. Every minute of every day, they deter our adversaries and keep our country safe. The deterrent is only as strong as our ability to keep it at sea.   </p>\n\n  <p>We’re not going to repeat the mistakes of the past, where investment in our nuclear capability was delayed. Even when we have to move funding from other departments, we will prioritise our nuclear deterrent and getting Britain warfighting ready.</p>\n\n  <p>Not only will this agreement get our subs out of the docks and into the sea faster, it will create 5,500 new jobs, apprenticeships and graduate opportunities. This investment is contributing to the government’s mission to put our young people to work – and no job could be more meaningful than keeping your country safe.</p>\n</blockquote>\n\n<p>8,500 existing jobs will be supported by the contract, increasing capacity and capability at submarine maintenance sites at His Majesty’s Naval Bases (HMNB) Devonport and Clyde. The increased workforce will improve industry productivity at the waterfront, strengthening the UK’s long-term industrial and national security capabilities.  </p>\n\n<p>The new contractual framework delivers incentives for faster delivery, meaning submarines should spend less time in maintenance and more time available for operations, which are critical to the Royal Navy’s ability to meet its defence taskings, including the UK’s NATO and AUKUS commitments and nuclear deterrent patrols.  </p>\n\n<p>The contract will be announced by Defence Secretary Wes Streeting during a visit to HMNB Devonport today.  </p>\n\n<p>The agreement also enables wider Royal Navy activity, including surface fleet facilities, sea training, and future autonomous capabilities, marking a step forward in the Navy’s warfighting readiness.   </p>\n\n<h3>First Sea Lord and Chief of Naval Staff General Sir Gwyn Jenkins said:  </h3>\n<blockquote>\n\n  <p>Our submarines both deliver the nuclear deterrent and protect it. They form the bedrock of UK national security, but their ability to do their job at sea is dependent on us to maintain them.  </p>\n\n  <p>That is why the Gateway Agreement is so important. Through this multi-billion-pound investment, we are backing the highly skilled people who support our fleet, tackling the delays that hold us back and getting submarines through maintenance quicker and back where they belong: beneath the waves. That is how we continue to strengthen our deterrence and keep our country safe.</p>\n</blockquote>\n\n<p>The five-year contract also includes around £2.4 billion of spend in the wider UK supply chain, including around £1 billion targeted at small and medium-sized businesses, ensuring investment will be felt in communities right across the country.  </p>\n\n<h3>Harry Holt Babcock Chief Executive Officer said:  </h3>\n<blockquote>\n\n  <p>We are very proud at Babcock of the critical support that we provide to the Royal Navy, in particular our unwavering support to the Continuous At Sea Deterrent – the UK’s highest defence priority. The Gateway Agreement will enable us, in collaboration with MoD, to continue our support for the deterrent, increase submarine availability and develop the skills, infrastructure and capability to support the Royal Navy’s submarine force for the years ahead. </p>\n\n  <p>Babcock will continue to strengthen sovereign, industrial capabilities, bringing benefits to communities across the country, including SMEs and local supply chain. Together we will further strengthen the UK’s defence readiness and national strategic resilience.</p>\n</blockquote>\n\n<p>The deterrent is operated and sustained by the Defence Nuclear Enterprise (DNE) and its industry partners as a national endeavour, supporting over 6,000 UK companies and around 47,000 UK jobs. Workforce demand is forecast to rise to approximately 65,000 by 2030.  </p>\n\n<h3>Maddy McTernan, Chief of Defence Nuclear at the UK MOD, said: </h3>\n<blockquote>\n\n  <p>The MOD’s new agreement with Babcock is the latest step in the Defence Nuclear Enterprise’s drive to partner more effectively with our industry partners so we can together improve delivery against our critical mission, to keep safe and capable Royal Navy submarines at sea.</p>\n</blockquote>\n\n<p>The Gateway Agreement sits alongside the largest programme of naval infrastructure investment since the end of the Cold War. Under Project Royal Oak, HMNB Devonport, HMNB Clyde and HMNB Portsmouth will benefit from £26 billion of government investment over 10 years to modernise infrastructure and accommodation, transforming the bases into warfighting-ready facilities.  </p>\n\n<p>HMNB Clyde, which is home to the Royal Navy’s Submarine Service, is set to benefit from Project Royal Oak through the Clyde Transformation Programme. A key part of this is Programme Euston, which will deliver a resilient out-of-water submarine engineering capability in the 2030s. The capability will be delivered by British industry and enable crucial maintenance for the UK’s current and future fleet of nuclear submarines.</p>\n</div>",
-      "bodyText": "\n  \n    Around £8 billion invested to upgrade submarine availability and readiness, enhancing the UK’s deterrence and national security.  \n  \n  \n    Investment will create 3,000 new British jobs, plus around 2,500 apprentice and graduate opportunities, boosting growth and supporting government drive to get young people into work.  \n  \n  \n    Funding supports wider £26 billion investment programme to turn naval bases into warfighting-ready facilities.  \n  \n\n\nThe Ministry of Defence’s £8 billion Gateway Agreement, awarded to UK firm Babcock, will transform the way submarine maintenance and critical naval base services are delivered, tackling bottlenecks and modernising ways of working.  \n\nAround 3,000 new highly skilled jobs will be created under the agreement, mainly across Plymouth, Clyde and Bristol. Additionally, around 2,500 apprentice and graduate roles will be created – delivering opportunities for young people not currently in education, employment or training.  \n\nThe contract is the second major multi-billion-pound submarine-related deal that the MOD has signed since the Defence Investment Plan was published, showing how the department is fulfilling its commitment to investing in defence and stepping up warfighting readiness.  \n\nPrime Minister Andy Burnham said: \n\n\n  With this new agreement we’re not just investing in our national security, we’re also making a huge investment in our people. We’re providing opportunities to get young people into work, to bring jobs to communities in Plymouth, Clyde and beyond, and to boost growth across the UK. \n\n  Keeping the public safe will always be my top priority. This investment is a clear demonstration of that commitment - supporting not just the submarines that maintain our nuclear deterrent but also the people who build and maintain them.\n\n\nDefence Secretary Wes Streeting MP said:  \n\n\n  Our nuclear submarines are the cornerstone of our national security. Every minute of every day, they deter our adversaries and keep our country safe. The deterrent is only as strong as our ability to keep it at sea.   \n\n  We’re not going to repeat the mistakes of the past, where investment in our nuclear capability was delayed. Even when we have to move funding from other departments, we will prioritise our nuclear deterrent and getting Britain warfighting ready.\n\n  Not only will this agreement get our subs out of the docks and into the sea faster, it will create 5,500 new jobs, apprenticeships and graduate opportunities. This investment is contributing to the government’s mission to put our young people to work – and no job could be more meaningful than keeping your country safe.\n\n\n8,500 existing jobs will be supported by the contract, increasing capacity and capability at submarine maintenance sites at His Majesty’s Naval Bases (HMNB) Devonport and Clyde. The increased workforce will improve industry productivity at the waterfront, strengthening the UK’s long-term industrial and national security capabilities.  \n\nThe new contractual framework delivers incentives for faster delivery, meaning submarines should spend less time in maintenance and more time available for operations, which are critical to the Royal Navy’s ability to meet its defence taskings, including the UK’s NATO and AUKUS commitments and nuclear deterrent patrols.  \n\nThe contract will be announced by Defence Secretary Wes Streeting during a visit to HMNB Devonport today.  \n\nThe agreement also enables wider Royal Navy activity, including surface fleet facilities, sea training, and future autonomous capabilities, marking a step forward in the Navy’s warfighting readiness.   \n\nFirst Sea Lord and Chief of Naval Staff General Sir Gwyn Jenkins said:  \n\n\n  Our submarines both deliver the nuclear deterrent and protect it. They form the bedrock of UK national security, but their ability to do their job at sea is dependent on us to maintain them.  \n\n  That is why the Gateway Agreement is so important. Through this multi-billion-pound investment, we are backing the highly skilled people who support our fleet, tackling the delays that hold us back and getting submarines through maintenance quicker and back where they belong: beneath the waves. That is how we continue to strengthen our deterrence and keep our country safe.\n\n\nThe five-year contract also includes around £2.4 billion of spend in the wider UK supply chain, including around £1 billion targeted at small and medium-sized businesses, ensuring investment will be felt in communities right across the country.  \n\nHarry Holt Babcock Chief Executive Officer said:  \n\n\n  We are very proud at Babcock of the critical support that we provide to the Royal Navy, in particular our unwavering support to the Continuous At Sea Deterrent – the UK’s highest defence priority. The Gateway Agreement will enable us, in collaboration with MoD, to continue our support for the deterrent, increase submarine availability and develop the skills, infrastructure and capability to support the Royal Navy’s submarine force for the years ahead. \n\n  Babcock will continue to strengthen sovereign, industrial capabilities, bringing benefits to communities across the country, including SMEs and local supply chain. Together we will further strengthen the UK’s defence readiness and national strategic resilience.\n\n\nThe deterrent is operated and sustained by the Defence Nuclear Enterprise (DNE) and its industry partners as a national endeavour, supporting over 6,000 UK companies and around 47,000 UK jobs. Workforce demand is forecast to rise to approximately 65,000 by 2030.  \n\nMaddy McTernan, Chief of Defence Nuclear at the UK MOD, said: \n\n\n  The MOD’s new agreement with Babcock is the latest step in the Defence Nuclear Enterprise’s drive to partner more effectively with our industry partners so we can together improve delivery against our critical mission, to keep safe and capable Royal Navy submarines at sea.\n\n\nThe Gateway Agreement sits alongside the largest programme of naval infrastructure investment since the end of the Cold War. Under Project Royal Oak, HMNB Devonport, HMNB Clyde and HMNB Portsmouth will benefit from £26 billion of government investment over 10 years to modernise infrastructure and accommodation, transforming the bases into warfighting-ready facilities.  \n\nHMNB Clyde, which is home to the Royal Navy’s Submarine Service, is set to benefit from Project Royal Oak through the Clyde Transformation Programme. A key part of this is Programme Euston, which will deliver a resilient out-of-water submarine engineering capability in the 2030s. The capability will be delivered by British industry and enable crucial maintenance for the UK’s current and future fleet of nuclear submarines.\n",
-      "bodyHash": "740e6012f8322dd0d9b4b2199b5c4af44c5f5d320f9508350fb8d9e680ea0c3e",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "Ministry of Defence",
-          "Defence Nuclear Enterprise"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-26T07:01:00+00:00",
-        "sourceVersion": "2612ac5f-51b2-4091-bb8d-a7d1a2f0d0ff"
-      },
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T18:52:52.412Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "986d98abec5e5a2ae026d06b",
-      "title": "CMA study reveals catalogue of concerns in private dentistry market",
-      "originalUrl": "https://www.gov.uk/government/news/cma-study-reveals-catalogue-of-concerns-in-private-dentistry-market",
-      "sourcePublishedAt": "2026-11-26T07:00:20+00:00",
-      "timeIssue": null,
-      "channels": [
-        "local-life"
-      ],
-      "sourceIds": [
-        "govuk-fulltext"
-      ],
-      "summary": "Around 60% of patients across the UK now pay for at least some private dental care, including many on low incomes. Patients face affordability pressures, substantial local price differences and commercial practices that may not be in their ",
-      "summaryProvenance": {
-        "type": "licensed_body_excerpt",
-        "sourceId": "govuk-fulltext"
-      },
-      "contentMode": "fulltext",
-      "bodyHtml": "<div><ul>\n  <li>Around 60% of patients across the UK now pay for at least some private dental care, including many on low incomes.</li>\n  <li>Patients face affordability pressures, substantial local price differences and commercial practices that may not be in their best interests.</li>\n  <li>CMA proposes wide-ranging package of measures to improve outcomes in this essential sector.</li>\n</ul>\n\n<p>The Competition and Markets Authority (CMA) has published its interim findings into the private dentistry market. The CMA’s study is a unique look into the economics of private dentistry, including how it interacts with NHS provision. The study draws on information acquired through statutory powers including internal financial information and business strategies.</p>\n\n<p>Dentistry plays a critical role in people’s health and wellbeing, with around 60% of patients now paying privately for at least some dental care. More than a third of patients surveyed by the General Dental Council say they pay for private dental services because of a lack of NHS options. But private treatment can be difficult to afford, particularly for people on low incomes or in vulnerable circumstances. Those unable to access NHS care or afford private treatment may delay care or go without treatment altogether. This growing reliance on private provision makes the effective functioning of this market even more important.</p>\n\n<p>Private provision of an essential service can work well where effective competition rewards providers for offering better prices, quality, service and choice. Our emerging findings show that the private dental services market is not consistently working well for patients. The problems we see are systemic: patients are unable to make well-informed choices; workforce capacity is constrained, particularly in certain regions; commercial business practices, targets and incentives may not operate in patients’ best interests and the regulatory landscape risks being both burdensome and to some extent ineffective. </p>\n\n<p>The CMA is proposing a package of measures which would make it easier for patients to switch between dental practices and compare treatments, increase the availability and capacity of the dental workforce and improve regulation.</p>\n\n<p>These reforms are necessary, but not sufficient. Patients cannot be expected to transform this essential market simply by voting with their feet. The CMA is proposing that governments should also play a more direct market-shaping role, using their position as major purchasers and commissioners of dentistry to influence incentives and outcomes for private as well as NHS patients.</p>\n\n<h2>Interim findings </h2>\n\n<p>Interim findings include:</p>\n\n<ul>\n  <li>\n    <p>Affordability challenges: The CMA’s evidence suggests that millions of people face financial barriers to private dental care, with cost leading some to delay or go without treatment altogether. Prices are also rising for some patients. At large dental groups, prices rose by an estimated 7% a year on average between 2023 and 2025, ahead of inflation and wage growth. This affordability pressure is particularly acute in certain regions. A composite white filling represents around 36% of mean weekly disposable income in the North East of England and 35% in Wales.</p>\n  </li>\n  <li>It is hard for patients to make informed choices: When using private dental services, it is difficult for patients to confidently shop around and get a good deal. Quality is difficult to assess while proximity and speed of care are significant influences on choice. Patients also face substantial information barriers with around one in six practices in the UK not publishing price lists online.</li>\n  <li>Substantial local price differences across the UK: Patients can also face significant variation in listed prices within the same local area. In Preston, prices advertised online for a composite filling ranged from £80 to £223 and in Caerphilly amalgam filling prices ranged from £72 to £159. Some variation is to be expected, but the CMA is concerned that people are paying more than they should because they are unable to effectively shop around.</li>\n  <li>\n    <p>Shortage of dentists: Difficulties in shopping around are made worse by the fact recruitment and retention are barriers to expanding or opening practices. The estimated vacancy rate for general dentists in England is around 8%, significantly higher than the 2% vacancy rate across the UK economy. The UK also has fewer dentists per head than most European countries. In 2025 there were only 1,600 dental school places for around 10,000 applicants, while around 5,000 overseas-qualified dentists were waiting to sit the UK’s registration exam.</p>\n  </li>\n  <li>\n    <p>Commercial incentives: Commercial incentives to increase revenue may conflict with patients’ interests in obtaining good value dental care. Dentists typically have a financial stake in treatment revenues, either as practice owners or through revenue-sharing arrangements. We have also seen evidence of targets to convert NHS patients to private care, sell more expensive treatments, and increase sales of dental payment plans. Together, these incentives and practices create a risk that patients are sold treatments that are not in their best interests.</p>\n  </li>\n  <li>\n    <p>Profitability: The market’s fragmented and complex structure means that our profitability analysis is ongoing and limits the conclusions we can draw at this stage. Our initial analysis shows substantial variation in indicative profit margins between dental practices, supporting our view that market outcomes could improve for some patients. It also suggests that practices primarily serving NHS patients do not necessarily earn lower margins, as we have found many examples of both lower and higher indicative margins at mainly NHS practices and at mainly private practices. Further profitability analysis is a priority, with updated findings to follow in our final report.</p>\n  </li>\n  <li>Gaps in regulation: Regulation focuses heavily on individual dental professionals rather than the businesses making commercial decisions, while patients can face complex complaints processes.</li>\n</ul>\n\n<p>Sarah Cardell, Chief Executive of the CMA, said: </p>\n\n<blockquote>\n  <p>Millions of people across the UK rely on private dentistry as an essential service, but the market isn’t working well for them. People can’t easily compare and switch between providers, dentists are in short supply, commercial incentives to grow revenues may not operate in the patients’ best interests and there are weaknesses in the regulatory framework. As a result, many people are struggling with affordability, and those on lower incomes and in certain parts of the UK are hardest hit.</p>\n\n  <p>We’re proposing a wide-ranging package of measures to change the way the market operates and will work with governments across the UK to finalise these recommendations ahead of our final report in March.</p>\n</blockquote>\n\n<h2>Measures being considered </h2>\n\n<p>Our proposals aim to create the conditions in which dental professionals and businesses can thrive by meeting patients’ needs well, while widening access to affordable essential care. The issues we have found are systemic, rather than a judgement on individual dental professionals.</p>\n\n<p>The CMA is developing recommendations that would:</p>\n\n<ul>\n  <li>Make it easier to compare and switch, through clearer treatment plans, better access to dental records and diagnostic information, and a new online source of information about NHS and private dentistry</li>\n  <li>Increase workforce capacity, including expanded domestic training, fuller use of dental therapists and hygienists, and fewer barriers for overseas-qualified professionals</li>\n  <li>Strengthen consumer protection and redress, with clearer accountability for decisions at practice or business level and better complaints and redress arrangements</li>\n  <li>Enable governments to more directly shape this market using their significant NHS buying power and strategic leverage to encourage more affordable private prices for essential dental care</li>\n</ul>\n\n<p>The CMA will continue gathering evidence from patients, dental practitioners, all UK governments and other stakeholders before publishing its final report by March 2027. The <a href=\"https://connect.cma.gov.uk/consultations/dentistry-interim-report\">consultation on these proposals</a> provides an important opportunity to share views and help inform next steps.</p>\n\n<p>More information is available on the <a href=\"https://www.gov.uk/cma-cases/private-dental-services-market-study\">Private dental services market study case page</a>.</p>\n\n<h2>Notes to editors </h2>\n\n<ol>\n  <li>The CMA launched its <a href=\"https://www.gov.uk/cma-cases/private-dental-services-market-study\">market study</a> into private dental services in March 2026. The study considers private dental services across the UK, while also examining publicly-funded dentistry where this affects incentives, competition and outcomes in the private market.</li>\n  <li>The findings and potential measures are interim. The CMA is consulting on its emerging findings until 17 December 2026 and will continue gathering and analysing evidence before reaching its final conclusions by March 2027.</li>\n  <li>The CMA commissioned consumer research as part of the study, which can be found on the <a href=\"https://www.gov.uk/cma-cases/private-dental-services-market-study\">case page</a>.</li>\n  <li>Research commissioned by the General Dental Council in 2024 is also referenced in the CMA’s work and can be found here: <a href=\"https://www.gdc-uk.org/docs/default-source/reports-and-publications/views-and-experiences-of-dentistry---2024-survey-of-the-uk-public.pdf?sfvrsn=8f81846e_3\">General Dental Council – Views and experiences of dentistry</a>\n</li>\n  <li>CMA analysis of private prices is of common treatments of large dental groups that account for approximately 15%  of dental practices in the UK.</li>\n</ol>\n\n<p></p><div><div>\n      <div>\n        <p>For media enquiries, contact the CMA press office.</p>\n\n      </div>\n    \n        <div>\n          \n            Email\n          \n          \n            <ul>\n  <li>\n    <a>\n      press@cma.gov.uk\n    </a>\n  </li>\n</ul>\n\n          \n        </div>\n        <div>\n          \n            Telephone numbers\n          \n          \n            \n<ul>\n    <li>\n      Phone: \n      020 3738 6460 \n    </li>\n    <li>\n      Out of hours: \n      020 3738 6878\n    </li>\n</ul>\n\n\n\n  <h3>Opening hours</h3>\n\n<p>Monday to Friday, 9am to 5:30pm. On <a href=\"https://www.gov.uk/bank-holidays\">bank holidays</a>, use our out of hours number.</p>\n\n\n  <p>\n    <a href=\"https://gov.uk/call-charges\">\n      Find out about call charges\n    </a>\n  </p>\n\n          \n        </div>\n    \n</div>\n</div><p></p>\n</div>",
-      "bodyText": "\n  Around 60% of patients across the UK now pay for at least some private dental care, including many on low incomes.\n  Patients face affordability pressures, substantial local price differences and commercial practices that may not be in their best interests.\n  CMA proposes wide-ranging package of measures to improve outcomes in this essential sector.\n\n\nThe Competition and Markets Authority (CMA) has published its interim findings into the private dentistry market. The CMA’s study is a unique look into the economics of private dentistry, including how it interacts with NHS provision. The study draws on information acquired through statutory powers including internal financial information and business strategies.\n\nDentistry plays a critical role in people’s health and wellbeing, with around 60% of patients now paying privately for at least some dental care. More than a third of patients surveyed by the General Dental Council say they pay for private dental services because of a lack of NHS options. But private treatment can be difficult to afford, particularly for people on low incomes or in vulnerable circumstances. Those unable to access NHS care or afford private treatment may delay care or go without treatment altogether. This growing reliance on private provision makes the effective functioning of this market even more important.\n\nPrivate provision of an essential service can work well where effective competition rewards providers for offering better prices, quality, service and choice. Our emerging findings show that the private dental services market is not consistently working well for patients. The problems we see are systemic: patients are unable to make well-informed choices; workforce capacity is constrained, particularly in certain regions; commercial business practices, targets and incentives may not operate in patients’ best interests and the regulatory landscape risks being both burdensome and to some extent ineffective. \n\nThe CMA is proposing a package of measures which would make it easier for patients to switch between dental practices and compare treatments, increase the availability and capacity of the dental workforce and improve regulation.\n\nThese reforms are necessary, but not sufficient. Patients cannot be expected to transform this essential market simply by voting with their feet. The CMA is proposing that governments should also play a more direct market-shaping role, using their position as major purchasers and commissioners of dentistry to influence incentives and outcomes for private as well as NHS patients.\n\nInterim findings \n\nInterim findings include:\n\n\n  \n    Affordability challenges: The CMA’s evidence suggests that millions of people face financial barriers to private dental care, with cost leading some to delay or go without treatment altogether. Prices are also rising for some patients. At large dental groups, prices rose by an estimated 7% a year on average between 2023 and 2025, ahead of inflation and wage growth. This affordability pressure is particularly acute in certain regions. A composite white filling represents around 36% of mean weekly disposable income in the North East of England and 35% in Wales.\n  \n  It is hard for patients to make informed choices: When using private dental services, it is difficult for patients to confidently shop around and get a good deal. Quality is difficult to assess while proximity and speed of care are significant influences on choice. Patients also face substantial information barriers with around one in six practices in the UK not publishing price lists online.\n  Substantial local price differences across the UK: Patients can also face significant variation in listed prices within the same local area. In Preston, prices advertised online for a composite filling ranged from £80 to £223 and in Caerphilly amalgam filling prices ranged from £72 to £159. Some variation is to be expected, but the CMA is concerned that people are paying more than they should because they are unable to effectively shop around.\n  \n    Shortage of dentists: Difficulties in shopping around are made worse by the fact recruitment and retention are barriers to expanding or opening practices. The estimated vacancy rate for general dentists in England is around 8%, significantly higher than the 2% vacancy rate across the UK economy. The UK also has fewer dentists per head than most European countries. In 2025 there were only 1,600 dental school places for around 10,000 applicants, while around 5,000 overseas-qualified dentists were waiting to sit the UK’s registration exam.\n  \n  \n    Commercial incentives: Commercial incentives to increase revenue may conflict with patients’ interests in obtaining good value dental care. Dentists typically have a financial stake in treatment revenues, either as practice owners or through revenue-sharing arrangements. We have also seen evidence of targets to convert NHS patients to private care, sell more expensive treatments, and increase sales of dental payment plans. Together, these incentives and practices create a risk that patients are sold treatments that are not in their best interests.\n  \n  \n    Profitability: The market’s fragmented and complex structure means that our profitability analysis is ongoing and limits the conclusions we can draw at this stage. Our initial analysis shows substantial variation in indicative profit margins between dental practices, supporting our view that market outcomes could improve for some patients. It also suggests that practices primarily serving NHS patients do not necessarily earn lower margins, as we have found many examples of both lower and higher indicative margins at mainly NHS practices and at mainly private practices. Further profitability analysis is a priority, with updated findings to follow in our final report.\n  \n  Gaps in regulation: Regulation focuses heavily on individual dental professionals rather than the businesses making commercial decisions, while patients can face complex complaints processes.\n\n\nSarah Cardell, Chief Executive of the CMA, said: \n\n\n  Millions of people across the UK rely on private dentistry as an essential service, but the market isn’t working well for them. People can’t easily compare and switch between providers, dentists are in short supply, commercial incentives to grow revenues may not operate in the patients’ best interests and there are weaknesses in the regulatory framework. As a result, many people are struggling with affordability, and those on lower incomes and in certain parts of the UK are hardest hit.\n\n  We’re proposing a wide-ranging package of measures to change the way the market operates and will work with governments across the UK to finalise these recommendations ahead of our final report in March.\n\n\nMeasures being considered \n\nOur proposals aim to create the conditions in which dental professionals and businesses can thrive by meeting patients’ needs well, while widening access to affordable essential care. The issues we have found are systemic, rather than a judgement on individual dental professionals.\n\nThe CMA is developing recommendations that would:\n\n\n  Make it easier to compare and switch, through clearer treatment plans, better access to dental records and diagnostic information, and a new online source of information about NHS and private dentistry\n  Increase workforce capacity, including expanded domestic training, fuller use of dental therapists and hygienists, and fewer barriers for overseas-qualified professionals\n  Strengthen consumer protection and redress, with clearer accountability for decisions at practice or business level and better complaints and redress arrangements\n  Enable governments to more directly shape this market using their significant NHS buying power and strategic leverage to encourage more affordable private prices for essential dental care\n\n\nThe CMA will continue gathering evidence from patients, dental practitioners, all UK governments and other stakeholders before publishing its final report by March 2027. The consultation on these proposals provides an important opportunity to share views and help inform next steps.\n\nMore information is available on the Private dental services market study case page.\n\nNotes to editors \n\n\n  The CMA launched its market study into private dental services in March 2026. The study considers private dental services across the UK, while also examining publicly-funded dentistry where this affects incentives, competition and outcomes in the private market.\n  The findings and potential measures are interim. The CMA is consulting on its emerging findings until 17 December 2026 and will continue gathering and analysing evidence before reaching its final conclusions by March 2027.\n  The CMA commissioned consumer research as part of the study, which can be found on the case page.\n  Research commissioned by the General Dental Council in 2024 is also referenced in the CMA’s work and can be found here: General Dental Council – Views and experiences of dentistry\n\n  CMA analysis of private prices is of common treatments of large dental groups that account for approximately 15%  of dental practices in the UK.\n\n\n\n      \n        For media enquiries, contact the CMA press office.\n\n      \n    \n        \n          \n            Email\n          \n          \n            \n  \n    \n      press@cma.gov.uk\n    \n  \n\n\n          \n        \n        \n          \n            Telephone numbers\n          \n          \n            \n\n    \n      Phone: \n      020 3738 6460 \n    \n    \n      Out of hours: \n      020 3738 6878\n    \n\n\n\n\n  Opening hours\n\nMonday to Friday, 9am to 5:30pm. On bank holidays, use our out of hours number.\n\n\n  \n    \n      Find out about call charges\n    \n  \n\n          \n        \n    \n\n\n",
-      "bodyHash": "1d7340522eb0cb83f2a35fdc97cf1b7add1f5245a7b4e66be7b776533eb13571",
-      "language": "en",
-      "republication": {
-        "sourceId": "govuk-fulltext",
-        "sourceUrl": "https://www.gov.uk/government/news/cma-study-reveals-catalogue-of-concerns-in-private-dentistry-market",
-        "license": "Open Government Licence v3.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-        "permissionUrl": "https://www.gov.uk/help/reuse-govuk-content",
-        "authors": [
-          "Competition and Markets Authority"
-        ],
-        "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
-        "modifications": "保留完整文字正文；移除图片、附件与页面控件，清理HTML，不翻译。",
-        "sourceUpdatedAt": "2026-11-26T07:00:20+00:00",
-        "sourceVersion": "e735d89e-aba1-446e-9bcd-163bf03e23fd"
-      },
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "9c7391fb01e42eb787507ec0",
-      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "originalUrl": "https://sspai.com/post/119563",
-      "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "sspai",
-        "feedUrl": "https://sspai.com/feed",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T07:00:00.000Z",
-      "timeIssue": null,
-      "channels": [
-        "consumer-tech",
-        "technology"
-      ],
-      "sourceIds": [
-        "sspai"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-30T04:08:22.405Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "e9bc6953d4434a176c327504",
-      "title": "斯诺克英锦赛资格赛：中国军团张安达、范争一率先晋级正赛",
-      "originalUrl": "https://www.chinanews.com.cn/ty/2026/11-26/10738056.shtml",
-      "summary": "中新社英国莱斯特11月26日电 2026斯诺克英锦赛资格赛当地时间25日在英国莱斯特展开最后一轮“审判轮”较量。当日5名中国球手出场，取得2胜3负，张安达、范争一率先拿到正赛席位，斯佳辉、龙泽煌、吕昊天止步。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-sports",
-        "feedUrl": "https://www.chinanews.com.cn/rss/sports.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T06:52:13.000Z",
-      "timeIssue": null,
-      "channels": [
-        "sports"
-      ],
-      "sourceIds": [
-        "chinanews-sports"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-27T09:00:58.441Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "154511fcd89bcefc3c8af0de",
-      "title": "四川通过两部地方性法规 守护古蜀文明与千年蜀道",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738076.shtml",
-      "summary": "中新社成都11月26日电 (单鹏)四川省十四届人大常委会第三十次会议26日上午举行第二次全体会议，表决通过了《四川省三星堆—金沙遗址保护条例》《四川省蜀道保护条例》，为古蜀文明与千年古道筑起法治屏障。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T06:50:59.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "e255c7c29ccc6d4e2561b4e4",
-      "title": "福建省杂技团建团七十周年主题精品展演在福州演出",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738032.shtml",
-      "summary": "中新网福州11月26日电 (叶秋云)杂技、魔术、戏剧、脱口秀……福建省杂技团建团七十周年主题精品展演于11月24日至26日在福州大戏院演出，集中呈现该团七十年艺术积淀与创新成果。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T05:54:58.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "e4b029b7ab9cc30643038a2e",
-      "title": "给教材划清商业边界 为成长把好内容关",
-      "originalUrl": "https://www.chinanews.com.cn/edu/2026/11-26/10738023.shtml",
-      "summary": "教育部在深入调研与广泛征求意见基础上，近日研究形成了《教材管理条例(征求意见稿)》，拟将教材规划、编写、审核、出版、发行、选用、使用等全流程纳入管理范畴，明确加强教材编审队伍建设，建立健全教材使用监测体系，强调教材不得违背公序良俗，不得插入商业广告、商业活动链接。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-edu",
-        "feedUrl": "https://www.chinanews.com.cn/rss/edu.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T05:37:17.000Z",
-      "timeIssue": null,
-      "channels": [
-        "education",
-        "finance"
-      ],
-      "sourceIds": [
-        "chinanews-edu"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-30T16:06:02.099Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "4a57934621272896a3cee8b4",
-      "title": "肖像侵权不认“似像非像”，AI融脸须守法律红线",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738017.shtml",
-      "summary": "继“换脸”之后，“融脸”又来了。这两日，演艺明星彭昱畅被人工智能“融脸”的话题冲上微博热搜，彭昱畅工作室随后发布声明称，相关AI生成内容里，角色的五官、神态乃至声音都和本人高度近似，具备清晰可识别性，已经涉嫌侵害其肖像权与个人信息权益。无独有偶，AI短视频《梦回红楼》被曝出角色样貌和87版《红楼梦》里十七位演员高度重合，饰演薛宝钗的张莉也明确表态，从未给出授权。接连爆出的事件，让披着技术外衣的AI融脸侵权乱象，被推到舆论的风口浪尖。",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T05:25:41.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment",
-        "technology"
-      ],
-      "sourceIds": [
-        "chinanews-culture"
-      ],
-      "firstSeenAt": "2026-11-26T15:43:16.539Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-26T15:43:16.539Z",
-      "version": 1,
-      "history": []
-    },
-    {
-      "id": "e161b4d3002f0f4f1e92f470",
-      "title": "老舍笔名百年，丹柿小院“红”到冬天",
-      "originalUrl": "https://www.chinanews.com.cn/cul/2026/11-26/10738012.shtml",
-      "summary": "中新社北京11月26日电 题：老舍笔名百年，丹柿小院“红”到冬天",
-      "summaryProvenance": {
-        "type": "publisher_feed_excerpt",
-        "sourceId": "chinanews-culture",
-        "feedUrl": "https://www.chinanews.com.cn/rss/culture.xml",
-        "maxCharacters": 240
-      },
-      "sourcePublishedAt": "2026-11-26T05:04:50.000Z",
-      "timeIssue": null,
-      "channels": [
-        "entertainment",
-        "local-life"
-      ],
-      "sourceIds": [
-        "chinanews-culture",
-        "chinanews-scroll-news"
-      ],
-      "firstSeenAt": "2026-11-26T05:24:44.392Z",
-      "lastSeenAt": "2026-11-26T15:43:16.539Z",
-      "updatedAt": "2026-11-26T05:24:44.392Z",
-      "version": 1,
-      "history": []
     }
   ],
   "sourceStatus": {
@@ -260424,8 +260393,8 @@
       "id": "ithome",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": null,
       "lastModified": null,
       "discovered": 60,
@@ -260436,8 +260405,8 @@
       "id": "sspai",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": null,
       "lastModified": null,
       "discovered": 10,
@@ -260448,10 +260417,10 @@
       "id": "chinanews-society",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
-      "etag": "\"6b2fd97b-41a0\"",
-      "lastModified": "Sat, 26 Dec 2026 15:12:59 GMT",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
+      "etag": "\"6b303c4a-41e1\"",
+      "lastModified": "Sat, 26 Dec 2026 22:14:34 GMT",
       "discovered": 30,
       "failures": 0,
       "error": null
@@ -260460,11 +260429,11 @@
       "id": "chinanews-finance",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
-      "etag": "\"6b2fd0de-42d2\"",
-      "lastModified": "Sat, 26 Dec 2026 14:36:14 GMT",
-      "discovered": 0,
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
+      "etag": "\"6b303b89-4316\"",
+      "lastModified": "Sat, 26 Dec 2026 22:11:21 GMT",
+      "discovered": 30,
       "failures": 0,
       "error": null
     },
@@ -260472,8 +260441,8 @@
       "id": "chinanews-life",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": "\"6b2f4e9d-a9a\"",
       "lastModified": "Sat, 26 Dec 2026 05:20:29 GMT",
       "discovered": 0,
@@ -260484,8 +260453,8 @@
       "id": "chinanews-jk",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": "\"69aa3e2a-2832\"",
       "lastModified": "Fri, 06 Mar 2026 02:38:34 GMT",
       "discovered": 0,
@@ -260496,8 +260465,8 @@
       "id": "chinanews-culture",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": "\"6b2fb78e-4180\"",
       "lastModified": "Sat, 26 Dec 2026 12:48:14 GMT",
       "discovered": 0,
@@ -260508,8 +260477,8 @@
       "id": "chinanews-edu",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": "\"6b2e7c3b-40d5\"",
       "lastModified": "Fri, 25 Dec 2026 14:22:51 GMT",
       "discovered": 0,
@@ -260520,11 +260489,11 @@
       "id": "chinanews-sports",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "etag": "\"6b2fd9f2-3c29\"",
       "lastModified": "Sat, 26 Dec 2026 15:14:58 GMT",
-      "discovered": 30,
+      "discovered": 0,
       "failures": 0,
       "error": null
     },
@@ -260532,10 +260501,10 @@
       "id": "chinanews-scroll-news",
       "contentSchema": 2,
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
-      "etag": "\"6b2fe91d-4e93\"",
-      "lastModified": "Sat, 26 Dec 2026 16:19:41 GMT",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
+      "etag": "\"6b30430f-3eb5\"",
+      "lastModified": "Sat, 26 Dec 2026 22:43:27 GMT",
       "discovered": 30,
       "failures": 0,
       "error": null
@@ -260543,8 +260512,8 @@
     "govuk-fulltext": {
       "id": "govuk-fulltext",
       "status": "ok",
-      "checkedAt": "2026-12-26T19:40:04.777Z",
-      "lastSuccessAt": "2026-12-26T19:40:04.777Z",
+      "checkedAt": "2026-12-26T23:36:27.433Z",
+      "lastSuccessAt": "2026-12-26T23:36:27.433Z",
       "discovered": 20,
       "rejected": 0,
       "contentSchema": 3,
